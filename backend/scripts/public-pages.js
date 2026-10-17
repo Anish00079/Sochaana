@@ -124,7 +124,7 @@ ${lesson.note ? `<p class="reading-note">${escape(lesson.note)}</p>` : ''}
 <p><label for="report-message">Your correction or question (required)</label><textarea id="report-message" name="message" required minlength="10" maxlength="5000" rows="7" aria-describedby="message-help"></textarea><span id="message-help" class="field-help">Quote the relevant passage and explain what should change. Please do not include passwords or sensitive personal information.</span></p>
 <p><label for="report-source">Supporting source address (optional)</label><input id="report-source" name="source" type="url" maxlength="1500" placeholder="https://"></p>
 <p><label for="report-email">Email for a reply (optional)</label><input id="report-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-help"><span id="email-help" class="field-help">Leave this blank to send a report without a reply address. A response time is not guaranteed.</span></p>
-<p class="field-help">Submitting sends these fields to SochaaNaa!'s private Netlify Forms inbox. Your report is not published as a comment. See <a href="/privacy/#contact-reports">how contact reports are handled</a>.</p>
+<p class="field-help">These fields are intended for private review by SochaaNaa!'s publisher. Your report is not published as a comment. See <a href="/privacy/#contact-reports">how contact reports are handled</a>.</p>
 <button class="button" type="submit">Send report</button></form>
 <p><a href="/editorial/">Read the authorship and corrections policy</a></p>`));
   pages.set('/contact/thanks/', page('/contact/thanks/', 'Report submission',
