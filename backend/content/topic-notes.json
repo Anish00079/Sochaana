@@ -1,0 +1,617 @@
+[
+  {
+    "id": "nepal",
+    "text": "Nepal’s history crosses many communities, languages and religious traditions. The modern kingdom grew through the unification campaigns of the eighteenth century.",
+    "sourceId": "nepal"
+  },
+  {
+    "id": "gopala",
+    "text": "The Gopal Raj Vamshavali is a fourteenth-century chronicle, written in Classical Newar and Sanskrit using the Bhujimol script. It is an important source for Nepal’s traditional royal genealogies.",
+    "sourceId": "gopala"
+  },
+  {
+    "id": "mahispala",
+    "text": "Early dynastic traditions are preserved in chronicles such as the Gopal Raj Vamshavali. That manuscript combines royal genealogy with historical writing, rather than modern census-style records.",
+    "sourceId": "gopala"
+  },
+  {
+    "id": "kirat",
+    "text": "Kirati communities live across the eastern Himalayas, including eastern Nepal and neighbouring parts of India. Kirat heritage continues through living languages and traditions as well as stories about early rulers.",
+    "sourceId": "kirat"
+  },
+  {
+    "id": "licchavi",
+    "text": "Licchavi government included a maharaja, a chief minister and other officials. Inscriptions from this period are important evidence for the history of the Kathmandu Valley.",
+    "sourceId": "licchavi"
+  },
+  {
+    "id": "thakuri",
+    "text": "Amshuverma first rose as a powerful official under the Licchavi ruler Shivadeva I. His career shows why the transition between royal lines is more complex than a simple list of dynasties.",
+    "sourceId": "amshuvarma"
+  },
+  {
+    "id": "amshuvarma",
+    "text": "Amshuverma rose from a feudatory position to hold great power in the early seventh century. Shivadeva I remained a royal figure while Amshuverma’s authority increased.",
+    "sourceId": "amshuvarma"
+  },
+  {
+    "id": "bhrikuti",
+    "text": "Tibetan tradition connects Bhrikuti with the spread of Buddhism and with Green Tara. These religious traditions should be distinguished from securely dated evidence about her life.",
+    "sourceId": "bhrikuti"
+  },
+  {
+    "id": "karnata",
+    "text": "The Karnata rulers’ territory extended across Mithila, covering areas now in northern India and southeastern Nepal. Simraungadh was a major centre of their power.",
+    "sourceId": "karnata"
+  },
+  {
+    "id": "khas",
+    "text": "Sinja was the capital of the Khasa Malla kingdom in the western Himalayas. These rulers shared the name Malla with the Valley dynasty but belonged to a different kingdom.",
+    "sourceId": "khas"
+  },
+  {
+    "id": "malla",
+    "text": "Malla means “wrestler” in Sanskrit. The Valley’s Malla period lasted for centuries and supported the flourishing of Newar cities and trade between India and Tibet.",
+    "sourceId": "malla"
+  },
+  {
+    "id": "pratap-malla",
+    "text": "Pratap Malla was a poet as well as a ruler. His reign supported Kathmandu’s architecture, and his image appears in the art around Hanuman Dhoka.",
+    "sourceId": "pratap-malla"
+  },
+  {
+    "id": "bhupatindra",
+    "text": "Bhupatindra Malla supported temple building and literature in Bhaktapur. Alongside his architectural legacy, he composed plays in Maithili.",
+    "sourceId": "bhupatindra"
+  },
+  {
+    "id": "jaya-prakash",
+    "text": "Jaya Prakash Malla ruled Kantipur in two separate periods, with an exile between them. He was the city’s last Malla king before the Shah conquest.",
+    "sourceId": "jaya-prakash"
+  },
+  {
+    "id": "siddhi-narasimha",
+    "text": "Siddhi Narasimha Malla ruled Lalitpur from 1619 to 1661. His name is also written Siddhi Narasingh or Siddhi Nar Singh in different sources.",
+    "sourceId": "siddhi-narasimha"
+  },
+  {
+    "id": "ranjit-malla",
+    "text": "Ranajit Malla was Bhaktapur’s last Malla king. He also contributed to Newar and Maithili literature, particularly through plays.",
+    "sourceId": "ranjit-malla"
+  },
+  {
+    "id": "shah",
+    "text": "The Shah dynasty ruled Gorkha before it ruled a unified Nepal. Its Gorkha kingship began in 1559, while the wider kingdom emerged in the eighteenth century.",
+    "sourceId": "shah"
+  },
+  {
+    "id": "prithvi",
+    "text": "Prithvi Narayan Shah first ruled Gorkha before becoming ruler of a larger, unified kingdom. His campaigns brought the Kathmandu Valley into that kingdom and made Kathmandu the royal capital.",
+    "sourceId": "prithvi"
+  },
+  {
+    "id": "dravya",
+    "text": "Dravya Shah established the Gorkha kingship in 1559. He was the father of Purna Shah and an early ruler in the line that later produced Prithvi Narayan Shah.",
+    "sourceId": "dravya"
+  },
+  {
+    "id": "ram-shah",
+    "text": "Ram Shah is remembered for standardising weights and measures in Gorkha. His reputation also connects his rule with justice and legal administration.",
+    "sourceId": "ram-shah"
+  },
+  {
+    "id": "pratap-singh",
+    "text": "Pratap Singh Shah succeeded his father, Prithvi Narayan Shah, but ruled for less than three years. His young son Rana Bahadur Shah then inherited the throne.",
+    "sourceId": "pratap-singh"
+  },
+  {
+    "id": "rana-bahadur",
+    "text": "Rana Bahadur Shah inherited the throne as a small child. Regents therefore played an important part in governing and expanding the kingdom during his early reign.",
+    "sourceId": "rana-bahadur"
+  },
+  {
+    "id": "bahadur-shah",
+    "text": "Bahadur Shah was a younger son of Prithvi Narayan Shah. As regent, he continued the expansion of the kingdom after Queen Rajendra Laxmi’s period of power.",
+    "sourceId": "bahadur-shah"
+  },
+  {
+    "id": "gorkha",
+    "text": "Gorkha Palace stands on a hill above the town. Its setting helps explain why the palace and its surrounding fortifications are prominent landmarks in the history of unification.",
+    "sourceId": "gorkha"
+  },
+  {
+    "id": "nuwakot",
+    "text": "Nuwakot Palace is an eighteenth-century royal complex associated with Prithvi Narayan Shah. It is on Nepal’s UNESCO tentative list, which is different from being an inscribed World Heritage Site.",
+    "sourceId": "nuwakot"
+  },
+  {
+    "id": "bhimsen",
+    "text": "Bhimsen Thapa began his rise close to Rana Bahadur Shah’s court. He later held the title Mukhtiyar and exercised power for about three decades.",
+    "sourceId": "bhimsen"
+  },
+  {
+    "id": "balbhadra",
+    "text": "Balbhadra Kunwar is associated with the defence of Nalapani near Dehradun. His military career included service connected with both Nepal and the Sikh Empire.",
+    "sourceId": "balbhadra"
+  },
+  {
+    "id": "amar-singh",
+    "text": "Bada Kaji Amar Singh Thapa commanded campaigns in the western Himalayas. His title helps distinguish him from other historical figures with the same name.",
+    "sourceId": "amar-singh"
+  },
+  {
+    "id": "bhakti-thapa",
+    "text": "Bhakti Thapa initially served Lamjung before joining the expanding Nepali state. His later military service included the western front of the Anglo-Nepalese War.",
+    "sourceId": "bhakti-thapa"
+  },
+  {
+    "id": "anglo-war",
+    "text": "The Anglo-Nepalese War pitted Nepal against the British East India Company. Fighting in difficult Himalayan terrain ended with the Treaty of Sugauli in 1816.",
+    "sourceId": "anglo-war"
+  },
+  {
+    "id": "rana",
+    "text": "Rana power was centred on a hereditary premiership. Shah kings remained on the throne during this period, so the ruling prime-ministerial family and the royal dynasty were different.",
+    "sourceId": "rana"
+  },
+  {
+    "id": "jung",
+    "text": "Jung Bahadur’s original name was Bir Narsingh Kunwar. He rose through court politics and became the first Rana ruler and Maharaja of Lamjung and Kaski.",
+    "sourceId": "jung"
+  },
+  {
+    "id": "chandra",
+    "text": "Chandra Shamsher remained prime minister from 1901 until 1929. His period in office included the abolition of slavery and the Nepal–Britain treaty of 1923.",
+    "sourceId": "chandra"
+  },
+  {
+    "id": "bir",
+    "text": "Bir Shamsher grew up in the Rana household at Thapathali. His administration is associated with infrastructure improvements as well as changes in government.",
+    "sourceId": "bir"
+  },
+  {
+    "id": "dev",
+    "text": "Dev Shamsher’s premiership lasted only 114 days in 1901. That short tenure makes him an unusual figure in a dynasty known for long-serving hereditary rulers.",
+    "sourceId": "dev"
+  },
+  {
+    "id": "juddha",
+    "text": "Juddha Shamsher governed during the devastating 1934 earthquake. His administration was involved in rebuilding damaged structures, including Dharahara.",
+    "sourceId": "juddha"
+  },
+  {
+    "id": "padma",
+    "text": "Padma Shamsher served as hereditary prime minister from 1945 to 1948. He advocated social development during the final years of Rana rule.",
+    "sourceId": "padma"
+  },
+  {
+    "id": "mohan",
+    "text": "Mohan Shamsher was the last prime minister of the hereditary Rana regime. He also headed the coalition cabinet formed during the transition of 1951.",
+    "sourceId": "mohan"
+  },
+  {
+    "id": "tribhuvan",
+    "text": "Tribhuvan’s reign spanned both Rana domination and the transition away from it. The events of 1950–1951 connected the monarchy’s struggle for power with the democratic movement.",
+    "sourceId": "tribhuvan"
+  },
+  {
+    "id": "mahendra",
+    "text": "Mahendra dismissed B.P. Koirala’s government in December 1960. The political system that followed placed royal authority above party competition.",
+    "sourceId": "mahendra"
+  },
+  {
+    "id": "birendra",
+    "text": "Birendra inherited the Panchayat system when he became king in 1972. After the 1990 movement, he became a constitutional monarch under a new political arrangement.",
+    "sourceId": "birendra"
+  },
+  {
+    "id": "gyanendra",
+    "text": "Gyanendra held the title of king twice: briefly as a child in 1950–1951 and again from 2001 to 2008. The second period ended with the declaration of the republic.",
+    "sourceId": "gyanendra"
+  },
+  {
+    "id": "narayanhiti",
+    "text": "Narayanhiti was both a royal residence and a workplace for the monarch. The former palace complex became a public museum after Nepal’s transition to a republic.",
+    "sourceId": "narayanhiti"
+  },
+  {
+    "id": "singha",
+    "text": "Singha Durbar began as a Rana palace and later became a government complex. Its European-influenced architecture differs markedly from the older palace squares of the Valley.",
+    "sourceId": "singha"
+  },
+  {
+    "id": "democracy",
+    "text": "The 1950–1951 revolution is also remembered as Saat Saalko Kranti, referring to the year 2007 in Bikram Sambat. It brought the long period of hereditary Rana rule to an end.",
+    "sourceId": "democracy"
+  },
+  {
+    "id": "panchayat",
+    "text": "The Panchayat system restricted political parties and concentrated authority in the monarchy. Its institutions operated at several levels, from local bodies to the national assembly.",
+    "sourceId": "panchayat"
+  },
+  {
+    "id": "movement",
+    "text": "The 1990 movement brought together Nepali Congress and left-wing groups. Its outcome changed Nepal from Panchayat rule to multiparty constitutional monarchy.",
+    "sourceId": "movement"
+  },
+  {
+    "id": "civil-war",
+    "text": "The conflict that began in February 1996 ended through the Comprehensive Peace Accord of November 2006. The agreement marked a shift from armed conflict to a negotiated political process.",
+    "sourceId": "civil-war"
+  },
+  {
+    "id": "constitution",
+    "text": "Nepal’s 2015 Constitution replaced the Interim Constitution of 2007. It is organised into 35 parts, 308 articles and nine schedules.",
+    "sourceId": "constitution"
+  },
+  {
+    "id": "parliament",
+    "text": "Nepal’s federal legislature has two houses. Under the 2015 constitutional structure, the House of Representatives has 275 seats and the National Assembly has 59.",
+    "sourceId": "parliament"
+  },
+  {
+    "id": "provinces",
+    "text": "The seven provinces replaced the earlier arrangement of development regions and zones. Their formation under the 2015 Constitution grouped existing districts into new federal units.",
+    "sourceId": "provinces"
+  },
+  {
+    "id": "mp-koirala",
+    "text": "Matrika Prasad Koirala headed two governments in the 1950s. His younger brothers B.P. Koirala and Girija Prasad Koirala also became prime ministers.",
+    "sourceId": "mp-koirala"
+  },
+  {
+    "id": "bp-koirala",
+    "text": "B.P. Koirala was both a political leader and a novelist. His elected government of 1959 ended when King Mahendra carried out the 1960 royal coup.",
+    "sourceId": "bp-koirala"
+  },
+  {
+    "id": "gp-koirala",
+    "text": "Girija Prasad Koirala was associated with the labour movement in Biratnagar before becoming prime minister. He later played a major role during the transition from monarchy to republic.",
+    "sourceId": "gp-koirala"
+  },
+  {
+    "id": "sushil",
+    "text": "Sushil Koirala headed the government from February 2014 to October 2015. His premiership coincided with the earthquake and the promulgation of the new constitution.",
+    "sourceId": "sushil"
+  },
+  {
+    "id": "deuba",
+    "text": "Sher Bahadur Deuba comes from Dadeldhura in far-western Nepal. Before his first premiership, he served as home minister in Girija Prasad Koirala’s government.",
+    "sourceId": "deuba"
+  },
+  {
+    "id": "oli",
+    "text": "K.P. Sharma Oli’s first premiership began in 2015. Later periods in office included the 2020 lockdown and a further appointment in July 2024.",
+    "sourceId": "oli"
+  },
+  {
+    "id": "prachanda",
+    "text": "Pushpa Kamal Dahal is widely known by the name Prachanda. His premierships began in 2008, 2016 and 2022, crossing several stages of Nepal’s republican politics.",
+    "sourceId": "prachanda"
+  },
+  {
+    "id": "karki",
+    "text": "Sushila Karki served as Nepal’s first woman chief justice before becoming its first woman interim prime minister. Her legal and political roles occurred in different periods of her career.",
+    "sourceId": "karki"
+  },
+  {
+    "id": "balen",
+    "text": "Balen Shah trained as a structural engineer and also worked as a rapper. His elected political career began with Kathmandu’s mayoral election in 2022.",
+    "sourceId": "balen"
+  },
+  {
+    "id": "bhattarai",
+    "text": "Krishna Prasad Bhattarai was popularly known as Kishunji. He headed the interim government after the 1990 movement and later served another term as prime minister.",
+    "sourceId": "bhattarai"
+  },
+  {
+    "id": "adhikari",
+    "text": "Man Mohan Adhikari led a government in 1994–1995. He is remembered as Nepal’s first communist prime minister.",
+    "sourceId": "adhikari"
+  },
+  {
+    "id": "surya",
+    "text": "Surya Bahadur Thapa’s political career spanned more than fifty years and three kings. His periods in office crossed both the Panchayat and multiparty eras.",
+    "sourceId": "surya"
+  },
+  {
+    "id": "tulsi",
+    "text": "Tulsi Giri trained in medicine before entering politics. He held senior governmental roles both before and during the Panchayat period.",
+    "sourceId": "tulsi"
+  },
+  {
+    "id": "chand",
+    "text": "Lokendra Bahadur Chand is also a literary writer. His book Bisarjan received the Madan Puraskar, linking his public career with Nepali literature.",
+    "sourceId": "chand"
+  },
+  {
+    "id": "regmi",
+    "text": "Khil Raj Regmi was chief justice before heading the interim election government in 2013. His cabinet was formed to oversee the next Constituent Assembly election.",
+    "sourceId": "regmi"
+  },
+  {
+    "id": "paudel",
+    "text": "Ram Chandra Paudel served as Speaker of the House in the 1990s before becoming president in 2023. His earlier career also included ministerial responsibilities.",
+    "sourceId": "paudel"
+  },
+  {
+    "id": "yadav",
+    "text": "Ram Baran Yadav trained as a physician and served as health minister. In 2008, he became the first president of republican Nepal.",
+    "sourceId": "yadav"
+  },
+  {
+    "id": "bhandari",
+    "text": "Bidya Devi Bhandari held ministerial positions before becoming president. She was Nepal’s first woman president and had earlier served as defence minister.",
+    "sourceId": "bhandari"
+  },
+  {
+    "id": "congress",
+    "text": "Nepali Congress was central to the movement that ended Rana rule. Matrika Prasad Koirala was the first Congress leader to head a government after that transition.",
+    "sourceId": "congress"
+  },
+  {
+    "id": "uml",
+    "text": "CPN-UML became a major parliamentary party after the Panchayat era ended. It led the minority government of Man Mohan Adhikari following the 1994 election.",
+    "sourceId": "uml"
+  },
+  {
+    "id": "rsp",
+    "text": "Rabi Lamichhane founded the Rastriya Swatantra Party in 2022. The party contested its first general election that same year.",
+    "sourceId": "rsp"
+  },
+  {
+    "id": "gurkhas",
+    "text": "Gurkha units have served in several countries’ armed forces, not just one army. The khukuri, a forward-curving knife, is closely associated with their military tradition.",
+    "sourceId": "gurkhas"
+  },
+  {
+    "id": "kulbir",
+    "text": "Kulbir Thapa was the first Nepalese Gurkha to receive the Victoria Cross. The award recognises acts of exceptional bravery in military service.",
+    "sourceId": "kulbir"
+  },
+  {
+    "id": "army",
+    "text": "The Nepali Army traces its origins to the forces of the Gorkha Kingdom. Its history therefore connects the unification campaigns with the later national army.",
+    "sourceId": "army"
+  },
+  {
+    "id": "india",
+    "text": "The 1950 Treaty of Peace and Friendship is an important part of Nepal–India relations. Trade and transit arrangements are also central to the relationship between the two neighbouring countries.",
+    "sourceId": "india"
+  },
+  {
+    "id": "china",
+    "text": "Nepal and China signed a Treaty of Peace and Friendship in 1960. Agreements concerning their Himalayan boundary followed during the same period.",
+    "sourceId": "china"
+  },
+  {
+    "id": "saarc",
+    "text": "SAARC was founded in Dhaka in December 1985. Its secretariat is located in Kathmandu, giving Nepal an important institutional role in regional cooperation.",
+    "sourceId": "saarc"
+  },
+  {
+    "id": "law",
+    "text": "Muluki Ain combined several areas of law in one national code. Separate civil and criminal codes, with their procedures, replaced it in 2018.",
+    "sourceId": "law"
+  },
+  {
+    "id": "yogmaya",
+    "text": "Yogmaya was a poet and religious leader as well as a social reformer. Her poetry and activism challenged the treatment of women and marginalised communities during Rana rule.",
+    "sourceId": "yogmaya"
+  },
+  {
+    "id": "kamaiya",
+    "text": "Kamaiya was a bonded-labour system associated with Nepal’s western Terai. Its abolition in 2000 followed campaigns against that system.",
+    "sourceId": "kamaiya"
+  },
+  {
+    "id": "supreme",
+    "text": "The Supreme Court is Nepal’s highest court and a court of record. Its responsibilities include hearing appeals from the High Courts.",
+    "sourceId": "supreme"
+  },
+  {
+    "id": "census",
+    "text": "Nepal’s 2021 census recorded about 29.16 million people. Census totals describe a specific counting year, so they should not be treated as a permanently current population figure.",
+    "sourceId": "census"
+  },
+  {
+    "id": "bank",
+    "text": "Nepal Rastra Bank is the central bank, rather than an ordinary commercial bank. Established in 1956, its responsibilities include issuing currency and supervising the financial system.",
+    "sourceId": "bank"
+  },
+  {
+    "id": "hydropower",
+    "text": "Kulekhani uses stored reservoir water to produce electricity. Its first power station was commissioned in 1982, with additional stations added later.",
+    "sourceId": "hydropower"
+  },
+  {
+    "id": "aviation",
+    "text": "Nepal Airlines was founded in 1958. Its first aircraft was a Douglas DC-3, linking the early national airline to a very different era of aviation from today’s jets.",
+    "sourceId": "aviation"
+  },
+  {
+    "id": "gautam-airport",
+    "text": "Gautam Buddha International Airport is at Siddharthanagar, also known as Bhairahawa. Its location serves visitors travelling to the Lumbini area.",
+    "sourceId": "gautam-airport"
+  },
+  {
+    "id": "pokhara-airport",
+    "text": "Pokhara’s newer international airport began operations on 1 January 2023. It is a separate site from the city’s older domestic airport.",
+    "sourceId": "pokhara-airport"
+  },
+  {
+    "id": "tourism",
+    "text": "Nepal attracts visitors for Himalayan landscapes as well as Hindu and Buddhist heritage. These different interests connect mountain tourism with the country’s historic and sacred places.",
+    "sourceId": "tourism"
+  },
+  {
+    "id": "literature",
+    "text": "Nepali literature means writing in the Nepali language. It is one part of Nepal’s wider literary heritage, which also includes writing in other languages.",
+    "sourceId": "literature"
+  },
+  {
+    "id": "bhanubhakta",
+    "text": "Bhanubhakta translated the Ramayana from Sanskrit into Nepali. The work circulated orally before Motiram Bhatta helped compile and publish it in the nineteenth century.",
+    "sourceId": "bhanubhakta"
+  },
+  {
+    "id": "devkota",
+    "text": "Laxmi Prasad Devkota wrote poetry, fiction and plays. Muna Madan is one of his best-known works, alongside writings such as Shakuntala and Sulochana.",
+    "sourceId": "devkota"
+  },
+  {
+    "id": "parijat",
+    "text": "Parijat was the pen name of Bishnu Kumari Waiba. She became the first woman to receive the Madan Puraskar for her novel Shirishko Phool.",
+    "sourceId": "parijat"
+  },
+  {
+    "id": "sama",
+    "text": "Balkrishna Sama is celebrated especially for drama. His literary reputation earned him the title Natya Siromani, honouring his contribution as a playwright.",
+    "sourceId": "sama"
+  },
+  {
+    "id": "cinema",
+    "text": "Cinema in Nepal includes films in Nepali, Newar, Maithili, Tamang and other languages. The country’s film history is therefore broader than a single language industry.",
+    "sourceId": "cinema"
+  },
+  {
+    "id": "everest",
+    "text": "Everest’s summit lies on the Nepal–China boundary. The jointly announced 2020 measurement gave its height as 8,848.86 metres above sea level.",
+    "sourceId": "everest"
+  },
+  {
+    "id": "tenzing",
+    "text": "Tenzing Norgay and Edmund Hillary reached Everest’s summit together on 29 May 1953. They were members of the British expedition led by John Hunt.",
+    "sourceId": "hillary"
+  },
+  {
+    "id": "hillary",
+    "text": "Edmund Hillary was a New Zealand mountaineer and philanthropist. After his climbing achievements, he also served as a diplomat in South Asia.",
+    "sourceId": "hillary"
+  },
+  {
+    "id": "pasang",
+    "text": "Pasang Lhamu Sherpa became the first Nepali woman to summit Everest in April 1993. She died during the descent and was honoured posthumously for her achievement.",
+    "sourceId": "pasang"
+  },
+  {
+    "id": "nims",
+    "text": "Nirmal Purja completed the fourteen eight-thousanders in six months and six days in 2019. That project used supplementary oxygen; records with and without oxygen are different categories.",
+    "sourceId": "nims"
+  },
+  {
+    "id": "annapurna",
+    "text": "The 1950 French expedition made Annapurna I the first eight-thousander to be successfully climbed. The surrounding massif is now part of the Annapurna Conservation Area.",
+    "sourceId": "annapurna"
+  },
+  {
+    "id": "kanchenjunga",
+    "text": "Kangchenjunga is the world’s third-highest mountain, at 8,586 metres. Its peaks straddle the Nepal–India border region.",
+    "sourceId": "kanchenjunga"
+  },
+  {
+    "id": "machhapuchhre",
+    "text": "Machhapuchhre’s name refers to a fishtail. The mountain stands in the Annapurna massif, and its summit has no officially recognised successful ascent.",
+    "sourceId": "machhapuchhre"
+  },
+  {
+    "id": "earthquake",
+    "text": "The main Gorkha earthquake struck on 25 April 2015, with its epicentre near Barpak. It caused damage across much of central Nepal, including historic buildings in the Valley.",
+    "sourceId": "earthquake"
+  },
+  {
+    "id": "covid",
+    "text": "Nepal confirmed its first COVID-19 case on 23 January 2020. A nationwide lockdown began two months later, on 24 March.",
+    "sourceId": "covid"
+  },
+  {
+    "id": "lumbini",
+    "text": "Lumbini lies in Rupandehi District, rather than Kapilvastu District. The pilgrimage area includes the Maya Devi Temple and monasteries supported by Buddhist communities from different countries.",
+    "sourceId": "lumbini"
+  },
+  {
+    "id": "buddha",
+    "text": "Siddhartha Gautama is remembered as the founder of Buddhism. Buddhist tradition distinguishes his birthplace at Lumbini from Bodh Gaya, where he attained awakening.",
+    "sourceId": "buddha"
+  },
+  {
+    "id": "janakpur",
+    "text": "Janakpur is an important centre of Maithili language and culture. Its religious traditions connect it with Sita and the ancient kingdom of Mithila.",
+    "sourceId": "janakpur"
+  },
+  {
+    "id": "swayambhu",
+    "text": "Swayambhunath stands on a hill west of central Kathmandu. Its name is associated with the idea of something arising by itself, reflecting the site’s religious traditions.",
+    "sourceId": "swayambhu"
+  },
+  {
+    "id": "boudha",
+    "text": "Boudhanath’s huge stupa is laid out as a mandala. It is a major centre of Buddhist pilgrimage in the northeastern part of Kathmandu.",
+    "sourceId": "boudha"
+  },
+  {
+    "id": "pashupati",
+    "text": "Pashupatinath is dedicated to Shiva in the form of Pashupati. The wider religious complex extends along the Bagmati River and forms one of the Kathmandu Valley’s heritage monument zones.",
+    "sourceId": "pashupati"
+  },
+  {
+    "id": "changu",
+    "text": "Changu Narayan stands on a hill in Bhaktapur District and is dedicated to Vishnu. The temple is part of the Kathmandu Valley World Heritage property.",
+    "sourceId": "changu"
+  },
+  {
+    "id": "kathmandu",
+    "text": "Kathmandu Durbar Square combines temples with former royal palaces. Its richly carved buildings reflect the work of Newar artisans across successive reigns.",
+    "sourceId": "kathmandu"
+  },
+  {
+    "id": "patan",
+    "text": "Patan Durbar Square is at the centre of Lalitpur. Its former Malla palace faces a collection of temples and statues around the brick-paved square.",
+    "sourceId": "patan"
+  },
+  {
+    "id": "bhaktapur",
+    "text": "Bhaktapur Durbar Square was a royal palace complex before becoming a protected heritage area. Its history connects the city’s Malla rulers with later preservation and restoration work.",
+    "sourceId": "bhaktapur"
+  },
+  {
+    "id": "araniko",
+    "text": "Araniko carried artistic traditions from Nepal through Tibet to the Yuan court in China. The White Stupa at Beijing’s Miaoying Temple is one of his best-known works.",
+    "sourceId": "araniko"
+  },
+  {
+    "id": "calendar",
+    "text": "Nepal Sambat has appeared on coins, inscriptions, manuscripts and royal documents. It remains culturally important to Newar communities and their festivals.",
+    "sourceId": "calendar"
+  },
+  {
+    "id": "bikram",
+    "text": "Bikram Sambat runs roughly 56–57 years ahead of the Gregorian calendar. The difference changes during the year because the two calendars begin their years in different months.",
+    "sourceId": "bikram"
+  },
+  {
+    "id": "festivals",
+    "text": "Indra Jatra includes masked dances and displays of sacred images. The associated Kumari Jatra features the chariot procession of the living goddess Kumari.",
+    "sourceId": "festivals"
+  },
+  {
+    "id": "symbols",
+    "text": "Nepal’s flag combines two pennant shapes. Its non-rectangular outline distinguishes it from the rectangular national flags used by other countries.",
+    "sourceId": "symbols"
+  },
+  {
+    "id": "university",
+    "text": "Tribhuvan University was established in 1959 and is based in Kirtipur. It is Nepal’s oldest university.",
+    "sourceId": "university"
+  },
+  {
+    "id": "newspaper",
+    "text": "Gorkhapatra began as a weekly newspaper in 1901. It became a daily in 1961, long after its first issue appeared.",
+    "sourceId": "newspaper"
+  },
+  {
+    "id": "historians",
+    "text": "Baburam Acharya studied Nepal’s inscriptions and wrote a multi-volume biography of Prithvi Narayan Shah. He is remembered by the title Itihas Shiromani, honouring his work as a historian.",
+    "sourceId": "historians"
+  }
+]

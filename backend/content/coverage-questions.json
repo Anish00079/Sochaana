@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "np-coverage-early-terai-planned",
+    "category": "coverage-early-terai",
+    "prompt": "What do fortifications and settlement remains at Tilaurakot help historians study?",
+    "choices": [
+      "Modern municipal boundary formation",
+      "Rana-period military cantonment planning",
+      "Medieval temple restoration methods",
+      "Ancient urban organisation"
+    ],
+    "correct": 3,
+    "explanation": "The archaeological remains show a planned, fortified settlement; they provide evidence about how an ancient town was organised.",
+    "lesson": "What do fortifications and settlement remains at Tilaurakot help historians study?\n\nThe archaeological remains show a planned, fortified settlement; they provide evidence about how an ancient town was organised.",
+    "source": "https://whc.unesco.org/document/185683",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "facts": [
+      {
+        "text": "The archaeological remains show a planned, fortified settlement; they provide evidence about how an ancient town was organised.",
+        "title": "Tilaurakot conservation and nomination planning",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/document/185683",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-early-terai-deferred",
+    "category": "coverage-early-terai",
+    "prompt": "What did UNESCO decide about the Tilaurakot nomination in 2025?",
+    "choices": [
+      "Remove Lumbini from the List",
+      "Declare all excavations complete",
+      "Inscribe it immediately",
+      "Defer examination for further work"
+    ],
+    "correct": 3,
+    "explanation": "The 2025 committee decision requested further investigation and stronger dating evidence; nomination and inscription are different stages.",
+    "lesson": "What did UNESCO decide about the Tilaurakot nomination in 2025?\n\nThe 2025 committee decision requested further investigation and stronger dating evidence; nomination and inscription are different stages.",
+    "source": "https://whc.unesco.org/en/decisions/8953",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "facts": [
+      {
+        "text": "The 2025 committee decision requested further investigation and stronger dating evidence; nomination and inscription are different stages.",
+        "title": "Decision 47 COM 8B.19, 2025",
+        "publisher": "UNESCO World Heritage Committee",
+        "url": "https://whc.unesco.org/en/decisions/8953",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-early-terai-survey",
+    "category": "coverage-early-terai",
+    "prompt": "At Ramagrama, what did geophysical surveys reveal around the stupa?",
+    "choices": [
+      "A mapped colonial-era railway terminus",
+      "The documented foundations of a Rana palace",
+      "A confirmed medieval mint and coin workshop",
+      "Buried structures of a larger complex"
+    ],
+    "correct": 3,
+    "explanation": "UNESCO reports a monastic complex and a brick-edged tank below ground, showing that the visible stupa is part of a wider site.",
+    "lesson": "At Ramagrama, what did geophysical surveys reveal around the stupa?\n\nUNESCO reports a monastic complex and a brick-edged tank below ground, showing that the visible stupa is part of a wider site.",
+    "source": "https://www.unesco.org/en/articles/new-archaeological-explorations-ramagrama-begin",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "facts": [
+      {
+        "text": "UNESCO reports a monastic complex and a brick-edged tank below ground, showing that the visible stupa is part of a wider site.",
+        "title": "Archaeological explorations at Ramagrama",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/new-archaeological-explorations-ramagrama-begin",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-early-terai-risk",
+    "category": "coverage-early-terai",
+    "prompt": "Why map buried archaeology before building visitor facilities?",
+    "choices": [
+      "To protect remains from construction damage",
+      "To assign every object the same date",
+      "To prove every tradition literally",
+      "To replace excavation records with legends"
+    ],
+    "correct": 0,
+    "explanation": "Ramagrama risk mapping identifies vulnerable remains so development can be planned without destroying irreplaceable historical evidence.",
+    "lesson": "Why map buried archaeology before building visitor facilities?\n\nRamagrama risk mapping identifies vulnerable remains so development can be planned without destroying irreplaceable historical evidence.",
+    "source": "https://www.unesco.org/en/articles/new-archaeological-explorations-ramagrama-begin",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "facts": [
+      {
+        "text": "Ramagrama risk mapping identifies vulnerable remains so development can be planned without destroying irreplaceable historical evidence.",
+        "title": "Archaeological explorations at Ramagrama",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/new-archaeological-explorations-ramagrama-begin",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-early-terai-pillar",
+    "category": "coverage-early-terai",
+    "prompt": "Which kind of evidence at Lumbini directly records an ancient royal visit?",
+    "choices": [
+      "A modern excavation plan of the monastery",
+      "The inscription on Ashoka’s pillar",
+      "A later Buddhist pilgrimage narrative",
+      "A royal genealogy copied in the medieval period"
+    ],
+    "correct": 1,
+    "explanation": "The pillar inscription records Ashoka’s visit. An inscription is material evidence, distinct from a later retelling of an event.",
+    "lesson": "Which kind of evidence at Lumbini directly records an ancient royal visit?\n\nThe pillar inscription records Ashoka’s visit. An inscription is material evidence, distinct from a later retelling of an event.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "facts": [
+      {
+        "text": "The pillar inscription records Ashoka’s visit. An inscription is material evidence, distinct from a later retelling of an event.",
+        "title": "Lumbini",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-mithila-centre",
+    "category": "coverage-mithila",
+    "prompt": "Which city is a major centre of Mithila culture in Nepal?",
+    "choices": [
+      "Janakpur",
+      "Birgunj",
+      "Rajbiraj",
+      "Biratnagar"
+    ],
+    "correct": 0,
+    "explanation": "Janakpur connects Mithila cultural life with pilgrimage, artistic practice and the historical landscape of Nepal’s southern plains.",
+    "lesson": "Which city is a major centre of Mithila culture in Nepal?\n\nJanakpur connects Mithila cultural life with pilgrimage, artistic practice and the historical landscape of Nepal’s southern plains.",
+    "source": "https://ntb.gov.np/janakpur",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "facts": [
+      {
+        "text": "Janakpur connects Mithila cultural life with pilgrimage, artistic practice and the historical landscape of Nepal’s southern plains.",
+        "title": "Janakpur",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/janakpur",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-mithila-tradition",
+    "category": "coverage-mithila",
+    "prompt": "How should Sita’s association with Janakpur be presented in a history quiz?",
+    "choices": [
+      "As a surviving royal birth certificate",
+      "As proof of a twentieth-century battle",
+      "As a dated modern census finding",
+      "As a religious and literary tradition"
+    ],
+    "correct": 3,
+    "explanation": "The Janaki Temple submission attributes the association to religious literature. Reverence and archaeological dating answer different questions.",
+    "lesson": "How should Sita’s association with Janakpur be presented in a history quiz?\n\nThe Janaki Temple submission attributes the association to religious literature. Reverence and archaeological dating answer different questions.",
+    "source": "https://whc.unesco.org/en/tentativelists/5261/",
+    "kind": "belief",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "facts": [
+      {
+        "text": "The Janaki Temple submission attributes the association to religious literature. Reverence and archaeological dating answer different questions.",
+        "title": "Ram Janaki Temple: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5261/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-mithila-layers",
+    "category": "coverage-mithila",
+    "prompt": "Why distinguish a sacred site’s traditions from its present architecture?",
+    "choices": [
+      "Tradition always dates every brick",
+      "All buildings have the same age",
+      "The surviving building may be much later",
+      "Repairs erase all cultural meaning"
+    ],
+    "correct": 2,
+    "explanation": "The Janaki Temple description distinguishes older associations from later architecture; the age of a building is not the age of every story.",
+    "lesson": "Why distinguish a sacred site’s traditions from its present architecture?\n\nThe Janaki Temple description distinguishes older associations from later architecture; the age of a building is not the age of every story.",
+    "source": "https://whc.unesco.org/en/tentativelists/5261/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "facts": [
+      {
+        "text": "The Janaki Temple description distinguishes older associations from later architecture; the age of a building is not the age of every story.",
+        "title": "Ram Janaki Temple: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5261/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-mithila-painting",
+    "category": "coverage-mithila",
+    "prompt": "Which practice is especially associated with Mithila visual heritage?",
+    "choices": [
+      "Tibetan woodblock printing",
+      "Paubha painting",
+      "Mithila painting",
+      "Thangka painting"
+    ],
+    "correct": 2,
+    "explanation": "Mithila painting is part of the region’s living artistic heritage, bringing everyday life and cultural themes into visual expression.",
+    "lesson": "Which practice is especially associated with Mithila visual heritage?\n\nMithila painting is part of the region’s living artistic heritage, bringing everyday life and cultural themes into visual expression.",
+    "source": "https://ntb.gov.np/mithila-art",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "facts": [
+      {
+        "text": "Mithila painting is part of the region’s living artistic heritage, bringing everyday life and cultural themes into visual expression.",
+        "title": "Mithila Art",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/mithila-art",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-mithila-festival",
+    "category": "coverage-mithila",
+    "prompt": "What does Vivah Panchami commemorate in the Janakpur tradition?",
+    "choices": [
+      "The birth of Rama",
+      "The marriage of Sita and Rama",
+      "The birth of Sita",
+      "The return of Rama to Ayodhya"
+    ],
+    "correct": 1,
+    "explanation": "Vivah Panchami celebrates Sita and Rama’s marriage in religious tradition; it is not a modern political anniversary.",
+    "lesson": "What does Vivah Panchami commemorate in the Janakpur tradition?\n\nVivah Panchami celebrates Sita and Rama’s marriage in religious tradition; it is not a modern political anniversary.",
+    "source": "https://ntb.gov.np/en/janakpur-and-vivah-panchami",
+    "kind": "belief",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "facts": [
+      {
+        "text": "Vivah Panchami celebrates Sita and Rama’s marriage in religious tradition; it is not a modern political anniversary.",
+        "title": "Janakpur and Vivah Panchami",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/en/janakpur-and-vivah-panchami",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-east-vijayapur",
+    "category": "coverage-east",
+    "prompt": "Dharan’s municipal account identifies which place as a former Kirat capital?",
+    "choices": [
+      "Sinja",
+      "Hanuman Dhoka",
+      "Tansen",
+      "Vijayapur"
+    ],
+    "correct": 3,
+    "explanation": "The municipal introduction describes Vijayapur above Dharan as a former Kirat capital. This eastern history extends beyond valley dynasties.",
+    "lesson": "Dharan’s municipal account identifies which place as a former Kirat capital?\n\nThe municipal introduction describes Vijayapur above Dharan as a former Kirat capital. This eastern history extends beyond valley dynasties.",
+    "source": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "The municipal introduction describes Vijayapur above Dharan as a former Kirat capital. This eastern history extends beyond valley dynasties.",
+        "title": "Dharan: municipal introduction",
+        "publisher": "Dharan Submetropolitan City",
+        "url": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-east-district",
+    "category": "coverage-east",
+    "prompt": "Which district connects Dharan and Vijayapur’s historical landscape?",
+    "choices": [
+      "Dhankuta",
+      "Morang",
+      "Udayapur",
+      "Sunsari"
+    ],
+    "correct": 3,
+    "explanation": "Dharan is in Sunsari in eastern Nepal. Locating historical centres helps prevent treating Kathmandu’s story as the whole country’s past.",
+    "lesson": "Which district connects Dharan and Vijayapur’s historical landscape?\n\nDharan is in Sunsari in eastern Nepal. Locating historical centres helps prevent treating Kathmandu’s story as the whole country’s past.",
+    "source": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "Dharan is in Sunsari in eastern Nepal. Locating historical centres helps prevent treating Kathmandu’s story as the whole country’s past.",
+        "title": "Dharan: municipal introduction",
+        "publisher": "Dharan Submetropolitan City",
+        "url": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-east-old-market",
+    "category": "coverage-east",
+    "prompt": "Which ruler is associated with Dharan’s Chandra Nagar market in 1901?",
+    "choices": [
+      "Dev Shumsher",
+      "Juddha Shumsher",
+      "Bir Shumsher",
+      "Chandra Shumsher"
+    ],
+    "correct": 3,
+    "explanation": "The Film Development Board’s historical account links Chandra Shumsher to Chandra Nagar, the old market, in 1901.",
+    "lesson": "Which ruler is associated with Dharan’s Chandra Nagar market in 1901?\n\nThe Film Development Board’s historical account links Chandra Shumsher to Chandra Nagar, the old market, in 1901.",
+    "source": "https://www.film.gov.np/destination/36",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "The Film Development Board’s historical account links Chandra Shumsher to Chandra Nagar, the old market, in 1901.",
+        "title": "Dharan filming destination: historical background",
+        "publisher": "Film Development Board, Nepal",
+        "url": "https://www.film.gov.np/destination/36",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-east-new-market",
+    "category": "coverage-east",
+    "prompt": "Which Dharan market development is dated to 1937 in the government account?",
+    "choices": [
+      "Padma Nagar",
+      "Bir Nagar",
+      "Chandra Nagar",
+      "Juddha Nagar"
+    ],
+    "correct": 3,
+    "explanation": "The account dates Juddha Nagar, the new market, to 1937, distinguishing it from the earlier Chandra Nagar development.",
+    "lesson": "Which Dharan market development is dated to 1937 in the government account?\n\nThe account dates Juddha Nagar, the new market, to 1937, distinguishing it from the earlier Chandra Nagar development.",
+    "source": "https://www.film.gov.np/destination/36",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "The account dates Juddha Nagar, the new market, to 1937, distinguishing it from the earlier Chandra Nagar development.",
+        "title": "Dharan filming destination: historical background",
+        "publisher": "Film Development Board, Nepal",
+        "url": "https://www.film.gov.np/destination/36",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-east-compare",
+    "category": "coverage-east",
+    "prompt": "When a local account combines sacred stories and inscriptions, what should a learner do?",
+    "choices": [
+      "Discard every local source",
+      "Treat every story as an exact date",
+      "Assume all sites belong to one dynasty",
+      "Identify which claim each kind of evidence supports"
+    ],
+    "correct": 3,
+    "explanation": "Dharan’s introduction includes both sacred narratives and historical references. Comparing source types preserves meaning without inventing certainty.",
+    "lesson": "When a local account combines sacred stories and inscriptions, what should a learner do?\n\nDharan’s introduction includes both sacred narratives and historical references. Comparing source types preserves meaning without inventing certainty.",
+    "source": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "Dharan’s introduction includes both sacred narratives and historical references. Comparing source types preserves meaning without inventing certainty.",
+        "title": "Dharan: municipal introduction",
+        "publisher": "Dharan Submetropolitan City",
+        "url": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-farwest-forts",
+    "category": "coverage-farwest",
+    "prompt": "Which pair of historical sites is identified in Dadeldhura’s district introduction?",
+    "choices": [
+      "Ajaymerukot and Amargadhi Fort",
+      "Lo Manthang and Muktinath",
+      "Tilaurakot and Ramagrama",
+      "Nyatapola and Krishna Mandir"
+    ],
+    "correct": 0,
+    "explanation": "The district administration identifies Ajaymerukot and Amargadhi as important historical sites in Dadeldhura, anchoring a far-western heritage trail.",
+    "lesson": "Which pair of historical sites is identified in Dadeldhura’s district introduction?\n\nThe district administration identifies Ajaymerukot and Amargadhi as important historical sites in Dadeldhura, anchoring a far-western heritage trail.",
+    "source": "https://daodadeldhura.moha.gov.np/index.php/page/district-information",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "The district administration identifies Ajaymerukot and Amargadhi as important historical sites in Dadeldhura, anchoring a far-western heritage trail.",
+        "title": "Dadeldhura district introduction",
+        "publisher": "District Administration Office, Dadeldhura",
+        "url": "https://daodadeldhura.moha.gov.np/index.php/page/district-information",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-farwest-municipality",
+    "category": "coverage-farwest",
+    "prompt": "Ajaymerukot is a heritage site in which rural municipality?",
+    "choices": [
+      "Ganyapdhura",
+      "Amargadhi",
+      "Ajayameru",
+      "Nawadurga"
+    ],
+    "correct": 2,
+    "explanation": "Ajayameru’s municipal introduction includes Ajaymerukot among its culturally significant places in Dadeldhura.",
+    "lesson": "Ajaymerukot is a heritage site in which rural municipality?\n\nAjayameru’s municipal introduction includes Ajaymerukot among its culturally significant places in Dadeldhura.",
+    "source": "https://ajayamerumun.gov.np/node/48",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "Ajayameru’s municipal introduction includes Ajaymerukot among its culturally significant places in Dadeldhura.",
+        "title": "Ajayameru rural municipality introduction",
+        "publisher": "Ajayameru Rural Municipality",
+        "url": "https://ajayamerumun.gov.np/node/48",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-farwest-silgadhi",
+    "category": "coverage-farwest",
+    "prompt": "Which Doti town is associated with the Shaileshwari temple complex?",
+    "choices": [
+      "Dadeldhura",
+      "Chainpur",
+      "Silgadhi",
+      "Dipayal"
+    ],
+    "correct": 2,
+    "explanation": "Nepal Tourism Board locates Shaileshwari at Silgadhi in Doti, illustrating the importance of western hill pilgrimage centres.",
+    "lesson": "Which Doti town is associated with the Shaileshwari temple complex?\n\nNepal Tourism Board locates Shaileshwari at Silgadhi in Doti, illustrating the importance of western hill pilgrimage centres.",
+    "source": "https://ntb.gov.np/shaileshwari--doti-",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "Nepal Tourism Board locates Shaileshwari at Silgadhi in Doti, illustrating the importance of western hill pilgrimage centres.",
+        "title": "Shaileshwari, Doti",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/shaileshwari--doti-",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-farwest-gaura",
+    "category": "coverage-farwest",
+    "prompt": "Which festival appears in Ajayameru’s account of local cultural life?",
+    "choices": [
+      "Gaura",
+      "Yomari Punhi",
+      "Bisket Jatra",
+      "Indra Jatra"
+    ],
+    "correct": 0,
+    "explanation": "The municipality lists Gaura among locally observed festivals. Regional customs are part of history alongside forts and political institutions.",
+    "lesson": "Which festival appears in Ajayameru’s account of local cultural life?\n\nThe municipality lists Gaura among locally observed festivals. Regional customs are part of history alongside forts and political institutions.",
+    "source": "https://ajayamerumun.gov.np/node/48",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "The municipality lists Gaura among locally observed festivals. Regional customs are part of history alongside forts and political institutions.",
+        "title": "Ajayameru rural municipality introduction",
+        "publisher": "Ajayameru Rural Municipality",
+        "url": "https://ajayamerumun.gov.np/node/48",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-farwest-evidence",
+    "category": "coverage-farwest",
+    "prompt": "What is a responsible next step after locating a historical fort in a district guide?",
+    "choices": [
+      "Check dated records before assigning a founder or year",
+      "Invent a precise founding year",
+      "Use a modern photo as a birth record",
+      "Assume every fort was built by one king"
+    ],
+    "correct": 0,
+    "explanation": "A district guide establishes a site’s location and significance; exact chronology needs inscriptions, documents or archaeological investigation.",
+    "lesson": "What is a responsible next step after locating a historical fort in a district guide?\n\nA district guide establishes a site’s location and significance; exact chronology needs inscriptions, documents or archaeological investigation.",
+    "source": "https://daodadeldhura.moha.gov.np/index.php/page/district-information",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Regional kingdoms",
+    "facts": [
+      {
+        "text": "A district guide establishes a site’s location and significance; exact chronology needs inscriptions, documents or archaeological investigation.",
+        "title": "Dadeldhura district introduction",
+        "publisher": "District Administration Office, Dadeldhura",
+        "url": "https://daodadeldhura.moha.gov.np/index.php/page/district-information",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-himalayan-corridor",
+    "category": "coverage-himalayan",
+    "prompt": "Which river corridor is linked to Lo Manthang’s historic trade route?",
+    "choices": [
+      "Arun",
+      "Bheri",
+      "Marsyangdi",
+      "Kali Gandaki"
+    ],
+    "correct": 3,
+    "explanation": "The Lo Manthang submission places the walled city on a trade route along the Kali Gandaki through the Himalayas.",
+    "lesson": "Which river corridor is linked to Lo Manthang’s historic trade route?\n\nThe Lo Manthang submission places the walled city on a trade route along the Kali Gandaki through the Himalayas.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The Lo Manthang submission places the walled city on a trade route along the Kali Gandaki through the Himalayas.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-himalayan-structures",
+    "category": "coverage-himalayan",
+    "prompt": "What combination best reflects the historical functions of Lo Manthang?",
+    "choices": [
+      "Only a modern airport",
+      "Only an industrial seaport",
+      "Palace, monasteries and a trading settlement",
+      "Only a railway junction"
+    ],
+    "correct": 2,
+    "explanation": "The walled settlement contains a palace and monasteries and stands on a trade corridor, combining political, religious and economic roles.",
+    "lesson": "What combination best reflects the historical functions of Lo Manthang?\n\nThe walled settlement contains a palace and monasteries and stands on a trade corridor, combining political, religious and economic roles.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The walled settlement contains a palace and monasteries and stands on a trade corridor, combining political, religious and economic roles.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-himalayan-sinja",
+    "category": "coverage-himalayan",
+    "prompt": "Which regional kingdom’s capital is represented by the remains at Sinja?",
+    "choices": [
+      "The Rana premiership",
+      "The Karnata capital in Bara",
+      "The Khasa or Western Malla kingdom",
+      "The Kathmandu Malla court alone"
+    ],
+    "correct": 2,
+    "explanation": "The Sinja submission identifies remains of the Khasa capital, a reminder that medieval political centres also flourished in western Nepal.",
+    "lesson": "Which regional kingdom’s capital is represented by the remains at Sinja?\n\nThe Sinja submission identifies remains of the Khasa capital, a reminder that medieval political centres also flourished in western Nepal.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The Sinja submission identifies remains of the Khasa capital, a reminder that medieval political centres also flourished in western Nepal.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-himalayan-centuries",
+    "category": "coverage-himalayan",
+    "prompt": "Which period does the Sinja submission associate with the influential Khasa kingdom?",
+    "choices": [
+      "The twelfth to fourteenth centuries CE",
+      "The third millennium BCE",
+      "Only the year 2015",
+      "The twentieth century CE"
+    ],
+    "correct": 0,
+    "explanation": "The submitted description places the Khasa capital’s significance in the twelfth-to-fourteenth-century medieval setting, not in modern federal Nepal.",
+    "lesson": "Which period does the Sinja submission associate with the influential Khasa kingdom?\n\nThe submitted description places the Khasa capital’s significance in the twelfth-to-fourteenth-century medieval setting, not in modern federal Nepal.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The submitted description places the Khasa capital’s significance in the twelfth-to-fourteenth-century medieval setting, not in modern federal Nepal.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-himalayan-connected",
+    "category": "coverage-himalayan",
+    "prompt": "Why study a trading town such as Tansen alongside royal capitals?",
+    "choices": [
+      "Trade and craft also shaped regional history",
+      "Town history begins only with airports",
+      "Only palaces leave historical evidence",
+      "Markets had no connection with society"
+    ],
+    "correct": 0,
+    "explanation": "Tansen’s heritage account links its urban importance with exchange and craft, widening the study of history beyond changes of rulers.",
+    "lesson": "Why study a trading town such as Tansen alongside royal capitals?\n\nTansen’s heritage account links its urban importance with exchange and craft, widening the study of history beyond changes of rulers.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "Tansen’s heritage account links its urban importance with exchange and craft, widening the study of history beyond changes of rulers.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-labour-abolition",
+    "category": "coverage-labour",
+    "prompt": "In which year did Nepal announce the abolition of the Kamaiya system?",
+    "choices": [
+      "2000 CE",
+      "2001 CE",
+      "2002 CE",
+      "2003 CE"
+    ],
+    "correct": 0,
+    "explanation": "The ILO records the landmark government decision in July 2000. The announcement and later rehabilitation are separate parts of the history.",
+    "lesson": "In which year did Nepal announce the abolition of the Kamaiya system?\n\nThe ILO records the landmark government decision in July 2000. The announcement and later rehabilitation are separate parts of the history.",
+    "source": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-kathmandu/documents/publication/wcms_539492.pdf",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The ILO records the landmark government decision in July 2000. The announcement and later rehabilitation are separate parts of the history.",
+        "title": "Fifty years of ILO in Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-kathmandu/documents/publication/wcms_539492.pdf",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-labour-debt",
+    "category": "coverage-labour",
+    "prompt": "What mechanism helped keep families trapped in Kamaiya and Haliya labour?",
+    "choices": [
+      "Guaranteed equal wages",
+      "A freely chosen paid holiday",
+      "Universal land ownership",
+      "Debt obligations to landlords"
+    ],
+    "correct": 3,
+    "explanation": "The ILO describes debts and labour obligations that restricted families’ freedom. Such bonded labour is different from freely chosen employment.",
+    "lesson": "What mechanism helped keep families trapped in Kamaiya and Haliya labour?\n\nThe ILO describes debts and labour obligations that restricted families’ freedom. Such bonded labour is different from freely chosen employment.",
+    "source": "https://www.ilo.org/resource/article/hope-and-better-prospects-former-bonded-labourer-nepal",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The ILO describes debts and labour obligations that restricted families’ freedom. Such bonded labour is different from freely chosen employment.",
+        "title": "Hope and better prospects for a former bonded labourer",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/article/hope-and-better-prospects-former-bonded-labourer-nepal",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-labour-rehabilitation",
+    "category": "coverage-labour",
+    "prompt": "Why did former bonded labourers still need support after legal liberation?",
+    "choices": [
+      "Land and livelihood insecurity could continue",
+      "Every family automatically became wealthy",
+      "A declaration guaranteed every job",
+      "Education became unnecessary"
+    ],
+    "correct": 0,
+    "explanation": "The ILO documents continuing difficulties with land and employment, showing why a legal change alone does not complete social reform.",
+    "lesson": "Why did former bonded labourers still need support after legal liberation?\n\nThe ILO documents continuing difficulties with land and employment, showing why a legal change alone does not complete social reform.",
+    "source": "https://www.ilo.org/resource/article/hope-and-better-prospects-former-bonded-labourer-nepal",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The ILO documents continuing difficulties with land and employment, showing why a legal change alone does not complete social reform.",
+        "title": "Hope and better prospects for a former bonded labourer",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/article/hope-and-better-prospects-former-bonded-labourer-nepal",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-labour-sequence",
+    "category": "coverage-labour",
+    "prompt": "Which liberation came earlier in the ILO’s BS timeline: Kamaiya 2057 or Haliya 2065?",
+    "choices": [
+      "Neither is recorded",
+      "Kamaiya liberation",
+      "Both occurred in the same year",
+      "Haliya liberation"
+    ],
+    "correct": 1,
+    "explanation": "The ILO lists Kamaiya liberation in 2057 BS and Haliya liberation in 2065 BS. Comparing dates requires keeping the calendar consistent.",
+    "lesson": "Which liberation came earlier in the ILO’s BS timeline: Kamaiya 2057 or Haliya 2065?\n\nThe ILO lists Kamaiya liberation in 2057 BS and Haliya liberation in 2065 BS. Comparing dates requires keeping the calendar consistent.",
+    "source": "https://www.ilo.org/resource/news/ilo-launches-phase-ii-bridge-project-continue-its-support-addressing-forced",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The ILO lists Kamaiya liberation in 2057 BS and Haliya liberation in 2065 BS. Comparing dates requires keeping the calendar consistent.",
+        "title": "Bridge Project Phase II in Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/news/ilo-launches-phase-ii-bridge-project-continue-its-support-addressing-forced",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-labour-skills",
+    "category": "coverage-labour",
+    "prompt": "Which support does the ILO describe for rebuilding former bonded labourers’ livelihoods?",
+    "choices": [
+      "Skills training and decent work opportunities",
+      "Removing access to education",
+      "Banning all paid work",
+      "Restoring inherited labour debts"
+    ],
+    "correct": 0,
+    "explanation": "Training and access to decent work form part of rehabilitation efforts; social history includes people’s opportunities after a reform.",
+    "lesson": "Which support does the ILO describe for rebuilding former bonded labourers’ livelihoods?\n\nTraining and access to decent work form part of rehabilitation efforts; social history includes people’s opportunities after a reform.",
+    "source": "https://www.ilo.org/resource/news/ilo-launches-phase-ii-bridge-project-continue-its-support-addressing-forced",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Training and access to decent work form part of rehabilitation efforts; social history includes people’s opportunities after a reform.",
+        "title": "Bridge Project Phase II in Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/news/ilo-launches-phase-ii-bridge-project-continue-its-support-addressing-forced",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-education-college",
+    "category": "coverage-education",
+    "prompt": "Which institution opened in 1918 as a milestone in Nepal’s higher education?",
+    "choices": [
+      "Nepal Rastra Bank",
+      "Tri-Chandra College",
+      "Tribhuvan University",
+      "The Constituent Assembly"
+    ],
+    "correct": 1,
+    "explanation": "The university alumni history dates Tribhuvan-Chandra Intermediate College to 1918, before Nepal established its first university.",
+    "lesson": "Which institution opened in 1918 as a milestone in Nepal’s higher education?\n\nThe university alumni history dates Tribhuvan-Chandra Intermediate College to 1918, before Nepal established its first university.",
+    "source": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The university alumni history dates Tribhuvan-Chandra Intermediate College to 1918, before Nepal established its first university.",
+        "title": "History of higher education",
+        "publisher": "Tribhuvan University Alumni Association",
+        "url": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-education-university",
+    "category": "coverage-education",
+    "prompt": "Which year marks the establishment of Tribhuvan University?",
+    "choices": [
+      "1958 CE",
+      "1959 CE",
+      "1957 CE",
+      "1956 CE"
+    ],
+    "correct": 1,
+    "explanation": "Tribhuvan University gives 1959 as its founding year, an important institutional development in the period after Rana rule.",
+    "lesson": "Which year marks the establishment of Tribhuvan University?\n\nTribhuvan University gives 1959 as its founding year, an important institutional development in the period after Rana rule.",
+    "source": "https://tu.edu.np/pages/about-us-2",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "Tribhuvan University gives 1959 as its founding year, an important institutional development in the period after Rana rule.",
+        "title": "About Tribhuvan University",
+        "publisher": "Tribhuvan University",
+        "url": "https://tu.edu.np/pages/about-us-2",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-education-newspaper",
+    "category": "coverage-education",
+    "prompt": "Gorkhapatra began publication in which year CE?",
+    "choices": [
+      "1902",
+      "1901",
+      "1899",
+      "1900"
+    ],
+    "correct": 1,
+    "explanation": "Gorkhapatra’s founding records place its first weekly publication in 1901, during Dev Shumsher’s premiership.",
+    "lesson": "Gorkhapatra began publication in which year CE?\n\nGorkhapatra’s founding records place its first weekly publication in 1901, during Dev Shumsher’s premiership.",
+    "source": "https://gorkhapatraonline.com/index.php/categories/gorkhapatra-123-anniversary",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "Gorkhapatra’s founding records place its first weekly publication in 1901, during Dev Shumsher’s premiership.",
+        "title": "Gorkhapatra anniversary: founding records",
+        "publisher": "Gorkhapatra Corporation",
+        "url": "https://gorkhapatraonline.com/index.php/categories/gorkhapatra-123-anniversary",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-education-order",
+    "category": "coverage-education",
+    "prompt": "Which came first: Tri-Chandra College in 1918 or Tribhuvan University in 1959?",
+    "choices": [
+      "Tri-Chandra College",
+      "Tribhuvan University",
+      "Neither predates 2008",
+      "Both began in the same year"
+    ],
+    "correct": 0,
+    "explanation": "The college preceded the university. Comparing institutions shows that higher education developed through several stages rather than one founding event.",
+    "lesson": "Which came first: Tri-Chandra College in 1918 or Tribhuvan University in 1959?\n\nThe college preceded the university. Comparing institutions shows that higher education developed through several stages rather than one founding event.",
+    "source": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The college preceded the university. Comparing institutions shows that higher education developed through several stages rather than one founding event.",
+        "title": "History of higher education",
+        "publisher": "Tribhuvan University Alumni Association",
+        "url": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-education-archive",
+    "category": "coverage-education",
+    "prompt": "What can a dated newspaper issue help a historian investigate?",
+    "choices": [
+      "What was reported and how it was presented at that time",
+      "Only the history of the printing machine",
+      "Every unreported event with certainty",
+      "The exact beliefs of every reader"
+    ],
+    "correct": 0,
+    "explanation": "An archived issue is evidence of published reporting. Its selection and framing should be compared with other records and missing voices.",
+    "lesson": "What can a dated newspaper issue help a historian investigate?\n\nAn archived issue is evidence of published reporting. Its selection and framing should be compared with other records and missing voices.",
+    "source": "https://www.gorkhapatraonline.com/categories/gorkhapatra-history",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "An archived issue is evidence of published reporting. Its selection and framing should be compared with other records and missing voices.",
+        "title": "Historic issues of Gorkhapatra",
+        "publisher": "Gorkhapatra Corporation",
+        "url": "https://www.gorkhapatraonline.com/categories/gorkhapatra-history",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-economy-first-bank",
+    "category": "coverage-economy",
+    "prompt": "Which bank began operations in 1937 as Nepal’s first bank?",
+    "choices": [
+      "Rastriya Banijya Bank",
+      "Nepal Rastra Bank",
+      "Agricultural Development Bank",
+      "Nepal Bank Limited"
+    ],
+    "correct": 3,
+    "explanation": "Nepal Bank Limited records its establishment on 15 November 1937, marking the beginning of formal banking in Nepal.",
+    "lesson": "Which bank began operations in 1937 as Nepal’s first bank?\n\nNepal Bank Limited records its establishment on 15 November 1937, marking the beginning of formal banking in Nepal.",
+    "source": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "Nepal Bank Limited records its establishment on 15 November 1937, marking the beginning of formal banking in Nepal.",
+        "title": "Nepal Bank in brief",
+        "publisher": "Nepal Bank Limited",
+        "url": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-economy-central-bank",
+    "category": "coverage-economy",
+    "prompt": "Nepal Rastra Bank was established in which year?",
+    "choices": [
+      "1956 CE",
+      "1957 CE",
+      "1955 CE",
+      "1958 CE"
+    ],
+    "correct": 0,
+    "explanation": "Nepal Rastra Bank was established in 1956 under the 1955 Act, so the law’s year and the institution’s founding year differ.",
+    "lesson": "Nepal Rastra Bank was established in which year?\n\nNepal Rastra Bank was established in 1956 under the 1955 Act, so the law’s year and the institution’s founding year differ.",
+    "source": "https://www.nrb.org.np/about/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "Nepal Rastra Bank was established in 1956 under the 1955 Act, so the law’s year and the institution’s founding year differ.",
+        "title": "About Nepal Rastra Bank",
+        "publisher": "Nepal Rastra Bank",
+        "url": "https://www.nrb.org.np/about/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-economy-role",
+    "category": "coverage-economy",
+    "prompt": "Which description distinguishes Nepal Rastra Bank from an ordinary commercial bank?",
+    "choices": [
+      "It is a private moneylender",
+      "It is an airline corporation",
+      "It is a medieval coin mint only",
+      "It is Nepal’s central bank"
+    ],
+    "correct": 3,
+    "explanation": "NRB’s institutional history describes its central banking role, including monetary and financial responsibilities beyond ordinary retail banking.",
+    "lesson": "Which description distinguishes Nepal Rastra Bank from an ordinary commercial bank?\n\nNRB’s institutional history describes its central banking role, including monetary and financial responsibilities beyond ordinary retail banking.",
+    "source": "https://www.nrb.org.np/about/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "NRB’s institutional history describes its central banking role, including monetary and financial responsibilities beyond ordinary retail banking.",
+        "title": "About Nepal Rastra Bank",
+        "publisher": "Nepal Rastra Bank",
+        "url": "https://www.nrb.org.np/about/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-economy-before-banks",
+    "category": "coverage-economy",
+    "prompt": "Before Nepal Bank, who handled monetary transactions according to its history?",
+    "choices": [
+      "Modern mobile banking apps",
+      "The 1956 central bank",
+      "The 2015 provincial assemblies",
+      "Private dealers and trading centres"
+    ],
+    "correct": 3,
+    "explanation": "The bank’s introduction mentions private dealers and trading centres, showing that exchange existed before formal banking institutions.",
+    "lesson": "Before Nepal Bank, who handled monetary transactions according to its history?\n\nThe bank’s introduction mentions private dealers and trading centres, showing that exchange existed before formal banking institutions.",
+    "source": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The bank’s introduction mentions private dealers and trading centres, showing that exchange existed before formal banking institutions.",
+        "title": "Nepal Bank in brief",
+        "publisher": "Nepal Bank Limited",
+        "url": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-economy-purpose",
+    "category": "coverage-economy",
+    "prompt": "What problem did Nepal Bank’s founding statement seek to address?",
+    "choices": [
+      "The need to build medieval city walls",
+      "The absence of a royal army",
+      "The lack of a Buddhist pilgrimage route",
+      "The absence of banking services for economic activity"
+    ],
+    "correct": 3,
+    "explanation": "The founding account links the bank to economic development and service to the public, placing institutions within everyday economic history.",
+    "lesson": "What problem did Nepal Bank’s founding statement seek to address?\n\nThe founding account links the bank to economic development and service to the public, placing institutions within everyday economic history.",
+    "source": "https://www.nepalbank.com.np/history",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "cross-era",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The founding account links the bank to economic development and service to the public, placing institutions within everyday economic history.",
+        "title": "Founding history of Nepal Bank",
+        "publisher": "Nepal Bank Limited",
+        "url": "https://www.nepalbank.com.np/history",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-rights-untouchability",
+    "category": "coverage-rights",
+    "prompt": "Which article of the 2015 Constitution addresses untouchability and discrimination?",
+    "choices": [
+      "Article 56",
+      "Article 76",
+      "Article 24",
+      "Article 274"
+    ],
+    "correct": 2,
+    "explanation": "Article 24 sets out the right against untouchability and discrimination. It is distinct from the separate article on Dalit rights.",
+    "lesson": "Which article of the 2015 Constitution addresses untouchability and discrimination?\n\nArticle 24 sets out the right against untouchability and discrimination. It is distinct from the separate article on Dalit rights.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Article 24 sets out the right against untouchability and discrimination. It is distinct from the separate article on Dalit rights.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-rights-dalit",
+    "category": "coverage-rights",
+    "prompt": "Which article specifically sets out rights of Dalits in the 2015 Constitution?",
+    "choices": [
+      "Article 40",
+      "Article 56",
+      "Article 1",
+      "Article 275"
+    ],
+    "correct": 0,
+    "explanation": "Article 40 addresses Dalit rights, including participation and provisions concerning education, health, skills and livelihoods.",
+    "lesson": "Which article specifically sets out rights of Dalits in the 2015 Constitution?\n\nArticle 40 addresses Dalit rights, including participation and provisions concerning education, health, skills and livelihoods.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Article 40 addresses Dalit rights, including participation and provisions concerning education, health, skills and livelihoods.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-rights-women",
+    "category": "coverage-rights",
+    "prompt": "Which article sets out rights of women in the 2015 Constitution?",
+    "choices": [
+      "Article 274",
+      "Article 56",
+      "Article 38",
+      "Article 76"
+    ],
+    "correct": 2,
+    "explanation": "Article 38 addresses women’s rights. Studying its wording helps connect political change with demands for equality and participation.",
+    "lesson": "Which article sets out rights of women in the 2015 Constitution?\n\nArticle 38 addresses women’s rights. Studying its wording helps connect political change with demands for equality and participation.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Article 38 addresses women’s rights. Studying its wording helps connect political change with demands for equality and participation.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-rights-equality",
+    "category": "coverage-rights",
+    "prompt": "Which principle is the focus of Article 18 of the 2015 Constitution?",
+    "choices": [
+      "Hereditary premiership",
+      "Equality",
+      "Foreign military recruitment",
+      "Royal succession"
+    ],
+    "correct": 1,
+    "explanation": "Article 18 concerns equality. Constitutional rights provide a framework whose implementation must also be examined through lived experience.",
+    "lesson": "Which principle is the focus of Article 18 of the 2015 Constitution?\n\nArticle 18 concerns equality. Constitutional rights provide a framework whose implementation must also be examined through lived experience.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Article 18 concerns equality. Constitutional rights provide a framework whose implementation must also be examined through lived experience.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-rights-implementation",
+    "category": "coverage-rights",
+    "prompt": "What distinction matters when studying constitutional social reform?",
+    "choices": [
+      "A banknote and an aircraft",
+      "A legal guarantee and its practical implementation",
+      "A mountain and a river",
+      "A constitution and a weather forecast"
+    ],
+    "correct": 1,
+    "explanation": "A constitution records legal commitments. Whether people can exercise those rights requires evidence about institutions and social conditions.",
+    "lesson": "What distinction matters when studying constitutional social reform?\n\nA constitution records legal commitments. Whether people can exercise those rights requires evidence about institutions and social conditions.",
+    "source": "https://lawcommission.gov.np/content/13437/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "A constitution records legal commitments. Whether people can exercise those rights requires evidence about institutions and social conditions.",
+        "title": "Constitution of Nepal, 2015",
+        "publisher": "Nepal Law Commission",
+        "url": "https://lawcommission.gov.np/content/13437/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-representation-convention",
+    "category": "coverage-representation",
+    "prompt": "Which ILO convention did Nepal ratify in 2007 concerning indigenous peoples?",
+    "choices": [
+      "Convention 169",
+      "The UN Charter of 1945",
+      "The 1923 Nepal-Britain Treaty",
+      "The Sugauli Treaty"
+    ],
+    "correct": 0,
+    "explanation": "The ILO records Nepal’s 2007 ratification of Convention 169 on indigenous and tribal peoples, following debate and advocacy.",
+    "lesson": "Which ILO convention did Nepal ratify in 2007 concerning indigenous peoples?\n\nThe ILO records Nepal’s 2007 ratification of Convention 169 on indigenous and tribal peoples, following debate and advocacy.",
+    "source": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The ILO records Nepal’s 2007 ratification of Convention 169 on indigenous and tribal peoples, following debate and advocacy.",
+        "title": "Nepal ratifies Convention 169",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-representation-two-dates",
+    "category": "coverage-representation",
+    "prompt": "Why do 1989 and 2007 both appear in Nepal’s Convention 169 history?",
+    "choices": [
+      "They are two names for the same calendar year",
+      "The convention’s adoption and Nepal’s ratification were different events",
+      "Both are dates of local elections",
+      "Nepal ratified it before it existed"
+    ],
+    "correct": 1,
+    "explanation": "The convention was adopted internationally in 1989; Nepal ratified it in 2007. International adoption and national ratification are separate steps.",
+    "lesson": "Why do 1989 and 2007 both appear in Nepal’s Convention 169 history?\n\nThe convention was adopted internationally in 1989; Nepal ratified it in 2007. International adoption and national ratification are separate steps.",
+    "source": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The convention was adopted internationally in 1989; Nepal ratified it in 2007. International adoption and national ratification are separate steps.",
+        "title": "Nepal ratifies Convention 169",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-representation-ward-women",
+    "category": "coverage-representation",
+    "prompt": "Under the 2017 local election arrangement, how many of four elected ward members must be women?",
+    "choices": [
+      "All four",
+      "Three men only",
+      "None",
+      "Two"
+    ],
+    "correct": 3,
+    "explanation": "The ward-member arrangement reserves two of the four seats for women. The ward chair is a separate position.",
+    "lesson": "Under the 2017 local election arrangement, how many of four elected ward members must be women?\n\nThe ward-member arrangement reserves two of the four seats for women. The ward chair is a separate position.",
+    "source": "https://localgov.unwomen.org/country/NPL",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The ward-member arrangement reserves two of the four seats for women. The ward chair is a separate position.",
+        "title": "Nepal: women in local government",
+        "publisher": "UN Women",
+        "url": "https://localgov.unwomen.org/country/NPL",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-representation-dalit-seat",
+    "category": "coverage-representation",
+    "prompt": "One of the two reserved women’s ward-member seats is specifically for whom?",
+    "choices": [
+      "A hereditary noble",
+      "A former king",
+      "A Dalit woman",
+      "A foreign ambassador"
+    ],
+    "correct": 2,
+    "explanation": "The 2017 arrangement includes a seat for a Dalit woman, linking gender representation with the history of caste exclusion.",
+    "lesson": "One of the two reserved women’s ward-member seats is specifically for whom?\n\nThe 2017 arrangement includes a seat for a Dalit woman, linking gender representation with the history of caste exclusion.",
+    "source": "https://localgov.unwomen.org/country/NPL",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "The 2017 arrangement includes a seat for a Dalit woman, linking gender representation with the history of caste exclusion.",
+        "title": "Nepal: women in local government",
+        "publisher": "UN Women",
+        "url": "https://localgov.unwomen.org/country/NPL",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-representation-leadership",
+    "category": "coverage-representation",
+    "prompt": "Why include local Dalit women leaders in political history?",
+    "choices": [
+      "Political change also involves previously excluded communities",
+      "Elections erase all inequality immediately",
+      "Local representatives have no public role",
+      "Only national rulers make history"
+    ],
+    "correct": 0,
+    "explanation": "UN Women’s account of Laxmi Badi shows how local leadership and the struggle against exclusion belong within Nepal’s political history.",
+    "lesson": "Why include local Dalit women leaders in political history?\n\nUN Women’s account of Laxmi Badi shows how local leadership and the struggle against exclusion belong within Nepal’s political history.",
+    "source": "https://www.unwomen.org/en/news/stories/2021/3/what-leadership-looks-like-laxmi-badi",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "People & ideas",
+    "facts": [
+      {
+        "text": "UN Women’s account of Laxmi Badi shows how local leadership and the struggle against exclusion belong within Nepal’s political history.",
+        "title": "Laxmi Badi and local leadership",
+        "publisher": "UN Women",
+        "url": "https://www.unwomen.org/en/news/stories/2021/3/what-leadership-looks-like-laxmi-badi",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-transport-landing",
+    "category": "coverage-transport",
+    "prompt": "CAAN’s brief chronology marks which year as the formal beginning of aviation in Nepal?",
+    "choices": [
+      "1952 CE",
+      "1949 CE",
+      "1951 CE",
+      "1950 CE"
+    ],
+    "correct": 1,
+    "explanation": "CAAN’s chronology identifies the 1949 aircraft landing as a formal aviation milestone; this is distinct from later scheduled airline service.",
+    "lesson": "CAAN’s brief chronology marks which year as the formal beginning of aviation in Nepal?\n\nCAAN’s chronology identifies the 1949 aircraft landing as a formal aviation milestone; this is distinct from later scheduled airline service.",
+    "source": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "CAAN’s chronology identifies the 1949 aircraft landing as a formal aviation milestone; this is distinct from later scheduled airline service.",
+        "title": "Aviation history in brief",
+        "publisher": "Civil Aviation Authority of Nepal",
+        "url": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-transport-airline",
+    "category": "coverage-transport",
+    "prompt": "When was Royal Nepal Airlines Corporation established?",
+    "choices": [
+      "July 1956",
+      "July 1955",
+      "July 1957",
+      "July 1958"
+    ],
+    "correct": 3,
+    "explanation": "Nepal Airlines’ corporate history dates the corporation’s establishment to July 1958, initially with a single DC-3 aircraft.",
+    "lesson": "When was Royal Nepal Airlines Corporation established?\n\nNepal Airlines’ corporate history dates the corporation’s establishment to July 1958, initially with a single DC-3 aircraft.",
+    "source": "https://www.nepalairlines.com.np/corporate-overview",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "Nepal Airlines’ corporate history dates the corporation’s establishment to July 1958, initially with a single DC-3 aircraft.",
+        "title": "Corporate history",
+        "publisher": "Nepal Airlines Corporation",
+        "url": "https://www.nepalairlines.com.np/corporate-overview",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-transport-regulator",
+    "category": "coverage-transport",
+    "prompt": "Which institution was established as an autonomous aviation regulator on 31 December 1998?",
+    "choices": [
+      "Civil Aviation Authority of Nepal",
+      "Nepal Bank Limited",
+      "Tribhuvan University",
+      "The Constituent Assembly"
+    ],
+    "correct": 0,
+    "explanation": "CAAN’s institutional history dates its establishment to 31 December 1998. A regulator and an airline have different functions.",
+    "lesson": "Which institution was established as an autonomous aviation regulator on 31 December 1998?\n\nCAAN’s institutional history dates its establishment to 31 December 1998. A regulator and an airline have different functions.",
+    "source": "https://caanepal.gov.np/about/about-us",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "CAAN’s institutional history dates its establishment to 31 December 1998. A regulator and an airline have different functions.",
+        "title": "About CAAN",
+        "publisher": "Civil Aviation Authority of Nepal",
+        "url": "https://caanepal.gov.np/about/about-us",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-transport-aircraft",
+    "category": "coverage-transport",
+    "prompt": "Which aircraft type appears in Nepal Airlines’ account of its 1958 beginning?",
+    "choices": [
+      "DC-3",
+      "Boeing 787",
+      "Airbus A380",
+      "Concorde"
+    ],
+    "correct": 0,
+    "explanation": "The corporation began with a DC-3 according to its own historical account, long before the later aircraft in the other choices.",
+    "lesson": "Which aircraft type appears in Nepal Airlines’ account of its 1958 beginning?\n\nThe corporation began with a DC-3 according to its own historical account, long before the later aircraft in the other choices.",
+    "source": "https://www.nepalairlines.com.np/corporate-overview",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "The corporation began with a DC-3 according to its own historical account, long before the later aircraft in the other choices.",
+        "title": "Corporate history",
+        "publisher": "Nepal Airlines Corporation",
+        "url": "https://www.nepalairlines.com.np/corporate-overview",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-transport-milestones",
+    "category": "coverage-transport",
+    "prompt": "Why distinguish an early landing, an airline’s founding and a regulator’s creation?",
+    "choices": [
+      "They measure different stages of aviation development",
+      "Every airport is an airline",
+      "A landing automatically creates a regulator",
+      "They must always happen on the same day"
+    ],
+    "correct": 0,
+    "explanation": "Aviation histories record different kinds of milestones. Defining the event avoids contradictory claims about a single supposed beginning.",
+    "lesson": "Why distinguish an early landing, an airline’s founding and a regulator’s creation?\n\nAviation histories record different kinds of milestones. Defining the event avoids contradictory claims about a single supposed beginning.",
+    "source": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Trade & everyday life",
+    "facts": [
+      {
+        "text": "Aviation histories record different kinds of milestones. Defining the event avoids contradictory claims about a single supposed beginning.",
+        "title": "Aviation history in brief",
+        "publisher": "Civil Aviation Authority of Nepal",
+        "url": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-peace-federalism-agreement",
+    "category": "coverage-peace-federalism",
+    "prompt": "Which two parties signed the Comprehensive Peace Agreement in November 2006?",
+    "choices": [
+      "Nepal’s government and the CPN (Maoist)",
+      "Nepal Airlines and CAAN",
+      "Nepal Bank and Nepal Rastra Bank",
+      "The Malla courts of Patan and Bhaktapur"
+    ],
+    "correct": 0,
+    "explanation": "The UN Security Council welcomed the agreement signed on 21 November 2006 by the government and the CPN (Maoist).",
+    "lesson": "Which two parties signed the Comprehensive Peace Agreement in November 2006?\n\nThe UN Security Council welcomed the agreement signed on 21 November 2006 by the government and the CPN (Maoist).",
+    "source": "https://press.un.org/en/2006/sc8883.doc.htm",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The UN Security Council welcomed the agreement signed on 21 November 2006 by the government and the CPN (Maoist).",
+        "title": "Security Council welcomes the 2006 peace agreement",
+        "publisher": "United Nations",
+        "url": "https://press.un.org/en/2006/sc8883.doc.htm",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-peace-federalism-unmin",
+    "category": "coverage-peace-federalism",
+    "prompt": "What was part of UNMIN’s mandate under Resolution 1740 in 2007?",
+    "choices": [
+      "Appointing a hereditary prime minister",
+      "Monitoring arms management and supporting the electoral process",
+      "Replacing every local government",
+      "Ruling Nepal as a colony"
+    ],
+    "correct": 1,
+    "explanation": "Resolution 1740 established a political mission with monitoring and electoral-support tasks; it did not give the UN authority to govern Nepal.",
+    "lesson": "What was part of UNMIN’s mandate under Resolution 1740 in 2007?\n\nResolution 1740 established a political mission with monitoring and electoral-support tasks; it did not give the UN authority to govern Nepal.",
+    "source": "https://digitallibrary.un.org/record/593436?ln=en",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Resolution 1740 established a political mission with monitoring and electoral-support tasks; it did not give the UN authority to govern Nepal.",
+        "title": "Security Council Resolution 1740 (2007)",
+        "publisher": "United Nations Security Council",
+        "url": "https://digitallibrary.un.org/record/593436?ln=en",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-peace-federalism-assembly",
+    "category": "coverage-peace-federalism",
+    "prompt": "Which body declared Nepal a republic at its first meeting in 2008?",
+    "choices": [
+      "The World Heritage Committee",
+      "The Rana family council",
+      "Nepal Rastra Bank",
+      "The elected Constituent Assembly"
+    ],
+    "correct": 3,
+    "explanation": "Nepal’s 2008 UN statement describes the elected Constituent Assembly declaring a federal democratic republic at its first meeting.",
+    "lesson": "Which body declared Nepal a republic at its first meeting in 2008?\n\nNepal’s 2008 UN statement describes the elected Constituent Assembly declaring a federal democratic republic at its first meeting.",
+    "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Nepal’s 2008 UN statement describes the elected Constituent Assembly declaring a federal democratic republic at its first meeting.",
+        "title": "Nepal statement at the General Assembly, 2008",
+        "publisher": "United Nations",
+        "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-peace-federalism-levels",
+    "category": "coverage-peace-federalism",
+    "prompt": "Which three levels of government are identified by Article 56 of the 2015 Constitution?",
+    "choices": [
+      "Temple, monastery and palace",
+      "Federal, provincial and local",
+      "Royal, hereditary and colonial",
+      "Bank, university and airline"
+    ],
+    "correct": 1,
+    "explanation": "Article 56 sets out federal, provincial and local levels. Federal restructuring is a different development from the earlier peace agreement.",
+    "lesson": "Which three levels of government are identified by Article 56 of the 2015 Constitution?\n\nArticle 56 sets out federal, provincial and local levels. Federal restructuring is a different development from the earlier peace agreement.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "Article 56 sets out federal, provincial and local levels. Federal restructuring is a different development from the earlier peace agreement.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  },
+  {
+    "id": "np-coverage-peace-federalism-constitution-date",
+    "category": "coverage-peace-federalism",
+    "prompt": "Which date marks the promulgation of Nepal’s 2015 Constitution?",
+    "choices": [
+      "22 September 2015",
+      "20 September 2015",
+      "23 September 2015",
+      "21 September 2015"
+    ],
+    "correct": 1,
+    "explanation": "The Constitution was promulgated on 20 September 2015. This date should not be confused with the peace agreement or the republic declaration.",
+    "lesson": "Which date marks the promulgation of Nepal’s 2015 Constitution?\n\nThe Constitution was promulgated on 20 September 2015. This date should not be confused with the peace agreement or the republic declaration.",
+    "source": "https://lawcommission.gov.np/content/13437/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "facts": [
+      {
+        "text": "The Constitution was promulgated on 20 September 2015. This date should not be confused with the peace agreement or the republic declaration.",
+        "title": "Constitution of Nepal, 2015",
+        "publisher": "Nepal Law Commission",
+        "url": "https://lawcommission.gov.np/content/13437/",
+        "attribution": "SochaaNaa! original editorial notes",
+        "sourceNote": "Checked 22 September 2026. Dates are CE unless marked BS or BCE. Traditions are labelled; tentative listing does not mean World Heritage inscription."
+      }
+    ]
+  }
+]

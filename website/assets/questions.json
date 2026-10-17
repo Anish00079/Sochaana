@@ -1,0 +1,125 @@
+{
+  "nepal": [
+    {
+      "id": "geo-sagarmatha",
+      "prompt": "Which mountain is also known as Sagarmatha in Nepal?",
+      "choices": [
+        "Mount Everest",
+        "Annapurna",
+        "Dhaulagiri",
+        "Manaslu"
+      ],
+      "correct": 0,
+      "explanation": "Sagarmatha National Park includes Mount Everest, the world’s highest mountain.",
+      "source": "https://whc.unesco.org/en/list/120/"
+    },
+    {
+      "id": "history-lumbini",
+      "prompt": "Which place in Nepal is recognized by UNESCO as the birthplace of the Lord Buddha?",
+      "choices": [
+        "Janakpur",
+        "Lumbini",
+        "Pokhara",
+        "Gorkha"
+      ],
+      "correct": 1,
+      "explanation": "UNESCO lists Lumbini as the birthplace of the Lord Buddha.",
+      "source": "https://whc.unesco.org/en/list/666/"
+    },
+    {
+      "id": "arts-kathmandu",
+      "prompt": "The Durbar Squares of Kathmandu, Patan and Bhaktapur belong to which UNESCO World Heritage property?",
+      "choices": [
+        "Chitwan National Park",
+        "Lumbini",
+        "Kathmandu Valley",
+        "Sagarmatha National Park"
+      ],
+      "correct": 2,
+      "explanation": "Kathmandu Valley's UNESCO property includes the Durbar Squares of Kathmandu, Patan and Bhaktapur.",
+      "source": "https://whc.unesco.org/en/list/121/"
+    }
+  ],
+  "history": [
+    {
+      "id": "world-apollo-year",
+      "prompt": "In which year did Apollo 11 land people on the Moon?",
+      "choices": [
+        "1989 AD",
+        "1969 AD",
+        "1959 AD",
+        "1979 AD"
+      ],
+      "correct": 1,
+      "explanation": "Apollo 11 brought astronauts to the lunar surface in 1969 AD.",
+      "source": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "id": "world-apollo-first",
+      "prompt": "Who first stepped onto the Moon during Apollo 11?",
+      "choices": [
+        "Neil Armstrong",
+        "John Glenn",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "correct": 0,
+      "explanation": "Armstrong stepped onto the Moon first; Aldrin followed him.",
+      "source": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "id": "world-apollo-pilot",
+      "prompt": "Who piloted Apollo 11’s command module?",
+      "choices": [
+        "Buzz Aldrin",
+        "Alan Shepard",
+        "Michael Collins",
+        "Yuri Gagarin"
+      ],
+      "correct": 2,
+      "explanation": "Collins flew the command module while Armstrong and Aldrin visited the surface.",
+      "source": "https://www.nasa.gov/mission/apollo-11/"
+    }
+  ],
+  "science": [
+    {
+      "id": "world-knowledge-cosmology",
+      "prompt": "Which field studies the universe's large-scale structure and history?",
+      "choices": [
+        "Ecology",
+        "Cosmology",
+        "Geology",
+        "Meteorology"
+      ],
+      "correct": 1,
+      "explanation": "Cosmology investigates the universe as a whole, including its expansion and development.",
+      "source": "https://science.nasa.gov/universe/overview/"
+    },
+    {
+      "id": "world-knowledge-light-year",
+      "prompt": "What does a light-year measure?",
+      "choices": [
+        "Elapsed time",
+        "Distance",
+        "Brightness",
+        "Mass"
+      ],
+      "correct": 1,
+      "explanation": "A light-year is the distance light travels in a year, not a unit of time.",
+      "source": "https://science.nasa.gov/universe/overview/"
+    },
+    {
+      "id": "world-knowledge-galaxy",
+      "prompt": "What is the name of the galaxy containing our solar system?",
+      "choices": [
+        "Whirlpool",
+        "Triangulum",
+        "Milky Way",
+        "Andromeda"
+      ],
+      "correct": 2,
+      "explanation": "Our Sun is one of the stars in the Milky Way galaxy.",
+      "source": "https://science.nasa.gov/universe/overview/"
+    }
+  ]
+}

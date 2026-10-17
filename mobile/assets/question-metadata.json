@@ -1,0 +1,94 @@
+{
+  "world-apollo-year": {
+    "yearDate": "1969 AD",
+    "relatedPlace": "Moon",
+    "relatedPerson": "Neil Armstrong; Buzz Aldrin; Michael Collins",
+    "hint": "Think of the decade of the space race, before the 1970s."
+  },
+  "world-apollo-first": {
+    "yearDate": "1969 AD",
+    "relatedPlace": "Moon",
+    "relatedPerson": "Neil Armstrong; Buzz Aldrin; Michael Collins",
+    "hint": "Distinguish the first astronaut on the surface from the command-module pilot."
+  },
+  "world-apollo-pilot": {
+    "yearDate": "1969 AD",
+    "relatedPlace": "Moon",
+    "relatedPerson": "Neil Armstrong; Buzz Aldrin; Michael Collins",
+    "hint": "One crew member stayed in lunar orbit while the other two landed."
+  },
+  "world-apollo-return": {
+    "yearDate": "24 July 1969 AD",
+    "relatedPlace": "Earth",
+    "relatedPerson": "Neil Armstrong; Buzz Aldrin; Michael Collins",
+    "hint": "The return happened eight days after launch, in the same month."
+  },
+  "world-charter-year": {
+    "yearDate": "1215 AD",
+    "relatedPlace": "Runnymede",
+    "hint": "This charter belongs to the early thirteenth century."
+  },
+  "world-charter-place": {
+    "yearDate": "1215 AD",
+    "relatedPlace": "Runnymede",
+    "hint": "Look for a riverside meeting place in England."
+  },
+  "world-charter-principle": {
+    "yearDate": "1215 AD",
+    "relatedPlace": "Runnymede",
+    "hint": "Consider how the charter affected royal power."
+  },
+  "world-charter-seal": {
+    "yearDate": "1215 AD",
+    "relatedPlace": "Runnymede",
+    "hint": "Think about how a medieval document was authenticated."
+  },
+  "world-printing-printer": {
+    "yearDate": "Around 1455 AD",
+    "relatedPlace": "Mainz",
+    "relatedPerson": "Johann Gutenberg",
+    "hint": "Think of the workshop associated with movable metal type in Europe."
+  },
+  "world-printing-city": {
+    "yearDate": "Around 1455 AD",
+    "relatedPlace": "Mainz",
+    "relatedPerson": "Johann Gutenberg",
+    "hint": "Look for the German city associated with this workshop."
+  },
+  "world-printing-year": {
+    "yearDate": "Around 1455 AD",
+    "relatedPlace": "Mainz",
+    "relatedPerson": "Johann Gutenberg",
+    "hint": "Think of the middle of the fifteenth century."
+  },
+  "world-printing-type": {
+    "yearDate": "Around 1455 AD",
+    "relatedPlace": "Mainz",
+    "relatedPerson": "Johann Gutenberg",
+    "hint": "The letters could be rearranged and used again."
+  },
+  "world-surrender-date": {
+    "yearDate": "7 May 1945 AD",
+    "relatedPlace": "Reims",
+    "relatedPerson": "Alfred Jodl",
+    "hint": "The Reims signing came before the later Berlin signing."
+  },
+  "world-surrender-place": {
+    "yearDate": "7 May 1945 AD",
+    "relatedPlace": "Reims",
+    "relatedPerson": "Alfred Jodl",
+    "hint": "Look for the French location of Allied headquarters."
+  },
+  "world-surrender-signer": {
+    "yearDate": "7 May 1945 AD",
+    "relatedPlace": "Reims",
+    "relatedPerson": "Alfred Jodl",
+    "hint": "The question asks for the German representative, not an Allied commander."
+  },
+  "world-surrender-berlin": {
+    "yearDate": "1945 AD",
+    "relatedPlace": "Berlin",
+    "relatedPerson": null,
+    "hint": "A second signing followed the agreement made in France."
+  }
+}

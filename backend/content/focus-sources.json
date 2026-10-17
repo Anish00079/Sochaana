@@ -1,0 +1,206 @@
+{
+  "crafts": {
+    "title": "Cultural treasures of Nepal",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://trade.ntb.gov.np/wp-content/uploads/2023/04/cultural-treasures-of-nepal-inside.pdf",
+    "checked": "2026-09-22"
+  },
+  "ilam": {
+    "title": "Ilam and Kanyam tea landscapes",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/ilam",
+    "checked": "2026-09-22"
+  },
+  "geography": {
+    "title": "Geography of Nepal",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/plan-your-trip/about-nepal/geography",
+    "checked": "2026-09-22"
+  },
+  "provinces": {
+    "title": "The seven provinces",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/en/provinces",
+    "checked": "2026-09-22"
+  },
+  "rara": {
+    "title": "Rara Lake",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/rara",
+    "checked": "2026-09-22"
+  },
+  "chitwan": {
+    "title": "Chitwan National Park",
+    "publisher": "Department of National Parks and Wildlife Conservation",
+    "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+    "checked": "2026-09-22"
+  },
+  "sagarmatha": {
+    "title": "Sagarmatha National Park",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/120/",
+    "checked": "2026-09-22"
+  },
+  "glaciers": {
+    "title": "Decadal glacier observations in Nepal",
+    "publisher": "ICIMOD",
+    "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+    "checked": "2026-09-22"
+  },
+  "forests": {
+    "title": "Community forestry and landscape change in Dolakha",
+    "publisher": "ICIMOD",
+    "url": "https://lib.icimod.org/records/ycn0x-30x49",
+    "checked": "2026-09-22"
+  },
+  "farms": {
+    "title": "Crop diversification in Nepal",
+    "publisher": "Food and Agriculture Organization",
+    "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+    "checked": "2026-09-22"
+  },
+  "soil": {
+    "title": "Plant nutrient management in Nepal",
+    "publisher": "Food and Agriculture Organization",
+    "url": "https://www.fao.org/4/ag120e/ag120e10.htm",
+    "checked": "2026-09-22"
+  },
+  "migration": {
+    "title": "Intermediaries in labour migration from Nepal",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+    "checked": "2026-09-22"
+  },
+  "nrb": {
+    "title": "Annual Report 2024/25, published 2026",
+    "publisher": "Nepal Rastra Bank",
+    "url": "https://www.nrb.org.np/contents/uploads/2026/05/Annual-Report-2024-25-English.pdf",
+    "checked": "2026-09-22"
+  },
+  "census": {
+    "title": "National Population and Housing Census 2021",
+    "publisher": "National Statistics Office",
+    "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/National%20Report_English.pdf",
+    "checked": "2026-09-22"
+  },
+  "languages": {
+    "title": "Caste, ethnicity, language and religion: Census 2021",
+    "publisher": "National Statistics Office",
+    "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+    "checked": "2026-09-22"
+  },
+  "film": {
+    "title": "Kathmandu, Creative City of Film",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/creative-cities/kathmandu",
+    "checked": "2026-09-22"
+  },
+  "music": {
+    "title": "Lalitpur, Creative City of Music",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/creative-cities/lalitpur",
+    "checked": "2026-09-22"
+  },
+  "creative": {
+    "title": "Cultural and creative industries in the Kathmandu Valley",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+    "checked": "2026-09-22"
+  },
+  "power": {
+    "title": "Generation Directorate Annual Report 2021/22",
+    "publisher": "Nepal Electricity Authority",
+    "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+    "checked": "2026-09-22"
+  },
+  "health": {
+    "title": "A sense of security: community health volunteers",
+    "publisher": "UNICEF Nepal",
+    "url": "https://www.unicef.org/nepal/stories/sense-security",
+    "checked": "2026-09-22"
+  },
+  "education": {
+    "title": "Powering education, January 2026",
+    "publisher": "UNDP",
+    "url": "https://www.undp.org/asia-pacific/stories/powering-education",
+    "checked": "2026-09-22"
+  },
+  "satellite": {
+    "title": "NepaliSat-1 deployed from Kibo, June 2019",
+    "publisher": "Japan Aerospace Exploration Agency",
+    "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+    "checked": "2026-09-22"
+  },
+  "sport": {
+    "title": "Scotland v Nepal, 17 February 2026",
+    "publisher": "International Cricket Council",
+    "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+    "checked": "2026-09-22"
+  },
+  "sport2024": {
+    "title": "Nepal at the 2024 T20 World Cup",
+    "publisher": "International Cricket Council",
+    "url": "https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-rain-delays-toss-in-florida-as-sri-lanka-and-nepal-chase-first-victory/",
+    "checked": "2026-09-22"
+  },
+  "un": {
+    "title": "Nepal’s multilateral affairs",
+    "publisher": "Ministry of Foreign Affairs, Nepal",
+    "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+    "checked": "2026-09-22"
+  },
+  "constitution": {
+    "title": "Constitution of Nepal, 2015",
+    "publisher": "Nepal Law Commission",
+    "url": "https://lawcommission.gov.np/content/13437/",
+    "checked": "2026-09-22"
+  },
+  "indigenous": {
+    "title": "Nepal ratifies Convention 169",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+    "checked": "2026-09-22"
+  },
+  "tu": {
+    "title": "About Tribhuvan University",
+    "publisher": "Tribhuvan University",
+    "url": "https://tu.edu.np/pages/about-us-2",
+    "checked": "2026-09-22"
+  },
+  "bank": {
+    "title": "Nepal Bank in brief",
+    "publisher": "Nepal Bank Limited",
+    "url": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+    "checked": "2026-09-22"
+  },
+  "aviation": {
+    "title": "Aviation history in brief",
+    "publisher": "Civil Aviation Authority of Nepal",
+    "url": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+    "checked": "2026-09-22"
+  },
+  "shah-2026": {
+    "title": "Congratulations on Balendra Shah taking office, 27 March 2026",
+    "publisher": "Ministry of Foreign Affairs, Japan",
+    "url": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+    "checked": "2026-09-22"
+  },
+  "election-2026": {
+    "title": "Online platforms in the 2026 House election: final report",
+    "publisher": "UNDP",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+    "checked": "2026-09-22"
+  },
+  "floods-2026": {
+    "title": "Nepal flood response appeal, 4 September 2026",
+    "publisher": "United Nations in Nepal",
+    "url": "https://nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal",
+    "checked": "2026-09-22"
+  },
+  "ldc": {
+    "title": "Nepal graduation readiness assessment",
+    "publisher": "United Nations OHRLLS",
+    "url": "https://www.un.org/ohrlls/news/nepal-graduation-readiness-assessment",
+    "checked": "2026-09-22"
+  }
+}

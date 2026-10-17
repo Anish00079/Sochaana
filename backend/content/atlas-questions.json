@@ -1,0 +1,2114 @@
+[
+  {
+    "id": "np-atlas-evidence-pillar-record",
+    "category": "atlas-evidence",
+    "prompt": "Which object at Lumbini records Ashoka's visit?",
+    "choices": [
+      "A wooden chariot",
+      "A copper roof",
+      "An inscribed pillar",
+      "A painted royal throne"
+    ],
+    "correct": 2,
+    "explanation": "The pillar inscription connects Lumbini with Ashoka's pilgrimage in the third century BCE.",
+    "lesson": "Which object at Lumbini records Ashoka's visit?\n\nThe pillar inscription connects Lumbini with Ashoka's pilgrimage in the third century BCE.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The pillar inscription connects Lumbini with Ashoka's pilgrimage in the third century BCE.",
+        "title": "Lumbini: archaeology and pilgrimage",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-pilgrimage-layers",
+    "category": "atlas-evidence",
+    "prompt": "What do Lumbini's layers of monasteries and stupas help trace?",
+    "choices": [
+      "A long history of pilgrimage",
+      "The route of the Sugauli boundary",
+      "The founding of Gorkha",
+      "The start of the Rana premiership"
+    ],
+    "correct": 0,
+    "explanation": "Archaeological layers at Lumbini show repeated religious activity across many centuries.",
+    "lesson": "What do Lumbini's layers of monasteries and stupas help trace?\n\nArchaeological layers at Lumbini show repeated religious activity across many centuries.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Archaeological layers at Lumbini show repeated religious activity across many centuries.",
+        "title": "Lumbini: archaeology and pilgrimage",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-maurya",
+    "category": "atlas-evidence",
+    "prompt": "Ashoka, whose pillar stands at Lumbini, belonged to which imperial dynasty?",
+    "choices": [
+      "Rana",
+      "Gupta",
+      "Mughal",
+      "Maurya"
+    ],
+    "correct": 3,
+    "explanation": "Ashoka was a Mauryan emperor; his commemorative pillar is a surviving historical record.",
+    "lesson": "Ashoka, whose pillar stands at Lumbini, belonged to which imperial dynasty?\n\nAshoka was a Mauryan emperor; his commemorative pillar is a surviving historical record.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Ashoka was a Mauryan emperor; his commemorative pillar is a surviving historical record.",
+        "title": "Lumbini: archaeology and pilgrimage",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-terai-evidence",
+    "category": "atlas-evidence",
+    "prompt": "The archaeological site of Lumbini lies in which broad landscape?",
+    "choices": [
+      "Upper Mustang plateau",
+      "Southern Terai plains",
+      "Kathmandu's northern ridge",
+      "Khumbu glaciers"
+    ],
+    "correct": 1,
+    "explanation": "Lumbini's sacred archaeological area is in Nepal's southern plains, below the Himalayan hills.",
+    "lesson": "The archaeological site of Lumbini lies in which broad landscape?\n\nLumbini's sacred archaeological area is in Nepal's southern plains, below the Himalayan hills.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Lumbini's sacred archaeological area is in Nepal's southern plains, below the Himalayan hills.",
+        "title": "Lumbini: archaeology and pilgrimage",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-dated-inscription",
+    "category": "atlas-evidence",
+    "prompt": "Which valley monument zone contains an inscription from the fifth century CE?",
+    "choices": [
+      "Pashupati",
+      "Boudhanath",
+      "Changu Narayan",
+      "Hanuman Dhoka"
+    ],
+    "correct": 2,
+    "explanation": "Changu Narayan preserves an early inscription, useful evidence for the valley's historic period.",
+    "lesson": "Which valley monument zone contains an inscription from the fifth century CE?\n\nChangu Narayan preserves an early inscription, useful evidence for the valley's historic period.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+    "facts": [
+      {
+        "text": "Changu Narayan preserves an early inscription, useful evidence for the valley's historic period.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-urban-evidence",
+    "category": "atlas-evidence",
+    "prompt": "What do the three Durbar Squares preserve together with temples and palaces?",
+    "choices": [
+      "Only modern offices",
+      "Historic public spaces",
+      "Only military trenches",
+      "Only royal tombs"
+    ],
+    "correct": 1,
+    "explanation": "The squares are urban ensembles: public space is part of their historical significance.",
+    "lesson": "What do the three Durbar Squares preserve together with temples and palaces?\n\nThe squares are urban ensembles: public space is part of their historical significance.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+    "facts": [
+      {
+        "text": "The squares are urban ensembles: public space is part of their historical significance.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-religions",
+    "category": "atlas-evidence",
+    "prompt": "Which two religious traditions prominently shaped the valley's monument zones?",
+    "choices": [
+      "Jainism and Zoroastrianism",
+      "Christianity and Islam",
+      "Shinto and Taoism",
+      "Hinduism and Buddhism"
+    ],
+    "correct": 3,
+    "explanation": "The listed monuments reflect intertwined Hindu and Buddhist artistic and religious traditions.",
+    "lesson": "Which two religious traditions prominently shaped the valley's monument zones?\n\nThe listed monuments reflect intertwined Hindu and Buddhist artistic and religious traditions.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+    "facts": [
+      {
+        "text": "The listed monuments reflect intertwined Hindu and Buddhist artistic and religious traditions.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-evidence-zone-pair",
+    "category": "atlas-evidence",
+    "prompt": "Which pair consists of Buddhist stupa monument zones in the Kathmandu Valley property?",
+    "choices": [
+      "Pashupati and Changu Narayan",
+      "Hanuman Dhoka and Pashupati",
+      "Patan and Bhaktapur",
+      "Swayambhu and Boudhanath"
+    ],
+    "correct": 3,
+    "explanation": "Swayambhu and Boudhanath are the property's two major stupa ensembles.",
+    "lesson": "Which pair consists of Buddhist stupa monument zones in the Kathmandu Valley property?\n\nSwayambhu and Boudhanath are the property's two major stupa ensembles.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+    "facts": [
+      {
+        "text": "Swayambhu and Boudhanath are the property's two major stupa ensembles.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "ancient",
+    "theme": "Evidence & archaeology",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-water-pipes",
+    "category": "atlas-west",
+    "prompt": "What excavated objects reveal a developed water system at ancient Sinja?",
+    "choices": [
+      "Iron railway tracks",
+      "Glass diving bells",
+      "Earthen pipes",
+      "Steel turbines"
+    ],
+    "correct": 2,
+    "explanation": "Earthen pipes at Sinja provide evidence of water engineering in the historic settlement.",
+    "lesson": "What excavated objects reveal a developed water system at ancient Sinja?\n\nEarthen pipes at Sinja provide evidence of water engineering in the historic settlement.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/sinja.jpg",
+    "alt": "Sinja Valley, Jumla",
+    "credit": "Bharat Bandhu Thapa 1 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Earthen pipes at Sinja provide evidence of water engineering in the historic settlement.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-hima",
+    "category": "atlas-west",
+    "prompt": "Which river is named beside Sinja's caves and Buddhist remains?",
+    "choices": [
+      "Bagmati",
+      "Hima",
+      "Mechi",
+      "Arun"
+    ],
+    "correct": 1,
+    "explanation": "The submission places caves with Buddhist chaityas across the Hima River from Sinja.",
+    "lesson": "Which river is named beside Sinja's caves and Buddhist remains?\n\nThe submission places caves with Buddhist chaityas across the Hima River from Sinja.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/sinja.jpg",
+    "alt": "Sinja Valley, Jumla",
+    "credit": "Bharat Bandhu Thapa 1 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The submission places caves with Buddhist chaityas across the Hima River from Sinja.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-capital-remains",
+    "category": "atlas-west",
+    "prompt": "Sinja's palace and settlement remains belonged to which medieval power?",
+    "choices": [
+      "Malla kingdom of Patan",
+      "Western Khasa kingdom",
+      "Kingdom of Lo",
+      "Karnata kingdom of Simraungadh"
+    ],
+    "correct": 1,
+    "explanation": "Sinja was a centre of the western Khasa kingdom, distinct from the valley Malla courts.",
+    "lesson": "Sinja's palace and settlement remains belonged to which medieval power?\n\nSinja was a centre of the western Khasa kingdom, distinct from the valley Malla courts.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/sinja.jpg",
+    "alt": "Sinja Valley, Jumla",
+    "credit": "Bharat Bandhu Thapa 1 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Sinja was a centre of the western Khasa kingdom, distinct from the valley Malla courts.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-baise",
+    "category": "atlas-west",
+    "prompt": "What does the name Baise refer to in the successor kingdoms of western Nepal?",
+    "choices": [
+      "Seven kingdoms",
+      "Twenty-two kingdoms",
+      "Twenty-four kingdoms",
+      "Twelve kingdoms"
+    ],
+    "correct": 1,
+    "explanation": "After Khasa power fragmented, the western region included the Baise, or twenty-two, kingdoms.",
+    "lesson": "What does the name Baise refer to in the successor kingdoms of western Nepal?\n\nAfter Khasa power fragmented, the western region included the Baise, or twenty-two, kingdoms.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/sinja.jpg",
+    "alt": "Sinja Valley, Jumla",
+    "credit": "Bharat Bandhu Thapa 1 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "After Khasa power fragmented, the western region included the Baise, or twenty-two, kingdoms.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-masonry",
+    "category": "atlas-west",
+    "prompt": "Which construction method characterizes the Bhurti temples?",
+    "choices": [
+      "Dry stone masonry",
+      "Reinforced concrete frames",
+      "Cast-iron panels",
+      "Bamboo lattice and paper"
+    ],
+    "correct": 0,
+    "explanation": "Bhurti's stone construction is associated with the Panchadeval tradition of the Khasa region.",
+    "lesson": "Which construction method characterizes the Bhurti temples?\n\nBhurti's stone construction is associated with the Panchadeval tradition of the Khasa region.",
+    "source": "https://whc.unesco.org/en/tentativelists/5264/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-bhurti.jpg",
+    "alt": "Stone temples of the Bhurti complex, Dailekh",
+    "credit": "Bharat Bandhu Thapa · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Bhurti's stone construction is associated with the Panchadeval tradition of the Khasa region.",
+        "title": "Bhurti temples: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5264/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-uncertainty",
+    "category": "atlas-west",
+    "prompt": "What does Nepal's tentative-list submission say about Bhurti's exact founder and date?",
+    "choices": [
+      "They are recorded on every roof",
+      "They are not known",
+      "They are fixed at 1768",
+      "They are documented as Rana work"
+    ],
+    "correct": 1,
+    "explanation": "The submission leaves the founder and exact construction date unresolved; a precise attribution would overstate the evidence.",
+    "lesson": "What does Nepal's tentative-list submission say about Bhurti's exact founder and date?\n\nThe submission leaves the founder and exact construction date unresolved; a precise attribution would overstate the evidence.",
+    "source": "https://whc.unesco.org/en/tentativelists/5264/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-bhurti.jpg",
+    "alt": "Stone temples of the Bhurti complex, Dailekh",
+    "credit": "Bharat Bandhu Thapa · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The submission leaves the founder and exact construction date unresolved; a precise attribution would overstate the evidence.",
+        "title": "Bhurti temples: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5264/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-ensemble",
+    "category": "atlas-west",
+    "prompt": "How many monuments make up the Bhurti ensemble in the submission?",
+    "choices": [
+      "7",
+      "12",
+      "22",
+      "55"
+    ],
+    "correct": 2,
+    "explanation": "The Bhurti description records twenty-two monuments in this western Nepal temple ensemble.",
+    "lesson": "How many monuments make up the Bhurti ensemble in the submission?\n\nThe Bhurti description records twenty-two monuments in this western Nepal temple ensemble.",
+    "source": "https://whc.unesco.org/en/tentativelists/5264/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-bhurti.jpg",
+    "alt": "Stone temples of the Bhurti complex, Dailekh",
+    "credit": "Bharat Bandhu Thapa · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The Bhurti description records twenty-two monuments in this western Nepal temple ensemble.",
+        "title": "Bhurti temples: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5264/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-west-district",
+    "category": "atlas-west",
+    "prompt": "Which district contains the Bhurti temple complex?",
+    "choices": [
+      "Dhanusha",
+      "Bhaktapur",
+      "Mustang",
+      "Dailekh"
+    ],
+    "correct": 3,
+    "explanation": "Bhurti is in Dailekh; its architecture broadens the story beyond Kathmandu's palace squares.",
+    "lesson": "Which district contains the Bhurti temple complex?\n\nBhurti is in Dailekh; its architecture broadens the story beyond Kathmandu's palace squares.",
+    "source": "https://whc.unesco.org/en/tentativelists/5264/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-bhurti.jpg",
+    "alt": "Stone temples of the Bhurti complex, Dailekh",
+    "credit": "Bharat Bandhu Thapa · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Bhurti is in Dailekh; its architecture broadens the story beyond Kathmandu's palace squares.",
+        "title": "Bhurti temples: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5264/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Regional kingdoms",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-river-route",
+    "category": "atlas-routes",
+    "prompt": "Lo Manthang stood on a historic trade route along which river?",
+    "choices": [
+      "Mechi",
+      "Kankai",
+      "Bagmati",
+      "Kali Gandaki"
+    ],
+    "correct": 3,
+    "explanation": "The Kali Gandaki corridor linked Lo Manthang with travel and exchange through the Himalayas.",
+    "lesson": "Lo Manthang stood on a historic trade route along which river?\n\nThe Kali Gandaki corridor linked Lo Manthang with travel and exchange through the Himalayas.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-lo.jpg",
+    "alt": "Fields and the settlement of Lo Manthang, Mustang",
+    "credit": "Nirojsedhai · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Kali Gandaki corridor linked Lo Manthang with travel and exchange through the Himalayas.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-walls",
+    "category": "atlas-routes",
+    "prompt": "What material characterizes Lo Manthang's enclosing wall?",
+    "choices": [
+      "Cast iron",
+      "Glass blocks",
+      "Reinforced concrete",
+      "Earth"
+    ],
+    "correct": 3,
+    "explanation": "An earthen enclosure surrounds the compact settlement, an important part of Lo's built heritage.",
+    "lesson": "What material characterizes Lo Manthang's enclosing wall?\n\nAn earthen enclosure surrounds the compact settlement, an important part of Lo's built heritage.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-lo.jpg",
+    "alt": "Fields and the settlement of Lo Manthang, Mustang",
+    "credit": "Nirojsedhai · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "An earthen enclosure surrounds the compact settlement, an important part of Lo's built heritage.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-monastery-era",
+    "category": "atlas-routes",
+    "prompt": "Jampa Lakhang and Thupchen Lakhang are dated to which century in the submission?",
+    "choices": [
+      "Ninth",
+      "Eighteenth",
+      "Twentieth",
+      "Fifteenth"
+    ],
+    "correct": 3,
+    "explanation": "These two monasteries belong to the fifteenth-century fabric described for the walled city.",
+    "lesson": "Jampa Lakhang and Thupchen Lakhang are dated to which century in the submission?\n\nThese two monasteries belong to the fifteenth-century fabric described for the walled city.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-lo.jpg",
+    "alt": "Fields and the settlement of Lo Manthang, Mustang",
+    "credit": "Nirojsedhai · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "These two monasteries belong to the fifteenth-century fabric described for the walled city.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-choede",
+    "category": "atlas-routes",
+    "prompt": "Which monastery is dated to the eighteenth century, later than Jampa and Thupchen?",
+    "choices": [
+      "Chilancho Vihar",
+      "Itum Bahal",
+      "Kwa Bahal",
+      "Choede Lakhang"
+    ],
+    "correct": 3,
+    "explanation": "The description distinguishes eighteenth-century Choede Lakhang from Lo's earlier monasteries.",
+    "lesson": "Which monastery is dated to the eighteenth century, later than Jampa and Thupchen?\n\nThe description distinguishes eighteenth-century Choede Lakhang from Lo's earlier monasteries.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-lo.jpg",
+    "alt": "Fields and the settlement of Lo Manthang, Mustang",
+    "credit": "Nirojsedhai · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The description distinguishes eighteenth-century Choede Lakhang from Lo's earlier monasteries.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-magarat",
+    "category": "atlas-routes",
+    "prompt": "What did Bara Magarat designate in the Tansen region's early history?",
+    "choices": [
+      "Seven provincial capitals",
+      "Twenty-two Rana districts",
+      "Three valley courts",
+      "Twelve Magar-administered territories"
+    ],
+    "correct": 3,
+    "explanation": "The Tansen submission links the region's early history with twelve territories under Magar rulers.",
+    "lesson": "What did Bara Magarat designate in the Tansen region's early history?\n\nThe Tansen submission links the region's early history with twelve territories under Magar rulers.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-tansen.jpg",
+    "alt": "Evening view of Tansen, Palpa",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Tansen submission links the region's early history with twelve territories under Magar rulers.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-craft",
+    "category": "atlas-routes",
+    "prompt": "Which pair of crafts helped Tansen develop as a market centre?",
+    "choices": [
+      "Papermaking and porcelain alone",
+      "Glassmaking and silk diving",
+      "Metalwork and dhaka cloth",
+      "Shipbuilding and coral carving"
+    ],
+    "correct": 2,
+    "explanation": "Newar traders and artisans helped shape Tansen through metalworking and dhaka textile production.",
+    "lesson": "Which pair of crafts helped Tansen develop as a market centre?\n\nNewar traders and artisans helped shape Tansen through metalworking and dhaka textile production.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-tansen.jpg",
+    "alt": "Evening view of Tansen, Palpa",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Newar traders and artisans helped shape Tansen through metalworking and dhaka textile production.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-hill",
+    "category": "atlas-routes",
+    "prompt": "On which hill's southern slope did historic Tansen develop?",
+    "choices": [
+      "Pulchowki",
+      "Shreenagar",
+      "Shivapuri",
+      "Nagarjun"
+    ],
+    "correct": 1,
+    "explanation": "Tansen's hillside setting is on Shreenagar, giving the trading town its distinctive terrain.",
+    "lesson": "On which hill's southern slope did historic Tansen develop?\n\nTansen's hillside setting is on Shreenagar, giving the trading town its distinctive terrain.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-tansen.jpg",
+    "alt": "Evening view of Tansen, Palpa",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Tansen's hillside setting is on Shreenagar, giving the trading town its distinctive terrain.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-routes-sen",
+    "category": "atlas-routes",
+    "prompt": "Tansen's surviving ruins include remains associated with which ruling house?",
+    "choices": [
+      "Licchavi",
+      "Karnata",
+      "Maurya",
+      "Sen"
+    ],
+    "correct": 3,
+    "explanation": "The submission identifies Sen-period remains as one layer in Tansen's longer urban history.",
+    "lesson": "Tansen's surviving ruins include remains associated with which ruling house?\n\nThe submission identifies Sen-period remains as one layer in Tansen's longer urban history.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-tansen.jpg",
+    "alt": "Evening view of Tansen, Palpa",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The submission identifies Sen-period remains as one layer in Tansen's longer urban history.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-rivers",
+    "category": "atlas-settlements",
+    "prompt": "Which two rivers meet at Panauti's sacred confluence in the heritage description?",
+    "choices": [
+      "Trishuli and Marsyangdi",
+      "Seti and Madi",
+      "Bagmati and Bishnumati",
+      "Roshi and Punyamati"
+    ],
+    "correct": 3,
+    "explanation": "Panauti's temple ensemble stands at the meeting of the Roshi and Punyamati rivers.",
+    "lesson": "Which two rivers meet at Panauti's sacred confluence in the heritage description?\n\nPanauti's temple ensemble stands at the meeting of the Roshi and Punyamati rivers.",
+    "source": "https://whc.unesco.org/en/tentativelists/839/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-panauti.jpg",
+    "alt": "The historic core of Panauti",
+    "credit": "WrackAce · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Panauti's temple ensemble stands at the meeting of the Roshi and Punyamati rivers.",
+        "title": "Panauti: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/839/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-principal",
+    "category": "atlas-settlements",
+    "prompt": "Which is the principal temple named in Panauti's architectural complex?",
+    "choices": [
+      "Kasthamandap",
+      "Krishna Mandir of Patan",
+      "Nyatapola",
+      "Indreshwar Mahadev"
+    ],
+    "correct": 3,
+    "explanation": "Indreshwar Mahadev anchors Panauti's historic complex of temples and traditional buildings.",
+    "lesson": "Which is the principal temple named in Panauti's architectural complex?\n\nIndreshwar Mahadev anchors Panauti's historic complex of temples and traditional buildings.",
+    "source": "https://whc.unesco.org/en/tentativelists/839/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-panauti.jpg",
+    "alt": "The historic core of Panauti",
+    "credit": "WrackAce · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Indreshwar Mahadev anchors Panauti's historic complex of temples and traditional buildings.",
+        "title": "Panauti: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/839/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-origin-year",
+    "category": "atlas-settlements",
+    "prompt": "The submission dates the original Indreshwar Mahadev temple to which year CE?",
+    "choices": [
+      "1293",
+      "1292",
+      "1291",
+      "1294"
+    ],
+    "correct": 3,
+    "explanation": "The source gives 1294 for the original temple; this is not a claim that every surviving part is original.",
+    "lesson": "The submission dates the original Indreshwar Mahadev temple to which year CE?\n\nThe source gives 1294 for the original temple; this is not a claim that every surviving part is original.",
+    "source": "https://whc.unesco.org/en/tentativelists/839/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-panauti.jpg",
+    "alt": "The historic core of Panauti",
+    "credit": "WrackAce · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The source gives 1294 for the original temple; this is not a claim that every surviving part is original.",
+        "title": "Panauti: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/839/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-brahmayani",
+    "category": "atlas-settlements",
+    "prompt": "Panauti's Brahmayani temple is associated with which century in the description?",
+    "choices": [
+      "Seventeenth",
+      "Fifth",
+      "Twentieth",
+      "Ninth"
+    ],
+    "correct": 0,
+    "explanation": "The Brahmayani temple represents a later layer within Panauti's medieval architectural setting.",
+    "lesson": "Panauti's Brahmayani temple is associated with which century in the description?\n\nThe Brahmayani temple represents a later layer within Panauti's medieval architectural setting.",
+    "source": "https://whc.unesco.org/en/tentativelists/839/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-panauti.jpg",
+    "alt": "The historic core of Panauti",
+    "credit": "WrackAce · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Brahmayani temple represents a later layer within Panauti's medieval architectural setting.",
+        "title": "Panauti: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/839/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-industry",
+    "category": "atlas-settlements",
+    "prompt": "Which industry is central to Khokana's living heritage?",
+    "choices": [
+      "Mustard-oil production",
+      "Carpet dyeing alone",
+      "Iron smelting",
+      "Tea processing"
+    ],
+    "correct": 0,
+    "explanation": "Khokana's mustard-oil industry connects everyday work with the village's cultural history.",
+    "lesson": "Which industry is central to Khokana's living heritage?\n\nKhokana's mustard-oil industry connects everyday work with the village's cultural history.",
+    "source": "https://whc.unesco.org/en/tentativelists/844/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-khokana.jpg",
+    "alt": "Dyo Pukhu pond in Khokana, Lalitpur",
+    "credit": "Krish Dulal · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Khokana's mustard-oil industry connects everyday work with the village's cultural history.",
+        "title": "Khokana: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/844/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-planning",
+    "category": "atlas-settlements",
+    "prompt": "Which features are highlighted in Khokana's settlement pattern?",
+    "choices": [
+      "Moats and sea docks",
+      "Glacial canals and igloos",
+      "Grid highways and flyovers",
+      "Drainage and chowks"
+    ],
+    "correct": 3,
+    "explanation": "The settlement description highlights drainage and courtyards as elements of village planning.",
+    "lesson": "Which features are highlighted in Khokana's settlement pattern?\n\nThe settlement description highlights drainage and courtyards as elements of village planning.",
+    "source": "https://whc.unesco.org/en/tentativelists/844/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-khokana.jpg",
+    "alt": "Dyo Pukhu pond in Khokana, Lalitpur",
+    "credit": "Krish Dulal · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The settlement description highlights drainage and courtyards as elements of village planning.",
+        "title": "Khokana: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/844/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-sacred",
+    "category": "atlas-settlements",
+    "prompt": "Which combination of sacred structures is recorded in Khokana?",
+    "choices": [
+      "Chaityas and a Mother Goddess temple",
+      "Only royal tombs",
+      "Only observatories",
+      "Only cave monasteries"
+    ],
+    "correct": 0,
+    "explanation": "Khokana's built heritage includes Buddhist chaityas and a shrine to a Mother Goddess.",
+    "lesson": "Which combination of sacred structures is recorded in Khokana?\n\nKhokana's built heritage includes Buddhist chaityas and a shrine to a Mother Goddess.",
+    "source": "https://whc.unesco.org/en/tentativelists/844/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-khokana.jpg",
+    "alt": "Dyo Pukhu pond in Khokana, Lalitpur",
+    "credit": "Krish Dulal · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Khokana's built heritage includes Buddhist chaityas and a shrine to a Mother Goddess.",
+        "title": "Khokana: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/844/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-settlements-district",
+    "category": "atlas-settlements",
+    "prompt": "Khokana's tentative-list entry places the village in which district?",
+    "choices": [
+      "Palpa",
+      "Jumla",
+      "Gorkha",
+      "Lalitpur"
+    ],
+    "correct": 3,
+    "explanation": "Khokana belongs to Lalitpur district and preserves a distinct village-scale heritage.",
+    "lesson": "Khokana's tentative-list entry places the village in which district?\n\nKhokana belongs to Lalitpur district and preserves a distinct village-scale heritage.",
+    "source": "https://whc.unesco.org/en/tentativelists/844/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-khokana.jpg",
+    "alt": "Dyo Pukhu pond in Khokana, Lalitpur",
+    "credit": "Krish Dulal · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Khokana belongs to Lalitpur district and preserves a distinct village-scale heritage.",
+        "title": "Khokana: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/844/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "medieval",
+    "theme": "Trade & everyday life",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-cave",
+    "category": "atlas-forts",
+    "prompt": "Which cave belongs to the Gorkha palace heritage complex?",
+    "choices": [
+      "Gupteshwar cave",
+      "Mahendra cave",
+      "Gorakhnath cave",
+      "Maratika cave"
+    ],
+    "correct": 2,
+    "explanation": "Gorkha's hilltop ensemble includes a palace, Gorakhnath cave and the Kalika temple.",
+    "lesson": "Which cave belongs to the Gorkha palace heritage complex?\n\nGorkha's hilltop ensemble includes a palace, Gorakhnath cave and the Kalika temple.",
+    "source": "https://whc.unesco.org/en/tentativelists/842/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Gorkha's hilltop ensemble includes a palace, Gorakhnath cave and the Kalika temple.",
+        "title": "Gorkha palace: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/842/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-setting",
+    "category": "atlas-forts",
+    "prompt": "Which landscape setting defines the historic Gorkha palace complex?",
+    "choices": [
+      "A hilltop",
+      "A lake island",
+      "A glacial basin",
+      "A coastal promontory"
+    ],
+    "correct": 0,
+    "explanation": "The Gorkha submission emphasizes the hilltop setting of its palace and sacred monuments.",
+    "lesson": "Which landscape setting defines the historic Gorkha palace complex?\n\nThe Gorkha submission emphasizes the hilltop setting of its palace and sacred monuments.",
+    "source": "https://whc.unesco.org/en/tentativelists/842/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Gorkha submission emphasizes the hilltop setting of its palace and sacred monuments.",
+        "title": "Gorkha palace: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/842/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-corridor",
+    "category": "atlas-forts",
+    "prompt": "Nuwakot Palace stood along a historic route linking Kathmandu Valley with where?",
+    "choices": [
+      "Bhutan's eastern border",
+      "Sri Lanka",
+      "Tibet",
+      "Bengal's coast"
+    ],
+    "correct": 2,
+    "explanation": "Nuwakot occupied a strategic corridor on the route between the valley and Tibet.",
+    "lesson": "Nuwakot Palace stood along a historic route linking Kathmandu Valley with where?\n\nNuwakot occupied a strategic corridor on the route between the valley and Tibet.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/nuwakot-tower.jpg",
+    "alt": "The seven-storey palace at Nuwakot",
+    "credit": "SachinBnz · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Nuwakot occupied a strategic corridor on the route between the valley and Tibet.",
+        "title": "Nuwakot palace: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5260/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-style",
+    "category": "atlas-forts",
+    "prompt": "Which architectural influence is identified in the eighteenth-century Nuwakot palace?",
+    "choices": [
+      "Malla style",
+      "Mughal charbagh only",
+      "Modernist concrete",
+      "Gothic revival"
+    ],
+    "correct": 0,
+    "explanation": "The palace combines Malla architectural influence with fort-like characteristics.",
+    "lesson": "Which architectural influence is identified in the eighteenth-century Nuwakot palace?\n\nThe palace combines Malla architectural influence with fort-like characteristics.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/nuwakot-tower.jpg",
+    "alt": "The seven-storey palace at Nuwakot",
+    "credit": "SachinBnz · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The palace combines Malla architectural influence with fort-like characteristics.",
+        "title": "Nuwakot palace: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5260/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-shrine",
+    "category": "atlas-forts",
+    "prompt": "Which shrine is singled out as prominent within the Nuwakot complex?",
+    "choices": [
+      "Bhairab Temple",
+      "Tal Barahi",
+      "Janaki Mandir",
+      "Maya Devi Temple"
+    ],
+    "correct": 0,
+    "explanation": "The Bhairab shrine is one of the temples associated with the Nuwakot palace ensemble.",
+    "lesson": "Which shrine is singled out as prominent within the Nuwakot complex?\n\nThe Bhairab shrine is one of the temples associated with the Nuwakot palace ensemble.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/nuwakot-tower.jpg",
+    "alt": "The seven-storey palace at Nuwakot",
+    "credit": "SachinBnz · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Bhairab shrine is one of the temples associated with the Nuwakot palace ensemble.",
+        "title": "Nuwakot palace: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5260/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-ridge",
+    "category": "atlas-forts",
+    "prompt": "Which terrain shaped medieval Kirtipur's settlement?",
+    "choices": [
+      "A narrow ridge",
+      "A wide delta",
+      "A glacial moraine",
+      "A coral island"
+    ],
+    "correct": 0,
+    "explanation": "Kirtipur developed along a ridge southwest of Kathmandu Valley, with defensive characteristics.",
+    "lesson": "Which terrain shaped medieval Kirtipur's settlement?\n\nKirtipur developed along a ridge southwest of Kathmandu Valley, with defensive characteristics.",
+    "source": "https://whc.unesco.org/en/tentativelists/5258/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-kirtipur.jpg",
+    "alt": "Carved wooden window at Bagh Bhairab Temple, Kirtipur",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Kirtipur developed along a ridge southwest of Kathmandu Valley, with defensive characteristics.",
+        "title": "Kirtipur: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5258/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-vihar",
+    "category": "atlas-forts",
+    "prompt": "Which monastery is included among Kirtipur's listed monuments?",
+    "choices": [
+      "Choede Lakhang",
+      "Jampa Lakhang",
+      "Chilancho Vihar",
+      "Thupchen Lakhang"
+    ],
+    "correct": 2,
+    "explanation": "Chilancho Vihar is among the Buddhist monuments in Kirtipur's historic settlement.",
+    "lesson": "Which monastery is included among Kirtipur's listed monuments?\n\nChilancho Vihar is among the Buddhist monuments in Kirtipur's historic settlement.",
+    "source": "https://whc.unesco.org/en/tentativelists/5258/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/atlas-kirtipur.jpg",
+    "alt": "Carved wooden window at Bagh Bhairab Temple, Kirtipur",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Chilancho Vihar is among the Buddhist monuments in Kirtipur's historic settlement.",
+        "title": "Kirtipur: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5258/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-forts-conquest-context",
+    "category": "atlas-forts",
+    "prompt": "Why was Gorkha's capture of Kirtipur historically significant?",
+    "choices": [
+      "It created the United Nations mission",
+      "It established Rana hereditary rule",
+      "It ended the 2006 conflict",
+      "It was pivotal to Nepal's unification"
+    ],
+    "correct": 3,
+    "explanation": "The settlement's heritage description links its capture with the Gorkha-led unification campaign.",
+    "lesson": "Why was Gorkha's capture of Kirtipur historically significant?\n\nThe settlement's heritage description links its capture with the Gorkha-led unification campaign.",
+    "source": "https://whc.unesco.org/en/tentativelists/5258/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/atlas-kirtipur.jpg",
+    "alt": "Carved wooden window at Bagh Bhairab Temple, Kirtipur",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The settlement's heritage description links its capture with the Gorkha-led unification campaign.",
+        "title": "Kirtipur: tentative-list submission",
+        "publisher": "Department of Archaeology, Nepal / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5258/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "unification",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-legation",
+    "category": "atlas-diplomacy",
+    "prompt": "Where did Nepal establish its first diplomatic legation in 1934?",
+    "choices": [
+      "Washington, DC",
+      "London",
+      "Beijing",
+      "Tokyo"
+    ],
+    "correct": 1,
+    "explanation": "Nepal established a legation in London in 1934, a milestone in formal overseas representation.",
+    "lesson": "Where did Nepal establish its first diplomatic legation in 1934?\n\nNepal established a legation in London in 1934, a milestone in formal overseas representation.",
+    "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-singha.jpg",
+    "alt": "Singha Durbar",
+    "credit": "Krish Dulal at Nepali Wikipedia · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "Nepal established a legation in London in 1934, a milestone in formal overseas representation.",
+        "title": "Nepal–United Kingdom relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-envoy",
+    "category": "atlas-diplomacy",
+    "prompt": "After the 1923 friendship treaty, Britain's representative in Kathmandu was raised to what rank?",
+    "choices": [
+      "Viceroy",
+      "Provincial governor",
+      "Envoy",
+      "Governor-General"
+    ],
+    "correct": 2,
+    "explanation": "The treaty was followed by an upgrade of the British representative to envoy status.",
+    "lesson": "After the 1923 friendship treaty, Britain's representative in Kathmandu was raised to what rank?\n\nThe treaty was followed by an upgrade of the British representative to envoy status.",
+    "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-singha.jpg",
+    "alt": "Singha Durbar",
+    "credit": "Krish Dulal at Nepali Wikipedia · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The treaty was followed by an upgrade of the British representative to envoy status.",
+        "title": "Nepal–United Kingdom relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-ambassadors",
+    "category": "atlas-diplomacy",
+    "prompt": "In what year were Nepal–UK representatives raised to ambassador rank?",
+    "choices": [
+      "1945",
+      "1946",
+      "1947",
+      "1948"
+    ],
+    "correct": 2,
+    "explanation": "The two countries elevated their diplomatic representatives to ambassador level in 1947.",
+    "lesson": "In what year were Nepal–UK representatives raised to ambassador rank?\n\nThe two countries elevated their diplomatic representatives to ambassador level in 1947.",
+    "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-singha.jpg",
+    "alt": "Singha Durbar",
+    "credit": "Krish Dulal at Nepali Wikipedia · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The two countries elevated their diplomatic representatives to ambassador level in 1947.",
+        "title": "Nepal–United Kingdom relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-treaty-provision",
+    "category": "atlas-diplomacy",
+    "prompt": "Which arrangement was provided for by the 1816 Treaty of Sugauli?",
+    "choices": [
+      "Exchange of accredited ministers",
+      "Abolition of the Shah monarchy",
+      "A single shared parliament",
+      "Nepal's UN membership"
+    ],
+    "correct": 0,
+    "explanation": "The Foreign Ministry links the treaty with reciprocal diplomatic representation at the two courts.",
+    "lesson": "Which arrangement was provided for by the 1816 Treaty of Sugauli?\n\nThe Foreign Ministry links the treaty with reciprocal diplomatic representation at the two courts.",
+    "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-singha.jpg",
+    "alt": "Singha Durbar",
+    "credit": "Krish Dulal at Nepali Wikipedia · CC BY-SA 3.0",
+    "facts": [
+      {
+        "text": "The Foreign Ministry links the treaty with reciprocal diplomatic representation at the two courts.",
+        "title": "Nepal–United Kingdom relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-second-partner",
+    "category": "atlas-diplomacy",
+    "prompt": "Which country became Nepal's second diplomatic partner after Britain?",
+    "choices": [
+      "China",
+      "Japan",
+      "France",
+      "United States"
+    ],
+    "correct": 3,
+    "explanation": "Nepal established diplomatic ties with the United States on 25 April 1947, after its ties with Britain.",
+    "lesson": "Which country became Nepal's second diplomatic partner after Britain?\n\nNepal established diplomatic ties with the United States on 25 April 1947, after its ties with Britain.",
+    "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Nepal established diplomatic ties with the United States on 25 April 1947, after its ties with Britain.",
+        "title": "Nepal–US relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-washington",
+    "category": "atlas-diplomacy",
+    "prompt": "Nepal opened its embassy in Washington, DC in which year?",
+    "choices": [
+      "1957",
+      "1956",
+      "1959",
+      "1958"
+    ],
+    "correct": 3,
+    "explanation": "The Washington embassy opened in February 1958, after bilateral relations had been established.",
+    "lesson": "Nepal opened its embassy in Washington, DC in which year?\n\nThe Washington embassy opened in February 1958, after bilateral relations had been established.",
+    "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The Washington embassy opened in February 1958, after bilateral relations had been established.",
+        "title": "Nepal–US relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-mission",
+    "category": "atlas-diplomacy",
+    "prompt": "In which city did Nepal establish its permanent UN mission in 1956?",
+    "choices": [
+      "Geneva",
+      "New York",
+      "Vienna",
+      "Paris"
+    ],
+    "correct": 1,
+    "explanation": "Nepal opened its New York mission in 1956, following admission to the United Nations.",
+    "lesson": "In which city did Nepal establish its permanent UN mission in 1956?\n\nNepal opened its New York mission in 1956, following admission to the United Nations.",
+    "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Nepal opened its New York mission in 1956, following admission to the United Nations.",
+        "title": "Nepal–US relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-diplomacy-un-date",
+    "category": "atlas-diplomacy",
+    "prompt": "Which date marks Nepal's admission to the United Nations?",
+    "choices": [
+      "16 December 1955",
+      "15 December 1955",
+      "13 December 1955",
+      "14 December 1955"
+    ],
+    "correct": 3,
+    "explanation": "UN membership in December 1955 preceded the establishment of Nepal's permanent mission.",
+    "lesson": "Which date marks Nepal's admission to the United Nations?\n\nUN membership in December 1955 preceded the establishment of Nepal's permanent mission.",
+    "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "UN membership in December 1955 preceded the establishment of Nepal's permanent mission.",
+        "title": "Nepal–US relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Power & diplomacy",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-election-coup",
+    "category": "atlas-transition",
+    "prompt": "Which sequence correctly describes Nepal's 1959–1960 political events?",
+    "choices": [
+      "Republic, then Rana restoration",
+      "Royal dismissal, then the first election",
+      "Peace accord, then UN admission",
+      "Elected government, then royal dismissal"
+    ],
+    "correct": 3,
+    "explanation": "The 1959 elected government was dismissed by King Mahendra in 1960.",
+    "lesson": "Which sequence correctly describes Nepal's 1959–1960 political events?\n\nThe 1959 elected government was dismissed by King Mahendra in 1960.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain",
+    "facts": [
+      {
+        "text": "The 1959 elected government was dismissed by King Mahendra in 1960.",
+        "title": "History of Nepal",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-1990-outcome",
+    "category": "atlas-transition",
+    "prompt": "What political arrangement followed the 1990 People's Movement?",
+    "choices": [
+      "Immediate abolition of monarchy",
+      "Hereditary Rana premiership",
+      "Multiparty constitutional monarchy",
+      "A single-party republic"
+    ],
+    "correct": 2,
+    "explanation": "The movement led to constitutional reforms with a multiparty parliament and a constitutional monarch.",
+    "lesson": "What political arrangement followed the 1990 People's Movement?\n\nThe movement led to constitutional reforms with a multiparty parliament and a constitutional monarch.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain",
+    "facts": [
+      {
+        "text": "The movement led to constitutional reforms with a multiparty parliament and a constitutional monarch.",
+        "title": "History of Nepal",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-2008-order",
+    "category": "atlas-transition",
+    "prompt": "Which came first in 2008: the Constituent Assembly election or the republic declaration?",
+    "choices": [
+      "The Assembly election",
+      "Neither happened in 2008",
+      "Both happened on the same day",
+      "The republic declaration"
+    ],
+    "correct": 0,
+    "explanation": "The election was held in April; the Assembly declared a republic in May.",
+    "lesson": "Which came first in 2008: the Constituent Assembly election or the republic declaration?\n\nThe election was held in April; the Assembly declared a republic in May.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain",
+    "facts": [
+      {
+        "text": "The election was held in April; the Assembly declared a republic in May.",
+        "title": "History of Nepal",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-2006-parliament",
+    "category": "atlas-transition",
+    "prompt": "Which institution was reinstated after the April 2006 movement?",
+    "choices": [
+      "Parliament",
+      "The League of Nations",
+      "The abolished royal court of Patan",
+      "The Rana family council"
+    ],
+    "correct": 0,
+    "explanation": "Following the movement, King Gyanendra reinstated Parliament as the political transition advanced.",
+    "lesson": "Which institution was reinstated after the April 2006 movement?\n\nFollowing the movement, King Gyanendra reinstated Parliament as the political transition advanced.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain",
+    "facts": [
+      {
+        "text": "Following the movement, King Gyanendra reinstated Parliament as the political transition advanced.",
+        "title": "History of Nepal",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-parties",
+    "category": "atlas-transition",
+    "prompt": "The 2006 Comprehensive Peace Agreement was signed between the government and whom?",
+    "choices": [
+      "Communist Party of Nepal (Maoist)",
+      "The United Kingdom",
+      "The Rana court",
+      "The United Nations"
+    ],
+    "correct": 0,
+    "explanation": "The agreement joined the government and CPN (Maoist) in ending the armed conflict.",
+    "lesson": "The 2006 Comprehensive Peace Agreement was signed between the government and whom?\n\nThe agreement joined the government and CPN (Maoist) in ending the armed conflict.",
+    "source": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The agreement joined the government and CPN (Maoist) in ending the armed conflict.",
+        "title": "Statement on Nepal, 22 November 2006",
+        "publisher": "United Nations Secretary-General",
+        "url": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-un-role",
+    "category": "atlas-transition",
+    "prompt": "Which immediate assistance did the peace process request from the United Nations?",
+    "choices": [
+      "Arms monitoring and electoral assistance",
+      "Appointment of a new king",
+      "Creation of a hereditary cabinet",
+      "Annexation of disputed land"
+    ],
+    "correct": 0,
+    "explanation": "The UN statement identifies monitoring arms and armed personnel, alongside electoral support.",
+    "lesson": "Which immediate assistance did the peace process request from the United Nations?\n\nThe UN statement identifies monitoring arms and armed personnel, alongside electoral support.",
+    "source": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The UN statement identifies monitoring arms and armed personnel, alongside electoral support.",
+        "title": "Statement on Nepal, 22 November 2006",
+        "publisher": "United Nations Secretary-General",
+        "url": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-first-meeting",
+    "category": "atlas-transition",
+    "prompt": "At which meeting did the 2008 Constituent Assembly declare Nepal a republic?",
+    "choices": [
+      "A meeting before its election",
+      "Its last meeting in 2015",
+      "Its first meeting",
+      "Its tenth annual meeting"
+    ],
+    "correct": 2,
+    "explanation": "Nepal's September 2008 UN statement recalls the republic declaration at the Assembly's first meeting.",
+    "lesson": "At which meeting did the 2008 Constituent Assembly declare Nepal a republic?\n\nNepal's September 2008 UN statement recalls the republic declaration at the Assembly's first meeting.",
+    "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Nepal's September 2008 UN statement recalls the republic declaration at the Assembly's first meeting.",
+        "title": "Nepal at the General Assembly, 26 September 2008",
+        "publisher": "United Nations",
+        "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-transition-peacekeeping",
+    "category": "atlas-transition",
+    "prompt": "By Nepal's 2008 UN statement, since which year had it regularly sent peacekeepers?",
+    "choices": [
+      "1959",
+      "1960",
+      "1957",
+      "1958"
+    ],
+    "correct": 3,
+    "explanation": "The statement connects Nepal's UN participation with peacekeeping contributions beginning in 1958.",
+    "lesson": "By Nepal's 2008 UN statement, since which year had it regularly sent peacekeepers?\n\nThe statement connects Nepal's UN participation with peacekeeping contributions beginning in 1958.",
+    "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The statement connects Nepal's UN participation with peacekeeping contributions beginning in 1958.",
+        "title": "Nepal at the General Assembly, 26 September 2008",
+        "publisher": "United Nations",
+        "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "modern",
+    "theme": "Democracy & society",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-two-cultural",
+    "category": "atlas-heritage",
+    "prompt": "Which pair comprises Nepal's two inscribed cultural World Heritage properties?",
+    "choices": [
+      "Gorkha and Nuwakot",
+      "Sinja and Lo Manthang",
+      "Kathmandu Valley and Lumbini",
+      "Tansen and Khokana"
+    ],
+    "correct": 2,
+    "explanation": "UNESCO lists Kathmandu Valley and Lumbini as Nepal's inscribed cultural properties.",
+    "lesson": "Which pair comprises Nepal's two inscribed cultural World Heritage properties?\n\nUNESCO lists Kathmandu Valley and Lumbini as Nepal's inscribed cultural properties.",
+    "source": "https://whc.unesco.org/en/statesparties/np/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "UNESCO lists Kathmandu Valley and Lumbini as Nepal's inscribed cultural properties.",
+        "title": "Nepal: World Heritage properties and tentative list",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/statesparties/np/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-tentative-distinction",
+    "category": "atlas-heritage",
+    "prompt": "What does inclusion on Nepal's UNESCO Tentative List mean?",
+    "choices": [
+      "A site is proposed for possible future nomination",
+      "It is already inscribed as World Heritage",
+      "UNESCO owns the site",
+      "The site has no cultural value"
+    ],
+    "correct": 0,
+    "explanation": "Tentative status is a preparatory step and is distinct from World Heritage inscription.",
+    "lesson": "What does inclusion on Nepal's UNESCO Tentative List mean?\n\nTentative status is a preparatory step and is distinct from World Heritage inscription.",
+    "source": "https://whc.unesco.org/en/statesparties/np/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Tentative status is a preparatory step and is distinct from World Heritage inscription.",
+        "title": "Nepal: World Heritage properties and tentative list",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/statesparties/np/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-inscription-order",
+    "category": "atlas-heritage",
+    "prompt": "Which was inscribed first: Kathmandu Valley or Lumbini?",
+    "choices": [
+      "Both in 1997",
+      "Both in 1984",
+      "Kathmandu Valley",
+      "Lumbini"
+    ],
+    "correct": 2,
+    "explanation": "Kathmandu Valley was inscribed in 1979, while Lumbini followed in 1997.",
+    "lesson": "Which was inscribed first: Kathmandu Valley or Lumbini?\n\nKathmandu Valley was inscribed in 1979, while Lumbini followed in 1997.",
+    "source": "https://whc.unesco.org/en/statesparties/np/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Kathmandu Valley was inscribed in 1979, while Lumbini followed in 1997.",
+        "title": "Nepal: World Heritage properties and tentative list",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/statesparties/np/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-natural-pair",
+    "category": "atlas-heritage",
+    "prompt": "Which pair are Nepal's inscribed natural World Heritage properties?",
+    "choices": [
+      "Rara and Langtang",
+      "Chitwan and Sagarmatha",
+      "Makalu Barun and Banke",
+      "Khaptad and Shivapuri"
+    ],
+    "correct": 1,
+    "explanation": "Chitwan and Sagarmatha are the two natural properties listed for Nepal by UNESCO.",
+    "lesson": "Which pair are Nepal's inscribed natural World Heritage properties?\n\nChitwan and Sagarmatha are the two natural properties listed for Nepal by UNESCO.",
+    "source": "https://whc.unesco.org/en/statesparties/np/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/lumbini.jpg",
+    "alt": "Maya Devi Temple, Lumbini",
+    "credit": "Rangan Datta Wiki · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Chitwan and Sagarmatha are the two natural properties listed for Nepal by UNESCO.",
+        "title": "Nepal: World Heritage properties and tentative list",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/statesparties/np/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-single-property",
+    "category": "atlas-heritage",
+    "prompt": "How are Kathmandu Valley's seven monument zones treated on the World Heritage List?",
+    "choices": [
+      "As parts of one property",
+      "As tentative sites only",
+      "As seven unrelated natural parks",
+      "As seven separate countries"
+    ],
+    "correct": 0,
+    "explanation": "The seven zones collectively make up the Kathmandu Valley World Heritage property.",
+    "lesson": "How are Kathmandu Valley's seven monument zones treated on the World Heritage List?\n\nThe seven zones collectively make up the Kathmandu Valley World Heritage property.",
+    "source": "https://ntb.gov.np/kathmandu-valley",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/patan-evening.jpg",
+    "alt": "Evening at Patan Durbar Square",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "The seven zones collectively make up the Kathmandu Valley World Heritage property.",
+        "title": "Kathmandu Valley: cities and heritage",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/kathmandu-valley",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-hanuman",
+    "category": "atlas-heritage",
+    "prompt": "Which city's Durbar Square is identified as Hanuman Dhoka?",
+    "choices": [
+      "Tansen",
+      "Kathmandu",
+      "Patan",
+      "Bhaktapur"
+    ],
+    "correct": 1,
+    "explanation": "Hanuman Dhoka is the Kathmandu Durbar Square zone within the shared heritage property.",
+    "lesson": "Which city's Durbar Square is identified as Hanuman Dhoka?\n\nHanuman Dhoka is the Kathmandu Durbar Square zone within the shared heritage property.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/patan-evening.jpg",
+    "alt": "Evening at Patan Durbar Square",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Hanuman Dhoka is the Kathmandu Durbar Square zone within the shared heritage property.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-pashupati",
+    "category": "atlas-heritage",
+    "prompt": "Which monument zone includes an extensive Hindu temple precinct?",
+    "choices": [
+      "Pashupati",
+      "Swayambhu",
+      "Boudhanath",
+      "Chilancho"
+    ],
+    "correct": 0,
+    "explanation": "Pashupati is identified as a Hindu temple precinct within the valley's seven-zone property.",
+    "lesson": "Which monument zone includes an extensive Hindu temple precinct?\n\nPashupati is identified as a Hindu temple precinct within the valley's seven-zone property.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/patan-evening.jpg",
+    "alt": "Evening at Patan Durbar Square",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "Pashupati is identified as a Hindu temple precinct within the valley's seven-zone property.",
+        "title": "Kathmandu Valley: seven monument zones",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  },
+  {
+    "id": "np-atlas-heritage-three-squares",
+    "category": "atlas-heritage",
+    "prompt": "Which group contains all three Durbar Squares in the Kathmandu Valley property?",
+    "choices": [
+      "Kathmandu, Patan and Bhaktapur",
+      "Kathmandu, Tansen and Gorkha",
+      "Patan, Panauti and Janakpur",
+      "Bhaktapur, Kirtipur and Nuwakot"
+    ],
+    "correct": 0,
+    "explanation": "These three historic city centres contribute the property's palace-square ensembles.",
+    "lesson": "Which group contains all three Durbar Squares in the Kathmandu Valley property?\n\nThese three historic city centres contribute the property's palace-square ensembles.",
+    "source": "https://ntb.gov.np/kathmandu-valley",
+    "kind": "history",
+    "difficulty": 2,
+    "image": "/media/photos/patan-evening.jpg",
+    "alt": "Evening at Patan Durbar Square",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0",
+    "facts": [
+      {
+        "text": "These three historic city centres contribute the property's palace-square ensembles.",
+        "title": "Kathmandu Valley: cities and heritage",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/kathmandu-valley",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original learning note checked against the linked source on 22 September 2026. Dates are CE unless labelled BCE. Tentative-list entries are Nepal government submissions, not World Heritage inscriptions."
+      }
+    ],
+    "eraId": "cross-era",
+    "theme": "Art & heritage",
+    "revealImageAfterAnswer": true
+  }
+]

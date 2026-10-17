@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "np-discovery-early-01",
+    "category": "discovery-early",
+    "prompt": "Which modern valley is called Nepal Valley in early historical accounts?",
+    "choices": [
+      "Dang Valley",
+      "Kathmandu Valley",
+      "Pokhara Valley",
+      "Surkhet Valley"
+    ],
+    "correct": 1,
+    "explanation": "Kathmandu Valley.",
+    "lesson": "Which modern valley is called Nepal Valley in early historical accounts?\n\nKathmandu Valley.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "kathmandu",
+    "image": "/media/photos/wiki-kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Artha at English Wikipedia · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG",
+    "topic": "kathmandu",
+    "facts": [
+      {
+        "text": "Early accounts often use Nepal Valley for the Kathmandu Valley. Its history connects local communities with wider Himalayan networks.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-02",
+    "category": "discovery-early",
+    "prompt": "Which piece of evidence at Lumbini records an ancient imperial visit?",
+    "choices": [
+      "A Shah military medal",
+      "An inscribed Ashokan pillar",
+      "A Rana palace gate",
+      "A Malla copper coin"
+    ],
+    "correct": 1,
+    "explanation": "An inscribed Ashokan pillar.",
+    "lesson": "Which piece of evidence at Lumbini records an ancient imperial visit?\n\nAn inscribed Ashokan pillar.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "lumbini",
+    "image": "/media/photos/wiki-lumbini.jpg",
+    "alt": "Lumbini",
+    "credit": "Bibek Raj Pandeya · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+    "topic": "lumbini",
+    "facts": [
+      {
+        "text": "The inscription on Ashoka's pillar is an archaeological link between Lumbini and the emperor's visit in the third century BCE.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-03",
+    "category": "discovery-early",
+    "prompt": "In Buddhist accounts, what makes Lumbini especially significant?",
+    "choices": [
+      "It was a Malla seaport",
+      "It was the first Rana capital",
+      "It was Ashoka's capital",
+      "It is the Buddha's birthplace"
+    ],
+    "correct": 3,
+    "explanation": "It is the Buddha's birthplace.",
+    "lesson": "In Buddhist accounts, what makes Lumbini especially significant?\n\nIt is the Buddha's birthplace.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "buddha",
+    "image": "/media/photos/wiki-lumbini.jpg",
+    "alt": "Lumbini",
+    "credit": "Bibek Raj Pandeya · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+    "topic": "buddha",
+    "facts": [
+      {
+        "text": "Buddhist accounts identify Lumbini as the Buddha's birthplace. The site's archaeological evidence also documents early Buddhist patronage.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-04",
+    "category": "discovery-early",
+    "prompt": "Which dynasty makes a more coherent, though incomplete, history of the Valley possible?",
+    "choices": [
+      "Shah",
+      "Licchavi",
+      "Sen",
+      "Rana"
+    ],
+    "correct": 1,
+    "explanation": "Licchavi.",
+    "lesson": "Which dynasty makes a more coherent, though incomplete, history of the Valley possible?\n\nLicchavi.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "licchavi",
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Changu_Narayan_(5244433170).jpg",
+    "topic": "licchavi",
+    "facts": [
+      {
+        "text": "The Licchavi period is supported by chronicles and inscriptions, allowing historians to construct a clearer chronology with some gaps.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-05",
+    "category": "discovery-early",
+    "prompt": "Which two types of evidence complement each other for Licchavi history?",
+    "choices": [
+      "Cinema reels and photographs",
+      "Radio recordings and newspapers",
+      "Airline records and passports",
+      "Dynastic chronicles and stone inscriptions"
+    ],
+    "correct": 3,
+    "explanation": "Dynastic chronicles and stone inscriptions.",
+    "lesson": "Which two types of evidence complement each other for Licchavi history?\n\nDynastic chronicles and stone inscriptions.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "licchavi",
+    "image": "/media/photos/wiki-changu.jpg",
+    "alt": "Changu Narayan Temple",
+    "credit": "Dhilung Kirat from Santa Barbara, CA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Changu_Narayan_(3566057331).jpg",
+    "topic": "licchavi",
+    "facts": [
+      {
+        "text": "Chronicles tell dynastic stories, while inscriptions provide additional evidence. The surviving Licchavi record is especially rich for 500–700 CE.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-06",
+    "category": "discovery-early",
+    "prompt": "For which span are Licchavi chronicles and inscriptions especially informative?",
+    "choices": [
+      "1900–2000 CE",
+      "1500–1700 CE",
+      "500–700 CE",
+      "1800–1900 CE"
+    ],
+    "correct": 2,
+    "explanation": "500–700 CE.",
+    "lesson": "For which span are Licchavi chronicles and inscriptions especially informative?\n\n500–700 CE.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "licchavi",
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Changu_Narayan_(5244433170).jpg",
+    "topic": "licchavi",
+    "facts": [
+      {
+        "text": "Britannica highlights 500–700 CE as a particularly well-documented stretch of Licchavi history, rather than a complete record of all early rulers.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-07",
+    "category": "discovery-early",
+    "prompt": "What development north of Nepal helped expand Licchavi-era connections?",
+    "choices": [
+      "The founding of British India",
+      "The emergence of a unified Tibetan kingdom",
+      "The creation of the United Nations",
+      "The opening of the Suez Canal"
+    ],
+    "correct": 1,
+    "explanation": "The emergence of a unified Tibetan kingdom.",
+    "lesson": "What development north of Nepal helped expand Licchavi-era connections?\n\nThe emergence of a unified Tibetan kingdom.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "china",
+    "image": "/media/photos/wiki-china.jpg",
+    "alt": "Locator map showing Nepal and China",
+    "credit": "Mangostar · Public domain · https://commons.wikimedia.org/wiki/File:China_Nepal_Locator.png",
+    "topic": "china",
+    "facts": [
+      {
+        "text": "A powerful Tibetan kingdom and access through Himalayan passes encouraged cultural, political and commercial exchanges across the mountains.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-08",
+    "category": "discovery-early",
+    "prompt": "How did cross-Himalayan exchange change the Valley during Licchavi times?",
+    "choices": [
+      "It abandoned all trade",
+      "It became a European colony",
+      "It became an intellectual and commercial centre",
+      "It became a maritime port"
+    ],
+    "correct": 2,
+    "explanation": "It became an intellectual and commercial centre.",
+    "lesson": "How did cross-Himalayan exchange change the Valley during Licchavi times?\n\nIt became an intellectual and commercial centre.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "licchavi",
+    "image": "/media/photos/wiki-changu.jpg",
+    "alt": "Changu Narayan Temple",
+    "credit": "Dhilung Kirat from Santa Barbara, CA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Changu_Narayan_(3566057331).jpg",
+    "topic": "licchavi",
+    "facts": [
+      {
+        "text": "Routes across the Himalayas connected the Valley with South and Central Asia, increasing its importance in commerce and cultural exchange.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-09",
+    "category": "discovery-early",
+    "prompt": "When did exchanges of missions begin Nepal's recorded contacts with China?",
+    "choices": [
+      "The late nineteenth century",
+      "The mid-seventh century",
+      "The early twentieth century",
+      "The mid-seventeenth century"
+    ],
+    "correct": 1,
+    "explanation": "The mid-seventh century.",
+    "lesson": "When did exchanges of missions begin Nepal's recorded contacts with China?\n\nThe mid-seventh century.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "china",
+    "image": "/media/photos/boudha.jpg",
+    "alt": "Boudhanath Stupa, Kathmandu",
+    "credit": "Nabin K. Sapkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg",
+    "topic": "china",
+    "facts": [
+      {
+        "text": "Exchanges of missions began in the mid-seventh century. Later warfare between Tibet and China interrupted these early diplomatic contacts.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-early-10",
+    "category": "discovery-early",
+    "prompt": "Which two traditions shape many legends of the Kathmandu Valley?",
+    "choices": [
+      "Buddhist and Brahmanic Hindu traditions",
+      "Shinto and Confucian traditions",
+      "Norse and Greek traditions",
+      "Maya and Inca traditions"
+    ],
+    "correct": 0,
+    "explanation": "Buddhist and Brahmanic Hindu traditions.",
+    "lesson": "Which two traditions shape many legends of the Kathmandu Valley?\n\nBuddhist and Brahmanic Hindu traditions.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Prehistory and early history of Nepal",
+    "kind": "history",
+    "curatedTopic": "festivals",
+    "image": "/media/photos/rani-pokhari.jpg",
+    "alt": "Rani Pokhari, Kathmandu",
+    "credit": "Solundir · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Rani-Pokhari.jpg",
+    "topic": "festivals",
+    "facts": [
+      {
+        "text": "Valley legends often have both Buddhist and Hindu versions. Their shared place in festivals illustrates interaction between religious traditions.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Prehistory and early history of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-01",
+    "category": "discovery-malla",
+    "prompt": "Which ruling house is central to Britannica's account of Nepal's middle period?",
+    "choices": [
+      "Thapa",
+      "Rana",
+      "Shah",
+      "Malla"
+    ],
+    "correct": 3,
+    "explanation": "Malla.",
+    "lesson": "Which ruling house is central to Britannica's account of Nepal's middle period?\n\nMalla.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/bhaktapur.jpg",
+    "alt": "Nyatapola Temple, Bhaktapur",
+    "credit": "Göran Höglund (Kartläsarn) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Bhaktapur_Nyatapola_temple.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Britannica organises the middle period around Malla rule in the Valley and surrounding areas, before the rise of the Gorkha kingdom.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-02",
+    "category": "discovery-malla",
+    "prompt": "Which ruler is associated with a major Hindu-influenced legal and social code?",
+    "choices": [
+      "Jaya Sthiti Malla",
+      "King Birendra",
+      "Jung Bahadur Rana",
+      "Prithvi Narayan Shah"
+    ],
+    "correct": 0,
+    "explanation": "Jaya Sthiti Malla.",
+    "lesson": "Which ruler is associated with a major Hindu-influenced legal and social code?\n\nJaya Sthiti Malla.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Jaya Sthiti Malla's reforms in the late fourteenth century brought Hindu principles into a systematic legal and social framework.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-03",
+    "category": "discovery-malla",
+    "prompt": "What shaped the legal and social reforms of Jaya Sthiti Malla?",
+    "choices": [
+      "Contemporary Hindu principles",
+      "Roman naval law",
+      "The British parliamentary system",
+      "The French republican constitution"
+    ],
+    "correct": 0,
+    "explanation": "Contemporary Hindu principles.",
+    "lesson": "What shaped the legal and social reforms of Jaya Sthiti Malla?\n\nContemporary Hindu principles.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/wiki-malla.jpg",
+    "alt": "Kathmandu Valley map by Charles Crawford, 1802–03",
+    "credit": "Zulufive · Public domain · https://commons.wikimedia.org/wiki/File:Nepaul_valley_map_1802.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "The reforms reflected contemporary Hindu social principles. They belonged to a medieval royal setting, centuries before modern constitutional government.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-04",
+    "category": "discovery-malla",
+    "prompt": "Which Malla ruler is placed after Jaya Sthiti in the article's narrative?",
+    "choices": [
+      "Pratap Singh Shah",
+      "Yaksha Malla",
+      "King Mahendra",
+      "Chandra Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "Yaksha Malla.",
+    "lesson": "Which Malla ruler is placed after Jaya Sthiti in the article's narrative?\n\nYaksha Malla.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/patan.jpg",
+    "alt": "Patan Durbar Square",
+    "credit": "Nrik kiran · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Patan_Durbar_Square.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "The narrative proceeds from Jaya Sthiti's social reforms to Yaksha Malla and the later emergence of distinct Valley kingdoms.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-05",
+    "category": "discovery-malla",
+    "prompt": "Which set names the three principal Malla cities of the Valley?",
+    "choices": [
+      "Gorkha, Palpa and Jumla",
+      "Kathmandu, Patan and Bhaktapur",
+      "Janakpur, Birgunj and Nepalgunj",
+      "Pokhara, Dharan and Biratnagar"
+    ],
+    "correct": 1,
+    "explanation": "Kathmandu, Patan and Bhaktapur.",
+    "lesson": "Which set names the three principal Malla cities of the Valley?\n\nKathmandu, Patan and Bhaktapur.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/bhaktapur.jpg",
+    "alt": "Nyatapola Temple, Bhaktapur",
+    "credit": "Göran Höglund (Kartläsarn) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Bhaktapur_Nyatapola_temple.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Kathmandu, Patan and Bhaktapur became separate centres of royal power. Their interests extended into nearby hills and trade routes.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-06",
+    "category": "discovery-malla",
+    "prompt": "Bhadgaon is another historical name for which Malla city?",
+    "choices": [
+      "Patan",
+      "Pokhara",
+      "Gorkha",
+      "Bhaktapur"
+    ],
+    "correct": 3,
+    "explanation": "Bhaktapur.",
+    "lesson": "Bhadgaon is another historical name for which Malla city?\n\nBhaktapur.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "bhaktapur",
+    "image": "/media/photos/wiki-bhaktapur.jpg",
+    "alt": "Bhaktapur Durbar Square",
+    "credit": "Bikram Pratap Singh · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:View_of_Bhaktapur_Durbar_Square.jpg",
+    "topic": "bhaktapur",
+    "facts": [
+      {
+        "text": "Bhaktapur also appears as Bhadgaon in historical writing. Recognising variant place names helps connect different accounts of the same city.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-07",
+    "category": "discovery-malla",
+    "prompt": "Why were routes north from the Malla cities economically valuable?",
+    "choices": [
+      "They reached Europe without crossing Asia",
+      "They carried Atlantic shipping",
+      "They led to Indian Ocean harbours",
+      "They linked the Valley with Tibet"
+    ],
+    "correct": 3,
+    "explanation": "They linked the Valley with Tibet.",
+    "lesson": "Why were routes north from the Malla cities economically valuable?\n\nThey linked the Valley with Tibet.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "patan",
+    "image": "/media/photos/patan-evening.jpg",
+    "alt": "Evening at Patan Durbar Square",
+    "credit": "Mithunkunwar9 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square_2020_evening.jpg",
+    "topic": "patan",
+    "facts": [
+      {
+        "text": "Trade with Tibet to the north and India to the south helped sustain the Valley's economy and made control of routes politically important.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-08",
+    "category": "discovery-malla",
+    "prompt": "Besides their city centres, what did the Valley principalities control?",
+    "choices": [
+      "Overseas island colonies",
+      "Ports on the Arabian Sea",
+      "Territory in surrounding hill areas",
+      "The whole Tibetan plateau"
+    ],
+    "correct": 2,
+    "explanation": "Territory in surrounding hill areas.",
+    "lesson": "Besides their city centres, what did the Valley principalities control?\n\nTerritory in surrounding hill areas.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "The principalities were more than individual cities. They held surrounding hill territory and competed for access to important trading routes.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-09",
+    "category": "discovery-malla",
+    "prompt": "What helped small hill principalities maintain their independence?",
+    "choices": [
+      "Direct British colonial administration",
+      "A common European parliament",
+      "A single elected national president",
+      "A balance of power and traditional relationships"
+    ],
+    "correct": 3,
+    "explanation": "A balance of power and traditional relationships.",
+    "lesson": "What helped small hill principalities maintain their independence?\n\nA balance of power and traditional relationships.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/wiki-malla.jpg",
+    "alt": "Kathmandu Valley map by Charles Crawford, 1802–03",
+    "credit": "Zulufive · Public domain · https://commons.wikimedia.org/wiki/File:Nepaul_valley_map_1802.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Relationships between ruling families and a delicate regional balance helped sustain many small principalities before Nepal's unification.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-malla-10",
+    "category": "discovery-malla",
+    "prompt": "Which problem weakened the Mallas as Gorkha's power grew?",
+    "choices": [
+      "A railway strike in Kathmandu",
+      "A shortage of ocean-going ships",
+      "Family disputes and social discontent",
+      "A conflict with the United Nations"
+    ],
+    "correct": 2,
+    "explanation": "Family disputes and social discontent.",
+    "lesson": "Which problem weakened the Mallas as Gorkha's power grew?\n\nFamily disputes and social discontent.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period",
+    "kind": "history",
+    "curatedTopic": "prithvi",
+    "image": "/media/photos/nuwakot.jpg",
+    "alt": "Nuwakot Durbar",
+    "credit": "Tsephu · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Nuwakot_Durbar_nuwakot.jpg",
+    "topic": "prithvi",
+    "facts": [
+      {
+        "text": "Britannica describes family divisions and social and economic discontent as weaknesses that Prithvi Narayan Shah's expanding kingdom could exploit.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-01",
+    "category": "discovery-shah",
+    "prompt": "Which hill principality challenged the Valley under the Shah family?",
+    "choices": [
+      "Gorkha",
+      "Bhaktapur",
+      "Banepa",
+      "Patan"
+    ],
+    "correct": 0,
+    "explanation": "Gorkha.",
+    "lesson": "Which hill principality challenged the Valley under the Shah family?\n\nGorkha.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "gorkha",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "gorkha",
+    "facts": [
+      {
+        "text": "Gorkha gained increasing influence in the eighteenth century. Its Shah rulers expanded from a hill principality toward a unified state.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-02",
+    "category": "discovery-shah",
+    "prompt": "Which ruler moved the centre of his expanding state to Kathmandu?",
+    "choices": [
+      "Jaya Sthiti Malla",
+      "King Mahendra",
+      "Prithvi Narayan Shah",
+      "Jung Bahadur Rana"
+    ],
+    "correct": 2,
+    "explanation": "Prithvi Narayan Shah.",
+    "lesson": "Which ruler moved the centre of his expanding state to Kathmandu?\n\nPrithvi Narayan Shah.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "prithvi",
+    "image": "/media/photos/wiki-prithvi.jpg",
+    "alt": "Painted portrait of Prithvi Narayan Shah",
+    "credit": "the Record · Public domain · https://commons.wikimedia.org/wiki/File:King_Prithvi_Narayan_Shah.jpg",
+    "topic": "prithvi",
+    "facts": [
+      {
+        "text": "After conquering the Valley, Prithvi Narayan Shah made Kathmandu his capital, establishing a central base for the developing Nepalese state.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-03",
+    "category": "discovery-shah",
+    "prompt": "How did the early Shah state draw powerful regional elites into national politics?",
+    "choices": [
+      "It replaced all villages with military camps",
+      "It abolished every local office immediately",
+      "It transferred all power to a foreign king",
+      "It incorporated them into the central administration"
+    ],
+    "correct": 3,
+    "explanation": "It incorporated them into the central administration.",
+    "lesson": "How did the early Shah state draw powerful regional elites into national politics?\n\nIt incorporated them into the central administration.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "shah",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "shah",
+    "facts": [
+      {
+        "text": "Bringing local elites into the administration reduced potential opposition, but governing distant regions still depended on compromises with local power holders.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-04",
+    "category": "discovery-shah",
+    "prompt": "What limited the Shah government's authority in outlying areas?",
+    "choices": [
+      "Direct rule by an elected president",
+      "The absence of any local leaders",
+      "Shared responsibilities with local elites",
+      "A ban on all regional administration"
+    ],
+    "correct": 2,
+    "explanation": "Shared responsibilities with local elites.",
+    "lesson": "What limited the Shah government's authority in outlying areas?\n\nShared responsibilities with local elites.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "shah",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "shah",
+    "facts": [
+      {
+        "text": "Centralisation did not mean complete control from Kathmandu. Arrangements with regional elites left local administration partly dependent on them.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-05",
+    "category": "discovery-shah",
+    "prompt": "Why did regents gain influence under two Shah kings between 1777 and 1832?",
+    "choices": [
+      "The kings ruled from London",
+      "The kings were elected annually",
+      "The kings began their reigns as minors",
+      "The monarchy had already been abolished"
+    ],
+    "correct": 2,
+    "explanation": "The kings began their reigns as minors.",
+    "lesson": "Why did regents gain influence under two Shah kings between 1777 and 1832?\n\nThe kings began their reigns as minors.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "shah",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "shah",
+    "facts": [
+      {
+        "text": "Child monarchs depended on regents, creating opportunities for competing noble families to control appointments and exercise political power.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-06",
+    "category": "discovery-shah",
+    "prompt": "Which family dominated Nepalese politics during 1806–1837 in the article's account?",
+    "choices": [
+      "Rana",
+      "Malla",
+      "Thapa",
+      "Karnata"
+    ],
+    "correct": 2,
+    "explanation": "Thapa.",
+    "lesson": "Which family dominated Nepalese politics during 1806–1837 in the article's account?\n\nThapa.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "bhimsen",
+    "image": "/media/photos/wiki-bhimsen.jpg",
+    "alt": "Painted portrait of Bhimsen Thapa",
+    "credit": "Anand Muni Shakya · Public domain · https://commons.wikimedia.org/wiki/File:Bhimsen_Thapa_sitting.jpg",
+    "topic": "bhimsen",
+    "facts": [
+      {
+        "text": "The Thapa family's dominance preceded the longer Rana era. In both periods, noble family power could overshadow the Shah monarch.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-07",
+    "category": "discovery-shah",
+    "prompt": "What was a recurring source of political conflict after unification?",
+    "choices": [
+      "Competition between the crown and noble families",
+      "Rivalry between elected presidents",
+      "Disputes between ocean fleets",
+      "Competition between colonial governors"
+    ],
+    "correct": 0,
+    "explanation": "Competition between the crown and noble families.",
+    "lesson": "What was a recurring source of political conflict after unification?\n\nCompetition between the crown and noble families.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "shah",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "shah",
+    "facts": [
+      {
+        "text": "Royal and noble families repeatedly competed for offices and influence. Family loyalties strongly shaped politics before modern institutions developed.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-08",
+    "category": "discovery-shah",
+    "prompt": "Which western kingdom checked Nepalese expansion in 1809?",
+    "choices": [
+      "The Malla kingdom of Patan",
+      "The kingdom of Thailand",
+      "The Sikh kingdom in Punjab",
+      "The kingdom of Bhutan"
+    ],
+    "correct": 2,
+    "explanation": "The Sikh kingdom in Punjab.",
+    "lesson": "Which western kingdom checked Nepalese expansion in 1809?\n\nThe Sikh kingdom in Punjab.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "anglo-war",
+    "image": "/media/photos/nuwakot.jpg",
+    "alt": "Nuwakot Durbar",
+    "credit": "Tsephu · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Nuwakot_Durbar_nuwakot.jpg",
+    "topic": "anglo-war",
+    "facts": [
+      {
+        "text": "The article places conflict with the Sikh kingdom in 1809 among the setbacks that limited Nepal's ambitious territorial expansion.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-09",
+    "category": "discovery-shah",
+    "prompt": "Which conflict followed Nepal's 1809 setback in Punjab?",
+    "choices": [
+      "The First World War",
+      "The 2006 peace negotiations",
+      "The 1814–1816 war with British India",
+      "The 1934 earthquake"
+    ],
+    "correct": 2,
+    "explanation": "The 1814–1816 war with British India.",
+    "lesson": "Which conflict followed Nepal's 1809 setback in Punjab?\n\nThe 1814–1816 war with British India.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "anglo-war",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "anglo-war",
+    "facts": [
+      {
+        "text": "The war with British India in 1814–1816 was a major turning point in Nepal's expansion and its relations with the power to the south.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-shah-10",
+    "category": "discovery-shah",
+    "prompt": "Besides British India, which northern neighbours fought wars with expanding Nepal?",
+    "choices": [
+      "Thailand and Laos",
+      "China and Tibet",
+      "Russia and Mongolia",
+      "Japan and Korea"
+    ],
+    "correct": 1,
+    "explanation": "China and Tibet.",
+    "lesson": "Besides British India, which northern neighbours fought wars with expanding Nepal?\n\nChina and Tibet.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Middle period; Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "china",
+    "image": "/media/photos/wiki-china.jpg",
+    "alt": "Locator map showing Nepal and China",
+    "credit": "Mangostar · Public domain · https://commons.wikimedia.org/wiki/File:China_Nepal_Locator.png",
+    "topic": "china",
+    "facts": [
+      {
+        "text": "Nepal's expansion brought conflicts with China and Tibet as well as powers to the west and south. These encounters constrained its territorial ambitions.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Middle period; Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-01",
+    "category": "discovery-rana",
+    "prompt": "During Rana dominance, where did effective political power mainly lie?",
+    "choices": [
+      "With the leading Rana family members",
+      "With a foreign colonial governor",
+      "With the Malla city councils",
+      "With an elected president"
+    ],
+    "correct": 0,
+    "explanation": "With the leading Rana family members.",
+    "lesson": "During Rana dominance, where did effective political power mainly lie?\n\nWith the leading Rana family members.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "rana",
+    "image": "/media/photos/rani-mahal.jpg",
+    "alt": "Rani Mahal beside the Kali Gandaki, Palpa",
+    "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Palpa,_Ranighat_Palace,_Nepal.jpg",
+    "topic": "rana",
+    "facts": [
+      {
+        "text": "The Shah monarchy continued during Rana rule, but leading members of the Rana family held effective authority through hereditary government.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-02",
+    "category": "discovery-rana",
+    "prompt": "Which range describes the Rana family's period of dominance?",
+    "choices": [
+      "1769–1816",
+      "1959–1990",
+      "1846–1951",
+      "2008–2015"
+    ],
+    "correct": 2,
+    "explanation": "1846–1951.",
+    "lesson": "Which range describes the Rana family's period of dominance?\n\n1846–1951.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "rana",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "rana",
+    "facts": [
+      {
+        "text": "The Rana era lasted from 1846 to 1951. Its end marked a major shift in relations between the royal family, political parties and government.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-03",
+    "category": "discovery-rana",
+    "prompt": "What did Nepal's accommodation with British power chiefly help preserve?",
+    "choices": [
+      "A Nepalese overseas empire",
+      "Malla rule in Kathmandu",
+      "A Nepalese seat in Britain's cabinet",
+      "Nepal's independence"
+    ],
+    "correct": 3,
+    "explanation": "Nepal's independence.",
+    "lesson": "What did Nepal's accommodation with British power chiefly help preserve?\n\nNepal's independence.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "rana",
+    "image": "/media/photos/rani-mahal.jpg",
+    "alt": "Rani Mahal beside the Kali Gandaki, Palpa",
+    "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Palpa,_Ranighat_Palace,_Nepal.jpg",
+    "topic": "rana",
+    "facts": [
+      {
+        "text": "Facing British dominance in India, Nepal sought arrangements that preserved its independence while accepting constraints in external relations.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-04",
+    "category": "discovery-rana",
+    "prompt": "What recruitment did Kathmandu permit under its arrangement with British India?",
+    "choices": [
+      "Only sailors for an ocean fleet",
+      "Malla kings for the British cabinet",
+      "Foreign governors for every province",
+      "Nepalese soldiers for Gurkha units"
+    ],
+    "correct": 3,
+    "explanation": "Nepalese soldiers for Gurkha units.",
+    "lesson": "What recruitment did Kathmandu permit under its arrangement with British India?\n\nNepalese soldiers for Gurkha units.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "gurkhas",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "gurkhas",
+    "facts": [
+      {
+        "text": "Recruitment into Gurkha units became a significant feature of the relationship between the Rana government and British India.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-05",
+    "category": "discovery-rana",
+    "prompt": "What did British support allow the Rana regime in domestic affairs?",
+    "choices": [
+      "No authority over any local issue",
+      "Considerable internal autonomy",
+      "Compulsory annual multiparty elections",
+      "Rule by a British provincial governor"
+    ],
+    "correct": 1,
+    "explanation": "Considerable internal autonomy.",
+    "lesson": "What did British support allow the Rana regime in domestic affairs?\n\nConsiderable internal autonomy.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "rana",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "rana",
+    "facts": [
+      {
+        "text": "Britain supported the Rana regime against threats while allowing it broad control of internal affairs, as described in the article's account of their alliance.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-06",
+    "category": "discovery-rana",
+    "prompt": "Why did Nepal also maintain friendly links with Tibet and China during Rana rule?",
+    "choices": [
+      "To close every Himalayan trade route",
+      "For trade and to balance British influence",
+      "To join a European military alliance",
+      "To move its capital to Tibet"
+    ],
+    "correct": 1,
+    "explanation": "For trade and to balance British influence.",
+    "lesson": "Why did Nepal also maintain friendly links with Tibet and China during Rana rule?\n\nFor trade and to balance British influence.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "china",
+    "image": "/media/photos/boudha.jpg",
+    "alt": "Boudhanath Stupa, Kathmandu",
+    "credit": "Nabin K. Sapkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg",
+    "topic": "china",
+    "facts": [
+      {
+        "text": "Relations with northern neighbours served economic purposes and helped Nepal avoid depending entirely on British influence in South Asia.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-07",
+    "category": "discovery-rana",
+    "prompt": "Which 1947 event removed an important external supporter of the Ranas?",
+    "choices": [
+      "The abolition of Nepal's monarchy",
+      "The founding of the Rana regime",
+      "British withdrawal from India",
+      "The coronation of Birendra"
+    ],
+    "correct": 2,
+    "explanation": "British withdrawal from India.",
+    "lesson": "Which 1947 event removed an important external supporter of the Ranas?\n\nBritish withdrawal from India.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "rana",
+    "image": "/media/photos/rani-mahal.jpg",
+    "alt": "Rani Mahal beside the Kali Gandaki, Palpa",
+    "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Palpa,_Ranighat_Palace,_Nepal.jpg",
+    "topic": "rana",
+    "facts": [
+      {
+        "text": "The end of British rule in India changed the regional setting and deprived the Ranas of a powerful source of outside support.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-08",
+    "category": "discovery-rana",
+    "prompt": "Which king allied with anti-Rana forces around 1950?",
+    "choices": [
+      "Tribhuvan",
+      "Mahendra",
+      "Prithvi Narayan Shah",
+      "Birendra"
+    ],
+    "correct": 0,
+    "explanation": "Tribhuvan.",
+    "lesson": "Which king allied with anti-Rana forces around 1950?\n\nTribhuvan.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "tribhuvan",
+    "image": "/media/photos/wiki-tribhuvan.jpg",
+    "alt": "Tribhuvan of Nepal",
+    "credit": "DirghaMan and GaneshMan Chitrakar Art Foundation · Public domain · https://commons.wikimedia.org/wiki/File:King_Tribhuvan_(cropped).png",
+    "topic": "tribhuvan",
+    "facts": [
+      {
+        "text": "King Tribhuvan joined forces with opponents of Rana rule. Their alliance challenged the hereditary regime during the revolution beginning in 1950.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-09",
+    "category": "discovery-rana",
+    "prompt": "Which city provided strong diplomatic backing for the 1950–1951 settlement?",
+    "choices": [
+      "Canberra",
+      "Tokyo",
+      "New Delhi",
+      "Paris"
+    ],
+    "correct": 2,
+    "explanation": "New Delhi.",
+    "lesson": "Which city provided strong diplomatic backing for the 1950–1951 settlement?\n\nNew Delhi.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "democracy",
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Nepali_Congress_1951.jpg",
+    "topic": "democracy",
+    "facts": [
+      {
+        "text": "Support from New Delhi helped shape the settlement that restored royal authority and brought anti-Rana political forces into government.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-rana-10",
+    "category": "discovery-rana",
+    "prompt": "Which party gained influence in government through the settlement ending Rana dominance?",
+    "choices": [
+      "Nepal Communist Party formed in 2018",
+      "The British Conservative Party",
+      "Nepali Congress",
+      "Rastriya Swatantra Party"
+    ],
+    "correct": 2,
+    "explanation": "Nepali Congress.",
+    "lesson": "Which party gained influence in government through the settlement ending Rana dominance?\n\nNepali Congress.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Modern period; External relations, 1750–1950",
+    "kind": "history",
+    "curatedTopic": "congress",
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Nepali_Congress_1951.jpg",
+    "topic": "congress",
+    "facts": [
+      {
+        "text": "The Nepali Congress led revolutionary forces that gained an important place in the administration as hereditary Rana dominance ended.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Modern period; External relations, 1750–1950",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-01",
+    "category": "discovery-monarchy",
+    "prompt": "What followed the approval of Nepal's 1959 constitution?",
+    "choices": [
+      "Immediate abolition of the monarchy",
+      "General elections for a national assembly",
+      "The start of Rana rule",
+      "Creation of seven federal provinces"
+    ],
+    "correct": 1,
+    "explanation": "General elections for a national assembly.",
+    "lesson": "What followed the approval of Nepal's 1959 constitution?\n\nGeneral elections for a national assembly.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "bp-koirala",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "bp-koirala",
+    "facts": [
+      {
+        "text": "The 1959 constitution opened the way for general elections and Nepal's first popularly elected government, led by the Nepali Congress.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-02",
+    "category": "discovery-monarchy",
+    "prompt": "Which party won the election that formed Nepal's first popular government in 1959?",
+    "choices": [
+      "Rastriya Swatantra Party",
+      "CPN (Maoist)",
+      "Nepali Congress",
+      "Nepal Communist Party formed in 2018"
+    ],
+    "correct": 2,
+    "explanation": "Nepali Congress.",
+    "lesson": "Which party won the election that formed Nepal's first popular government in 1959?\n\nNepali Congress.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "congress",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "congress",
+    "facts": [
+      {
+        "text": "The Nepali Congress won decisively in 1959, but tensions between the elected cabinet and King Mahendra soon undermined that democratic experiment.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-03",
+    "category": "discovery-monarchy",
+    "prompt": "What did King Mahendra do in December 1960?",
+    "choices": [
+      "Transferred the crown to a president",
+      "Dismissed the elected government",
+      "Abolished the monarchy",
+      "Declared a federal republic"
+    ],
+    "correct": 1,
+    "explanation": "Dismissed the elected government.",
+    "lesson": "What did King Mahendra do in December 1960?\n\nDismissed the elected government.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "mahendra",
+    "image": "/media/photos/wiki-mahendra.jpg",
+    "alt": "Mahendra of Nepal",
+    "credit": "Archive Nepal · Public domain · https://commons.wikimedia.org/wiki/File:King_Mahendra_of_Nepal.jpg",
+    "topic": "mahendra",
+    "facts": [
+      {
+        "text": "Mahendra dismissed the Nepali Congress government and imprisoned many of its leaders, reversing the political opening of 1959.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-04",
+    "category": "discovery-monarchy",
+    "prompt": "What happened to the 1959 constitution in 1962?",
+    "choices": [
+      "It was adopted by Britain",
+      "It was replaced by a new constitution",
+      "It ended Rana rule for the first time",
+      "It became Nepal's first republican charter"
+    ],
+    "correct": 1,
+    "explanation": "It was replaced by a new constitution.",
+    "lesson": "What happened to the 1959 constitution in 1962?\n\nIt was replaced by a new constitution.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "panchayat",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "panchayat",
+    "facts": [
+      {
+        "text": "The 1962 constitution replaced the 1959 framework and placed the crown at the centre of authority in the nonparty political system.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-05",
+    "category": "discovery-monarchy",
+    "prompt": "Who succeeded Mahendra after his death in January 1972?",
+    "choices": [
+      "Gyanendra",
+      "Tribhuvan",
+      "Ram Baran Yadav",
+      "Birendra"
+    ],
+    "correct": 3,
+    "explanation": "Birendra.",
+    "lesson": "Who succeeded Mahendra after his death in January 1972?\n\nBirendra.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "birendra",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "birendra",
+    "facts": [
+      {
+        "text": "Birendra succeeded his father in 1972. His accession and his later coronation were different events, separated by several years.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-06",
+    "category": "discovery-monarchy",
+    "prompt": "In which year was Birendra crowned, after becoming king in 1972?",
+    "choices": [
+      "1978",
+      "1975",
+      "1976",
+      "1977"
+    ],
+    "correct": 1,
+    "explanation": "1975.",
+    "lesson": "In which year was Birendra crowned, after becoming king in 1972?\n\n1975.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "birendra",
+    "image": "/media/photos/wiki-birendra.jpg",
+    "alt": "Birendra of Nepal",
+    "credit": "CAPTAIN MEDUSA · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Birendra_Bir_Bikram_Shah_c._1967_(restoration).jpg",
+    "topic": "birendra",
+    "facts": [
+      {
+        "text": "Birendra's coronation took place in 1975, three years after he succeeded Mahendra as king.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-07",
+    "category": "discovery-monarchy",
+    "prompt": "What choice was put to voters in the 1980 referendum?",
+    "choices": [
+      "Nonparty or multiparty government",
+      "Kathmandu or Gorkha as capital",
+      "Monarchy or Rana rule",
+      "Two competing national flags"
+    ],
+    "correct": 0,
+    "explanation": "Nonparty or multiparty government.",
+    "lesson": "What choice was put to voters in the 1980 referendum?\n\nNonparty or multiparty government.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "panchayat",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "panchayat",
+    "facts": [
+      {
+        "text": "The referendum offered a choice between retaining a nonparty system and moving toward a multiparty political framework.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-08",
+    "category": "discovery-monarchy",
+    "prompt": "When did Birendra announce the national referendum later held in 1980?",
+    "choices": [
+      "May 1978",
+      "May 1977",
+      "May 1976",
+      "May 1979"
+    ],
+    "correct": 3,
+    "explanation": "May 1979.",
+    "lesson": "When did Birendra announce the national referendum later held in 1980?\n\nMay 1979.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "birendra",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "birendra",
+    "facts": [
+      {
+        "text": "Birendra announced the referendum in May 1979 amid growing political pressure. Voting took place the following May.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-09",
+    "category": "discovery-monarchy",
+    "prompt": "Which side received about 55 percent in the May 1980 referendum?",
+    "choices": [
+      "Supporters of annexation by India",
+      "Supporters of Rana restoration",
+      "Supporters of the nonparty system",
+      "Supporters of immediate republican rule"
+    ],
+    "correct": 2,
+    "explanation": "Supporters of the nonparty system.",
+    "lesson": "Which side received about 55 percent in the May 1980 referendum?\n\nSupporters of the nonparty system.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "panchayat",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "panchayat",
+    "facts": [
+      {
+        "text": "The nonparty option won with about 55 percent, a result that also revealed substantial support for changing Nepal's political system.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-monarchy-10",
+    "category": "discovery-monarchy",
+    "prompt": "What reform did Birendra introduce while retaining the 1962 constitution after the referendum?",
+    "choices": [
+      "Automatic Rana control of parliament",
+      "Abolition of all elections",
+      "A hereditary presidency",
+      "Direct popular election of the National Assembly"
+    ],
+    "correct": 3,
+    "explanation": "Direct popular election of the National Assembly.",
+    "lesson": "What reform did Birendra introduce while retaining the 1962 constitution after the referendum?\n\nDirect popular election of the National Assembly.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "parliament",
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Emblem_of_Pratinidhi_Sabha.png",
+    "topic": "parliament",
+    "facts": [
+      {
+        "text": "The post-referendum reforms provided for direct elections to the National Assembly, although contests remained formally partyless.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-01",
+    "category": "discovery-democracy",
+    "prompt": "When did the centrist and leftist campaign for major political reforms begin in 1990?",
+    "choices": [
+      "June",
+      "February",
+      "September",
+      "December"
+    ],
+    "correct": 1,
+    "explanation": "February.",
+    "lesson": "When did the centrist and leftist campaign for major political reforms begin in 1990?\n\nFebruary.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "movement",
+    "image": "/media/photos/wiki-movement.jpg",
+    "alt": "Durga Thapa during the 1990 democracy movement",
+    "credit": "Min Ratna Bajracharya · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:An_Iconic_Photograph_of_1990_Nepalese_revolution.jpg",
+    "topic": "movement",
+    "facts": [
+      {
+        "text": "A coalition of centrist and leftist opposition groups began its reform campaign in February 1990, followed by protests and strikes nationwide.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-02",
+    "category": "discovery-democracy",
+    "prompt": "Which royal decision in April 1990 opened the way for multiparty politics?",
+    "choices": [
+      "Replacing parliament with a foreign council",
+      "Restoring hereditary Rana premiers",
+      "Lifting the ban on political parties",
+      "Cancelling all future constitutions"
+    ],
+    "correct": 2,
+    "explanation": "Lifting the ban on political parties.",
+    "lesson": "Which royal decision in April 1990 opened the way for multiparty politics?\n\nLifting the ban on political parties.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "movement",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "movement",
+    "facts": [
+      {
+        "text": "As protests intensified, Birendra lifted the party ban and relaxed repressive measures, helping create conditions for an interim coalition government.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-03",
+    "category": "discovery-democracy",
+    "prompt": "Who headed the interim coalition government appointed in April 1990?",
+    "choices": [
+      "Krishna Prasad Bhattarai",
+      "Khil Raj Regmi",
+      "Jung Bahadur Rana",
+      "Chandra Shamsher"
+    ],
+    "correct": 0,
+    "explanation": "Krishna Prasad Bhattarai.",
+    "lesson": "Who headed the interim coalition government appointed in April 1990?\n\nKrishna Prasad Bhattarai.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "democracy",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "democracy",
+    "facts": [
+      {
+        "text": "Krishna Prasad Bhattarai led the interim government formed after the 1990 movement. Its tasks included a new constitution and elections.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-04",
+    "category": "discovery-democracy",
+    "prompt": "Which left-wing grouping joined the 1990 interim coalition?",
+    "choices": [
+      "United Leftist Front",
+      "Nepal Communist Party formed in 2018",
+      "Rastriya Swatantra Party",
+      "British Labour Party"
+    ],
+    "correct": 0,
+    "explanation": "United Leftist Front.",
+    "lesson": "Which left-wing grouping joined the 1990 interim coalition?\n\nUnited Leftist Front.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "movement",
+    "image": "/media/photos/wiki-movement.jpg",
+    "alt": "Durga Thapa during the 1990 democracy movement",
+    "credit": "Min Ratna Bajracharya · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:An_Iconic_Photograph_of_1990_Nepalese_revolution.jpg",
+    "topic": "movement",
+    "facts": [
+      {
+        "text": "The interim coalition brought together Nepali Congress leadership and the United Leftist Front, despite differences among their political views.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-05",
+    "category": "discovery-democracy",
+    "prompt": "Which task belonged to the 1990 interim government's programme?",
+    "choices": [
+      "Drafting a new constitution and holding elections",
+      "Restoring Rana inheritance rules",
+      "Establishing foreign colonial administration",
+      "Moving Nepal's borders to the sea"
+    ],
+    "correct": 0,
+    "explanation": "Drafting a new constitution and holding elections.",
+    "lesson": "Which task belonged to the 1990 interim government's programme?\n\nDrafting a new constitution and holding elections.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "The interim government's programme combined law and order with constitutional drafting, multiparty politics and a parliamentary election.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-06",
+    "category": "discovery-democracy",
+    "prompt": "In which month was the new constitution promulgated in 1990?",
+    "choices": [
+      "July",
+      "January",
+      "November",
+      "April"
+    ],
+    "correct": 2,
+    "explanation": "November.",
+    "lesson": "In which month was the new constitution promulgated in 1990?\n\nNovember.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "After debate over the draft, Birendra promulgated the constitution in November 1990, providing a framework for constitutional monarchy and party competition.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-07",
+    "category": "discovery-democracy",
+    "prompt": "What political arrangement did the 1990 constitution establish?",
+    "choices": [
+      "Constitutional monarchy with multiparty parliament",
+      "A one-party colonial government",
+      "An absolute presidency",
+      "A Rana hereditary premiership"
+    ],
+    "correct": 0,
+    "explanation": "Constitutional monarchy with multiparty parliament.",
+    "lesson": "What political arrangement did the 1990 constitution establish?\n\nConstitutional monarchy with multiparty parliament.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "The 1990 framework retained the monarchy while establishing multiparty parliamentary politics; Nepal became a republic only later.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-08",
+    "category": "discovery-democracy",
+    "prompt": "How many of the 205 parliamentary seats did Nepali Congress win in 1991?",
+    "choices": [
+      "4",
+      "69",
+      "110",
+      "205"
+    ],
+    "correct": 2,
+    "explanation": "110.",
+    "lesson": "How many of the 205 parliamentary seats did Nepali Congress win in 1991?\n\n110.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "congress",
+    "image": "/media/photos/wiki-democracy.jpg",
+    "alt": "Tribhuvan and Nepali Congress leaders, 1951",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Nepali_Congress_1951.jpg",
+    "topic": "congress",
+    "facts": [
+      {
+        "text": "Nepali Congress won 110 seats in the 1991 election, giving it a parliamentary majority under the new constitutional framework.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-09",
+    "category": "discovery-democracy",
+    "prompt": "Which party won 69 seats and emerged as a strong opposition in 1991?",
+    "choices": [
+      "Rastriya Swatantra Party",
+      "CPN (Unified Marxist-Leninist)",
+      "Nepal Communist Party formed in 2018",
+      "The British Liberal Party"
+    ],
+    "correct": 1,
+    "explanation": "CPN (Unified Marxist-Leninist).",
+    "lesson": "Which party won 69 seats and emerged as a strong opposition in 1991?\n\nCPN (Unified Marxist-Leninist).",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "uml",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "uml",
+    "facts": [
+      {
+        "text": "CPN (UML) emerged as a major opposition force with 69 seats, making the new parliament more than a contest between royalist factions.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-democracy-10",
+    "category": "discovery-democracy",
+    "prompt": "Who headed the government formed after the May 1991 election?",
+    "choices": [
+      "Girija Prasad Koirala",
+      "B.P. Koirala",
+      "Jung Bahadur Rana",
+      "Khil Raj Regmi"
+    ],
+    "correct": 0,
+    "explanation": "Girija Prasad Koirala.",
+    "lesson": "Who headed the government formed after the May 1991 election?\n\nGirija Prasad Koirala.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Constitutional monarchy",
+    "kind": "history",
+    "curatedTopic": "gp-koirala",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "gp-koirala",
+    "facts": [
+      {
+        "text": "Girija Prasad Koirala became prime minister after the Nepali Congress victory. He was the brother of B.P. Koirala, the earlier elected premier.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Constitutional monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-01",
+    "category": "discovery-peace",
+    "prompt": "Which movement challenged the monarchy through armed insurgency in the 1990s and 2000s?",
+    "choices": [
+      "The Malla court poets",
+      "The Maoist movement",
+      "The Licchavi royal family",
+      "The Rana restoration council"
+    ],
+    "correct": 1,
+    "explanation": "The Maoist movement.",
+    "lesson": "Which movement challenged the monarchy through armed insurgency in the 1990s and 2000s?\n\nThe Maoist movement.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "civil-war",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "civil-war",
+    "facts": [
+      {
+        "text": "The Maoist insurgency became a central force in Nepal's political crisis, alongside the monarchy and established parliamentary parties.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-02",
+    "category": "discovery-peace",
+    "prompt": "Who became king after the 2001 royal massacre?",
+    "choices": [
+      "Tribhuvan",
+      "Mahendra",
+      "Ram Baran Yadav",
+      "Gyanendra"
+    ],
+    "correct": 3,
+    "explanation": "Gyanendra.",
+    "lesson": "Who became king after the 2001 royal massacre?\n\nGyanendra.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "gyanendra",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "gyanendra",
+    "facts": [
+      {
+        "text": "Gyanendra, Birendra's brother, became king after the 2001 massacre. His later use of direct rule intensified conflict over the monarchy's role.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-03",
+    "category": "discovery-peace",
+    "prompt": "In which year did Gyanendra impose direct rule?",
+    "choices": [
+      "2004",
+      "2006",
+      "2003",
+      "2005"
+    ],
+    "correct": 3,
+    "explanation": "2005.",
+    "lesson": "In which year did Gyanendra impose direct rule?\n\n2005.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "gyanendra",
+    "image": "/media/photos/wiki-gyanendra.jpg",
+    "alt": "Gyanendra of Nepal",
+    "credit": "Krish Dulal · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Gyanendra_01.jpg",
+    "topic": "gyanendra",
+    "facts": [
+      {
+        "text": "Gyanendra imposed direct rule in 2005. Parliament was restored in April 2006 after a period of intense political confrontation.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-04",
+    "category": "discovery-peace",
+    "prompt": "What was restored in April 2006 before G.P. Koirala's fourth premiership?",
+    "choices": [
+      "British colonial administration",
+      "The Licchavi throne",
+      "Hereditary Rana government",
+      "Parliament"
+    ],
+    "correct": 3,
+    "explanation": "Parliament.",
+    "lesson": "What was restored in April 2006 before G.P. Koirala's fourth premiership?\n\nParliament.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "gp-koirala",
+    "image": "/media/photos/wiki-singha.jpg",
+    "alt": "Singha Durbar",
+    "credit": "Krish Dulal at Nepali Wikipedia · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Simha_durbar.jpg",
+    "topic": "gp-koirala",
+    "facts": [
+      {
+        "text": "The restoration of parliament in April 2006 reopened a parliamentary route through the crisis and brought G.P. Koirala back as prime minister.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-05",
+    "category": "discovery-peace",
+    "prompt": "Who were the two parties to Nepal's 2006 peace agreement?",
+    "choices": [
+      "China and the Rana family",
+      "The government and the Maoist insurgency",
+      "The Malla kings and British India",
+      "The Shah dynasty and Ashoka"
+    ],
+    "correct": 1,
+    "explanation": "The government and the Maoist insurgency.",
+    "lesson": "Who were the two parties to Nepal's 2006 peace agreement?\n\nThe government and the Maoist insurgency.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "civil-war",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "civil-war",
+    "facts": [
+      {
+        "text": "The government and Maoists reached a peace agreement in 2006, beginning a transition from armed conflict toward a new political framework.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-06",
+    "category": "discovery-peace",
+    "prompt": "What role did the United Nations have in the post-conflict arms arrangements?",
+    "choices": [
+      "Choosing every member of parliament",
+      "Monitoring stored weapons",
+      "Inheriting the Nepalese crown",
+      "Replacing all local councils"
+    ],
+    "correct": 1,
+    "explanation": "Monitoring stored weapons.",
+    "lesson": "What role did the United Nations have in the post-conflict arms arrangements?\n\nMonitoring stored weapons.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "civil-war",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "civil-war",
+    "facts": [
+      {
+        "text": "Arms management included weapons kept in monitored containers and rebel forces in camps, helping support the transition away from armed conflict.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-07",
+    "category": "discovery-peace",
+    "prompt": "Under the interim framework, where was executive power transferred?",
+    "choices": [
+      "To a foreign emperor",
+      "To the Malla city kings",
+      "To a hereditary Rana ruler",
+      "To the prime minister"
+    ],
+    "correct": 3,
+    "explanation": "To the prime minister.",
+    "lesson": "Under the interim framework, where was executive power transferred?\n\nTo the prime minister.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "The interim constitution transferred executive authority to the prime minister while the country prepared for an elected assembly and a permanent constitution.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-08",
+    "category": "discovery-peace",
+    "prompt": "Which elected body was tasked with writing a new constitution and deciding the monarchy's future?",
+    "choices": [
+      "A foreign parliament",
+      "The Constituent Assembly",
+      "A hereditary council of Ranas",
+      "The Supreme Court alone"
+    ],
+    "correct": 1,
+    "explanation": "The Constituent Assembly.",
+    "lesson": "Which elected body was tasked with writing a new constitution and deciding the monarchy's future?\n\nThe Constituent Assembly.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "parliament",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "parliament",
+    "facts": [
+      {
+        "text": "The Constituent Assembly had a constitution-making mandate and a decisive role in determining the future form of the state.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-09",
+    "category": "discovery-peace",
+    "prompt": "When were the Constituent Assembly elections held after repeated postponements?",
+    "choices": [
+      "April 2011",
+      "April 2009",
+      "April 2008",
+      "April 2010"
+    ],
+    "correct": 2,
+    "explanation": "April 2008.",
+    "lesson": "When were the Constituent Assembly elections held after repeated postponements?\n\nApril 2008.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "parliament",
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Emblem_of_Pratinidhi_Sabha.png",
+    "topic": "parliament",
+    "facts": [
+      {
+        "text": "The assembly election was delayed from its earlier schedule and eventually took place in April 2008, shortly before the declaration of a republic.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-peace-10",
+    "category": "discovery-peace",
+    "prompt": "What did the new assembly decide on May 28, 2008?",
+    "choices": [
+      "To restore Rana hereditary rule",
+      "To crown Prithvi Narayan Shah",
+      "To declare Nepal a democratic republic",
+      "To retain absolute royal government"
+    ],
+    "correct": 2,
+    "explanation": "To declare Nepal a democratic republic.",
+    "lesson": "What did the new assembly decide on May 28, 2008?\n\nTo declare Nepal a democratic republic.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy",
+    "kind": "history",
+    "curatedTopic": "shah",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "shah",
+    "facts": [
+      {
+        "text": "The assembly's vote on May 28, 2008 ended more than two centuries of royal rule and established Nepal as a democratic republic.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-01",
+    "category": "discovery-republic",
+    "prompt": "Who was elected Nepal's first president in July 2008?",
+    "choices": [
+      "Bidhya Devi Bhandari",
+      "B.P. Koirala",
+      "King Birendra",
+      "Ram Baran Yadav"
+    ],
+    "correct": 3,
+    "explanation": "Ram Baran Yadav.",
+    "lesson": "Who was elected Nepal's first president in July 2008?\n\nRam Baran Yadav.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "yadav",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "yadav",
+    "facts": [
+      {
+        "text": "The assembly elected Ram Baran Yadav as the first president in July 2008, creating a republican head of state after the monarchy ended.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-02",
+    "category": "discovery-republic",
+    "prompt": "Which name is associated with prime minister Pushpa Kamal Dahal?",
+    "choices": [
+      "Gorkhali",
+      "M.B.B. Shah",
+      "Prachanda",
+      "Bhadgaon"
+    ],
+    "correct": 2,
+    "explanation": "Prachanda.",
+    "lesson": "Which name is associated with prime minister Pushpa Kamal Dahal?\n\nPrachanda.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "prachanda",
+    "image": "/media/photos/wiki-parliament.jpg",
+    "alt": "Emblem of the House of Representatives",
+    "credit": "Emad.najid · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Emblem_of_Pratinidhi_Sabha.png",
+    "topic": "prachanda",
+    "facts": [
+      {
+        "text": "Pushpa Kamal Dahal is widely known as Prachanda. He became prime minister in 2008 after the transition to a republic.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-03",
+    "category": "discovery-republic",
+    "prompt": "Which chief justice led the interim administration before the 2013 elections?",
+    "choices": [
+      "King Mahendra",
+      "Khil Raj Regmi",
+      "Ram Baran Yadav",
+      "Jaya Sthiti Malla"
+    ],
+    "correct": 1,
+    "explanation": "Khil Raj Regmi.",
+    "lesson": "Which chief justice led the interim administration before the 2013 elections?\n\nKhil Raj Regmi.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "regmi",
+    "image": "/media/photos/wiki-regmi.jpg",
+    "alt": "Khil Raj Regmi",
+    "credit": "Krish Dulal · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Khilaraj_regmi.jpg",
+    "topic": "regmi",
+    "facts": [
+      {
+        "text": "Khil Raj Regmi was appointed to lead the interim administration in March 2013 after prolonged deadlock over government and constitution-making.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-04",
+    "category": "discovery-republic",
+    "prompt": "Who became prime minister in February 2014 after coalition negotiations?",
+    "choices": [
+      "B.P. Koirala",
+      "King Tribhuvan",
+      "Sushil Koirala",
+      "Jung Bahadur Rana"
+    ],
+    "correct": 2,
+    "explanation": "Sushil Koirala.",
+    "lesson": "Who became prime minister in February 2014 after coalition negotiations?\n\nSushil Koirala.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "sushil",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "sushil",
+    "facts": [
+      {
+        "text": "Nepali Congress and CPN (UML) formed a coalition after the 2013 election, with Sushil Koirala becoming prime minister in February 2014.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-05",
+    "category": "discovery-republic",
+    "prompt": "On what date did the magnitude-7.8 earthquake strike Nepal in 2015?",
+    "choices": [
+      "December 16",
+      "September 20",
+      "January 15",
+      "April 25"
+    ],
+    "correct": 3,
+    "explanation": "April 25.",
+    "lesson": "On what date did the magnitude-7.8 earthquake strike Nepal in 2015?\n\nApril 25.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "earthquake",
+    "image": "/media/photos/wiki-earthquake.jpg",
+    "alt": "Heritage square after the 2015 Nepal earthquake",
+    "credit": "Hilmi Hacaloğlu · Public domain · https://commons.wikimedia.org/wiki/File:2015_Nepal_depremi_(7).jpg",
+    "topic": "earthquake",
+    "facts": [
+      {
+        "text": "The April 25, 2015 earthquake caused widespread destruction, including serious damage to historic buildings in the Kathmandu Valley.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-06",
+    "category": "discovery-republic",
+    "prompt": "What followed the April 2015 earthquake on May 12?",
+    "choices": [
+      "Nepal's first general election",
+      "The abolition of the monarchy",
+      "A major magnitude-7.3 earthquake",
+      "The first Rana coronation"
+    ],
+    "correct": 2,
+    "explanation": "A major magnitude-7.3 earthquake.",
+    "lesson": "What followed the April 2015 earthquake on May 12?\n\nA major magnitude-7.3 earthquake.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "earthquake",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "earthquake",
+    "facts": [
+      {
+        "text": "A major earthquake on May 12 added to the destruction and hardship caused by the April disaster and its many aftershocks.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-07",
+    "category": "discovery-republic",
+    "prompt": "When did Nepal's 2015 constitution take effect?",
+    "choices": [
+      "September 19, 2015",
+      "September 17, 2015",
+      "September 20, 2015",
+      "September 18, 2015"
+    ],
+    "correct": 2,
+    "explanation": "September 20, 2015.",
+    "lesson": "When did Nepal's 2015 constitution take effect?\n\nSeptember 20, 2015.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "The constitution took effect on September 20, 2015 after years of negotiation, establishing a permanent framework for a secular federal republic.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-08",
+    "category": "discovery-republic",
+    "prompt": "Which woman was chosen as Nepal's president in October 2015?",
+    "choices": [
+      "Yogmaya Neupane",
+      "Bidhya Devi Bhandari",
+      "Pasang Lhamu Sherpa",
+      "Sushila Karki"
+    ],
+    "correct": 1,
+    "explanation": "Bidhya Devi Bhandari.",
+    "lesson": "Which woman was chosen as Nepal's president in October 2015?\n\nBidhya Devi Bhandari.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "bhandari",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "bhandari",
+    "facts": [
+      {
+        "text": "Bidhya Devi Bhandari became president in October 2015. This question concerns that historical election, rather than the current officeholder.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-09",
+    "category": "discovery-republic",
+    "prompt": "What notable electoral milestone occurred across Nepal in 2017?",
+    "choices": [
+      "Nepal's first ever presidential election",
+      "A referendum on the 1962 constitution",
+      "Elections for more than 750 local councils",
+      "The first election of a Rana premier"
+    ],
+    "correct": 2,
+    "explanation": "Elections for more than 750 local councils.",
+    "lesson": "What notable electoral milestone occurred across Nepal in 2017?\n\nElections for more than 750 local councils.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "provinces",
+    "image": "/media/photos/janakpur.jpg",
+    "alt": "Janaki Temple, Janakpur",
+    "credit": "Bijaya 2043 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg",
+    "topic": "provinces",
+    "facts": [
+      {
+        "text": "Local elections were held across Nepal in 2017, a significant stage in rebuilding elected local government alongside wider political change.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-republic-10",
+    "category": "discovery-republic",
+    "prompt": "What did independent victories in major local races signal in the article's account of May 2022?",
+    "choices": [
+      "The restoration of the monarchy",
+      "Frustration with established political parties",
+      "A return to hereditary Rana rule",
+      "The end of all local elections"
+    ],
+    "correct": 1,
+    "explanation": "Frustration with established political parties.",
+    "lesson": "What did independent victories in major local races signal in the article's account of May 2022?\n\nFrustration with established political parties.",
+    "source": "https://www.britannica.com/topic/history-of-Nepal",
+    "sourceSection": "Fall of the Nepali monarchy; Federal republic",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "The article interprets independent successes in the 2022 local elections as a sign of public dissatisfaction with established political leadership.",
+        "title": "History of Nepal",
+        "url": "https://www.britannica.com/topic/history-of-Nepal",
+        "publisher": "Britannica",
+        "section": "Fall of the Nepali monarchy; Federal republic",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-01",
+    "category": "discovery-land",
+    "prompt": "Which physical belt lies along Nepal's southern border with India?",
+    "choices": [
+      "The Karakoram Range",
+      "The Tarai",
+      "The Tibetan Plateau",
+      "The Great Himalaya Range"
+    ],
+    "correct": 1,
+    "explanation": "The Tarai.",
+    "lesson": "Which physical belt lies along Nepal's southern border with India?\n\nThe Tarai.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "janakpur",
+    "image": "/media/photos/janakpur.jpg",
+    "alt": "Janaki Temple, Janakpur",
+    "credit": "Bijaya 2043 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Janaki_Temple_Janakpur-Janakpur030315_MG_36680059.jpg",
+    "topic": "janakpur",
+    "facts": [
+      {
+        "text": "The Tarai is Nepal's low, relatively flat southern belt and forms part of the northern extension of the Gangetic Plain.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-02",
+    "category": "discovery-land",
+    "prompt": "Where are the Inner Tarai basins found?",
+    "choices": [
+      "On islands south of India",
+      "Between the Churia and Mahabharat ranges",
+      "Along an ocean coast",
+      "North of the Tibetan Plateau"
+    ],
+    "correct": 1,
+    "explanation": "Between the Churia and Mahabharat ranges.",
+    "lesson": "Where are the Inner Tarai basins found?\n\nBetween the Churia and Mahabharat ranges.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "nepal",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "nepal",
+    "facts": [
+      {
+        "text": "The Inner Tarai includes basins between the Churia foothills and the Mahabharat Range, distinct from the open southern plain.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-03",
+    "category": "discovery-land",
+    "prompt": "Which Nepalese mountain belt contains Everest and many other very high peaks?",
+    "choices": [
+      "The Great Himalaya Range",
+      "The Churia Range",
+      "The Vindhya Range",
+      "The Aravalli Range"
+    ],
+    "correct": 0,
+    "explanation": "The Great Himalaya Range.",
+    "lesson": "Which Nepalese mountain belt contains Everest and many other very high peaks?\n\nThe Great Himalaya Range.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "everest",
+    "image": "/media/photos/everest.jpg",
+    "alt": "Mount Everest, Himalayas",
+    "credit": "Vyacheslav Argenberg · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg",
+    "topic": "everest",
+    "facts": [
+      {
+        "text": "Everest, Lhotse, Makalu and several other very high peaks belong to the Great Himalaya Range along Nepal's northern mountain region.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-04",
+    "category": "discovery-land",
+    "prompt": "Which river flows beside Pashupatinath and drains the Kathmandu Valley?",
+    "choices": [
+      "Karnali",
+      "Mechi",
+      "Seti",
+      "Bagmati"
+    ],
+    "correct": 3,
+    "explanation": "Bagmati.",
+    "lesson": "Which river flows beside Pashupatinath and drains the Kathmandu Valley?\n\nBagmati.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "pashupati",
+    "image": "/media/photos/wiki-pashupati.jpg",
+    "alt": "Pashupatinath Temple",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple-2020.jpg",
+    "topic": "pashupati",
+    "facts": [
+      {
+        "text": "The Bagmati passes Pashupatinath and leaves the Kathmandu Valley through the Chobhar gorge, connecting sacred and physical geography.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-05",
+    "category": "discovery-land",
+    "prompt": "Through which gorge does the Bagmati leave the Kathmandu Valley?",
+    "choices": [
+      "Kali Gandaki",
+      "Karnali",
+      "Arun",
+      "Chobhar"
+    ],
+    "correct": 3,
+    "explanation": "Chobhar.",
+    "lesson": "Through which gorge does the Bagmati leave the Kathmandu Valley?\n\nChobhar.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "kathmandu",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "kathmandu",
+    "facts": [
+      {
+        "text": "The deeply cut Chobhar gorge is the Bagmati's outlet from the Kathmandu Valley, whose sediments preserve evidence of an earlier lake environment.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-06",
+    "category": "discovery-land",
+    "prompt": "Which river drains the Pokhara Valley in the article's account?",
+    "choices": [
+      "Seti",
+      "Kamala",
+      "Bagmati",
+      "Mechi"
+    ],
+    "correct": 0,
+    "explanation": "Seti.",
+    "lesson": "Which river drains the Pokhara Valley in the article's account?\n\nSeti.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "annapurna",
+    "image": "/media/photos/wiki-annapurna.jpg",
+    "alt": "Annapurna",
+    "credit": "PrajwalMohan · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg",
+    "topic": "annapurna",
+    "facts": [
+      {
+        "text": "The Seti drains the Pokhara basin. The valley also contains remnant lakes, with the Annapurna massif rising to its north.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-07",
+    "category": "discovery-land",
+    "prompt": "Which lake is identified as the largest remnant lake in the Pokhara basin?",
+    "choices": [
+      "Gosaikunda",
+      "Phewa",
+      "Tilicho",
+      "Rara"
+    ],
+    "correct": 1,
+    "explanation": "Phewa.",
+    "lesson": "Which lake is identified as the largest remnant lake in the Pokhara basin?\n\nPhewa.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "annapurna",
+    "image": "/media/photos/wiki-annapurna.jpg",
+    "alt": "Annapurna",
+    "credit": "PrajwalMohan · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg",
+    "topic": "annapurna",
+    "facts": [
+      {
+        "text": "Phewa is a prominent lake within the Pokhara basin. It is a different setting from high mountain lakes such as Tilicho.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-08",
+    "category": "discovery-land",
+    "prompt": "Which three major river systems cut southward across Nepal's mountains?",
+    "choices": [
+      "Mechi, Amazon and Volga",
+      "Bagmati, Thames and Nile",
+      "Indus, Rhine and Danube",
+      "Kosi, Narayani and Karnali"
+    ],
+    "correct": 3,
+    "explanation": "Kosi, Narayani and Karnali.",
+    "lesson": "Which three major river systems cut southward across Nepal's mountains?\n\nKosi, Narayani and Karnali.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "nepal",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "nepal",
+    "facts": [
+      {
+        "text": "The Kosi, Narayani and Karnali cut deep transverse valleys through Himalayan ranges, linking high catchments with the plains to the south.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-09",
+    "category": "discovery-land",
+    "prompt": "Which energy source can Nepal's steep-flowing rivers support?",
+    "choices": [
+      "Offshore petroleum extraction",
+      "Tidal power from an ocean coast",
+      "Desert solar towers only",
+      "Hydroelectric power"
+    ],
+    "correct": 3,
+    "explanation": "Hydroelectric power.",
+    "lesson": "Which energy source can Nepal's steep-flowing rivers support?\n\nHydroelectric power.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "hydropower",
+    "image": "/media/photos/wiki-hydropower.jpg",
+    "alt": "Kulekhani dam and reservoir",
+    "credit": "Prakash Gopali85 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A5%80_The_Kulekhani_Dam.jpg",
+    "topic": "hydropower",
+    "facts": [
+      {
+        "text": "Large elevation changes and flowing water give Nepal substantial hydropower potential, though developing projects requires infrastructure and planning.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-land-10",
+    "category": "discovery-land",
+    "prompt": "Which factor helps explain Nepal's change from subtropical to alpine climates?",
+    "choices": [
+      "Distance from an Atlantic coast",
+      "A single uniform soil type",
+      "An absence of mountains",
+      "Elevation"
+    ],
+    "correct": 3,
+    "explanation": "Elevation.",
+    "lesson": "Which factor helps explain Nepal's change from subtropical to alpine climates?\n\nElevation.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "Land; Relief; Drainage; Climate of Nepal",
+    "kind": "history",
+    "curatedTopic": "everest",
+    "image": "/media/photos/wiki-everest.jpg",
+    "alt": "Mount Everest",
+    "credit": "Rdevany · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+    "topic": "everest",
+    "facts": [
+      {
+        "text": "Nepal's sharp rise in elevation produces major climatic differences between southern lowlands, middle hills and high mountain environments.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "Land; Relief; Drainage; Climate of Nepal",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-01",
+    "category": "discovery-culture",
+    "prompt": "To which language branch does Nepali belong?",
+    "choices": [
+      "Bantu",
+      "Semitic",
+      "Romance",
+      "Indo-Aryan"
+    ],
+    "correct": 3,
+    "explanation": "Indo-Aryan.",
+    "lesson": "To which language branch does Nepali belong?\n\nIndo-Aryan.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "literature",
+    "image": "/media/photos/patan.jpg",
+    "alt": "Patan Durbar Square",
+    "credit": "Nrik kiran · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Patan_Durbar_Square.jpg",
+    "topic": "literature",
+    "facts": [
+      {
+        "text": "Nepali belongs to the Indo-Aryan branch of the Indo-European language family, within Nepal's much wider multilingual landscape.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-02",
+    "category": "discovery-culture",
+    "prompt": "Which alternative name for Nepali appears in the supplied article?",
+    "choices": [
+      "Limbu",
+      "Maithili",
+      "Tamang",
+      "Gorkhali"
+    ],
+    "correct": 3,
+    "explanation": "Gorkhali.",
+    "lesson": "Which alternative name for Nepali appears in the supplied article?\n\nGorkhali.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "literature",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "literature",
+    "facts": [
+      {
+        "text": "The article also calls Nepali Gorkhali. Nepal contains many other languages, so this alternative name does not describe every community's speech.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-03",
+    "category": "discovery-culture",
+    "prompt": "Which community is especially associated with the Valley's sculpture, painting and architecture?",
+    "choices": [
+      "Sami",
+      "Newar",
+      "Inuit",
+      "Maori"
+    ],
+    "correct": 1,
+    "explanation": "Newar.",
+    "lesson": "Which community is especially associated with the Valley's sculpture, painting and architecture?\n\nNewar.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "patan",
+    "image": "/media/photos/patan.jpg",
+    "alt": "Patan Durbar Square",
+    "credit": "Nrik kiran · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Patan_Durbar_Square.jpg",
+    "topic": "patan",
+    "facts": [
+      {
+        "text": "Newar artists and artisans have made major contributions to the Kathmandu Valley's built and artistic heritage across several forms of expression.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-04",
+    "category": "discovery-culture",
+    "prompt": "Which two religious traditions strongly inspire Newar artistic heritage?",
+    "choices": [
+      "Hinduism and Buddhism",
+      "Shinto and Norse religion",
+      "Maya and Inca religion",
+      "Ancient Egyptian and Roman religion"
+    ],
+    "correct": 0,
+    "explanation": "Hinduism and Buddhism.",
+    "lesson": "Which two religious traditions strongly inspire Newar artistic heritage?\n\nHinduism and Buddhism.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "patan",
+    "image": "/media/photos/wiki-patan.jpg",
+    "alt": "Patan Durbar Square painted by Henry Ambrose Oldfield, 1855",
+    "credit": "Zulufive · CC0 · https://commons.wikimedia.org/wiki/File:Patan_durbar_square.jpg",
+    "topic": "patan",
+    "facts": [
+      {
+        "text": "Hindu and Buddhist themes have both inspired Newar sculpture, painting and architecture, reflecting the Valley's intertwined cultural traditions.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-05",
+    "category": "discovery-culture",
+    "prompt": "What helped encourage an artistic and intellectual revival after 1951?",
+    "choices": [
+      "The disappearance of all local languages",
+      "The abolition of all publishing",
+      "The closing of every school",
+      "Relaxation of censorship after Rana rule"
+    ],
+    "correct": 3,
+    "explanation": "Relaxation of censorship after Rana rule.",
+    "lesson": "What helped encourage an artistic and intellectual revival after 1951?\n\nRelaxation of censorship after Rana rule.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "literature",
+    "image": "/media/photos/patan.jpg",
+    "alt": "Patan Durbar Square",
+    "credit": "Nrik kiran · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Patan_Durbar_Square.jpg",
+    "topic": "literature",
+    "facts": [
+      {
+        "text": "The end of Rana dominance brought a relaxation of censorship, creating more space for literature, poetry and other forms of artistic expression.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-06",
+    "category": "discovery-culture",
+    "prompt": "Which king published poetry under the name M.B.B. Shah?",
+    "choices": [
+      "Birendra",
+      "Tribhuvan",
+      "Gyanendra",
+      "Mahendra"
+    ],
+    "correct": 3,
+    "explanation": "Mahendra.",
+    "lesson": "Which king published poetry under the name M.B.B. Shah?\n\nMahendra.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "mahendra",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "mahendra",
+    "facts": [
+      {
+        "text": "M.B.B. Shah refers to Mahendra Bir Bikram Shah. The king's literary activity forms part of the article's discussion of cultural revival.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-07",
+    "category": "discovery-culture",
+    "prompt": "In which year was Tribhuvan University chartered?",
+    "choices": [
+      "1959",
+      "1956",
+      "1958",
+      "1957"
+    ],
+    "correct": 0,
+    "explanation": "1959.",
+    "lesson": "In which year was Tribhuvan University chartered?\n\n1959.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "university",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "university",
+    "facts": [
+      {
+        "text": "Tribhuvan University was chartered in 1959 and became an important institution in the development of higher education in Nepal.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-08",
+    "category": "discovery-culture",
+    "prompt": "Which instrument families feature in the article's account of religious ceremonies?",
+    "choices": [
+      "Only orchestral harps",
+      "Only electric guitars",
+      "Only electronic synthesisers",
+      "Drums and wind instruments"
+    ],
+    "correct": 3,
+    "explanation": "Drums and wind instruments.",
+    "lesson": "Which instrument families feature in the article's account of religious ceremonies?\n\nDrums and wind instruments.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "festivals",
+    "image": "/media/photos/wiki-festivals.jpg",
+    "alt": "Sweta Bhairava mask at Kathmandu Durbar Square",
+    "credit": "Kamal Ratna Tuladhar · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Sweta_bhairava_krt.jpg",
+    "topic": "festivals",
+    "facts": [
+      {
+        "text": "Drums and wind instruments have long accompanied religious ceremonies, while devotional songs connect musical and community traditions.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-09",
+    "category": "discovery-culture",
+    "prompt": "What influences are combined in many devotional songs described in the article?",
+    "choices": [
+      "Only European opera",
+      "Classical and folk music",
+      "Only military bugle calls",
+      "Only silent theatre"
+    ],
+    "correct": 1,
+    "explanation": "Classical and folk music.",
+    "lesson": "What influences are combined in many devotional songs described in the article?\n\nClassical and folk music.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "literature",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "literature",
+    "facts": [
+      {
+        "text": "Devotional singing can combine classical and folk elements. Musical revivalists have drawn on that overlap in their own work.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  },
+  {
+    "id": "np-discovery-culture-10",
+    "category": "discovery-culture",
+    "prompt": "Which political change was accompanied by restoration of press freedom in 1990?",
+    "choices": [
+      "The creation of an absolute presidency",
+      "The founding of Rana rule",
+      "The move toward multiparty democracy",
+      "The closing of parliament for the first time"
+    ],
+    "correct": 2,
+    "explanation": "The move toward multiparty democracy.",
+    "lesson": "Which political change was accompanied by restoration of press freedom in 1990?\n\nThe move toward multiparty democracy.",
+    "source": "https://www.britannica.com/place/Nepal",
+    "sourceSection": "People; Languages; Education; Cultural life",
+    "kind": "history",
+    "curatedTopic": "newspaper",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "newspaper",
+    "facts": [
+      {
+        "text": "The article links restored press freedom in 1990 with the wider political opening, following earlier periods of official censorship.",
+        "title": "Nepal",
+        "url": "https://www.britannica.com/place/Nepal",
+        "publisher": "Britannica",
+        "section": "People; Languages; Education; Cultural life",
+        "attribution": "Source: Encyclopaedia Britannica · Original quiz note",
+        "sourceNote": "Original question and fact note based on Encyclopaedia Britannica. Facts are available offline; the linked article needs internet."
+      }
+    ]
+  }
+]

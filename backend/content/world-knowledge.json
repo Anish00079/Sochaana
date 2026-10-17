@@ -1,0 +1,2477 @@
+[
+  {
+    "id": "world-knowledge-cosmology",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-01",
+    "prompt": "Which field studies the universe's large-scale structure and history?",
+    "choices": [
+      "Ecology",
+      "Cosmology",
+      "Geology",
+      "Meteorology"
+    ],
+    "correct": 1,
+    "explanation": "Cosmology investigates the universe as a whole, including its expansion and development.",
+    "lesson": "Which field studies the universe's large-scale structure and history?\n\nCosmology investigates the universe as a whole, including its expansion and development.",
+    "source": "https://science.nasa.gov/universe/overview/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-01.png",
+    "alt": "Existence & Cosmology thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Cosmology investigates the universe as a whole, including its expansion and development.",
+        "title": "Universe",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/universe/overview/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-light-year",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-01",
+    "prompt": "What does a light-year measure?",
+    "choices": [
+      "Elapsed time",
+      "Distance",
+      "Brightness",
+      "Mass"
+    ],
+    "correct": 1,
+    "explanation": "A light-year is the distance light travels in a year, not a unit of time.",
+    "lesson": "What does a light-year measure?\n\nA light-year is the distance light travels in a year, not a unit of time.",
+    "source": "https://science.nasa.gov/universe/overview/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-01.png",
+    "alt": "Existence & Cosmology thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A light-year is the distance light travels in a year, not a unit of time.",
+        "title": "Universe",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/universe/overview/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-galaxy",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-01",
+    "prompt": "What is the name of the galaxy containing our solar system?",
+    "choices": [
+      "Whirlpool",
+      "Triangulum",
+      "Milky Way",
+      "Andromeda"
+    ],
+    "correct": 2,
+    "explanation": "Our Sun is one of the stars in the Milky Way galaxy.",
+    "lesson": "What is the name of the galaxy containing our solar system?\n\nOur Sun is one of the stars in the Milky Way galaxy.",
+    "source": "https://science.nasa.gov/universe/overview/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-01.png",
+    "alt": "Existence & Cosmology thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Our Sun is one of the stars in the Milky Way galaxy.",
+        "title": "Universe",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/universe/overview/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-electron",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-02",
+    "prompt": "Which particle has a negative electric charge?",
+    "choices": [
+      "Neutron",
+      "Photon",
+      "Electron",
+      "Proton"
+    ],
+    "correct": 2,
+    "explanation": "An electron carries negative charge. A proton carries positive charge.",
+    "lesson": "Which particle has a negative electric charge?\n\nAn electron carries negative charge. A proton carries positive charge.",
+    "source": "https://home.cern/science/physics/standard-model",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-02.png",
+    "alt": "Physics & the Fabric of Reality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "An electron carries negative charge. A proton carries positive charge.",
+        "title": "The Standard Model",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/physics/standard-model",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-photon",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-02",
+    "prompt": "What is the quantum of electromagnetic radiation called?",
+    "choices": [
+      "Neutron",
+      "Neutrino",
+      "Photon",
+      "Proton"
+    ],
+    "correct": 2,
+    "explanation": "A photon is the quantum associated with the electromagnetic field.",
+    "lesson": "What is the quantum of electromagnetic radiation called?\n\nA photon is the quantum associated with the electromagnetic field.",
+    "source": "https://home.cern/science/physics/standard-model",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-02.png",
+    "alt": "Physics & the Fabric of Reality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A photon is the quantum associated with the electromagnetic field.",
+        "title": "The Standard Model",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/physics/standard-model",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-forces",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-02",
+    "prompt": "Which force binds quarks into protons and neutrons?",
+    "choices": [
+      "Gravity",
+      "Weak interaction",
+      "Friction",
+      "Strong interaction"
+    ],
+    "correct": 3,
+    "explanation": "The strong interaction binds quarks together inside these particles.",
+    "lesson": "Which force binds quarks into protons and neutrons?\n\nThe strong interaction binds quarks together inside these particles.",
+    "source": "https://home.cern/science/physics/standard-model",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-02.png",
+    "alt": "Physics & the Fabric of Reality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The strong interaction binds quarks together inside these particles.",
+        "title": "The Standard Model",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/physics/standard-model",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-plates",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-03",
+    "prompt": "What are the moving pieces of Earth's lithosphere called?",
+    "choices": [
+      "Weather fronts",
+      "Tectonic plates",
+      "Ocean currents",
+      "Magnetic poles"
+    ],
+    "correct": 1,
+    "explanation": "Earth's rigid outer layer is divided into tectonic plates that move relative to one another.",
+    "lesson": "What are the moving pieces of Earth's lithosphere called?\n\nEarth's rigid outer layer is divided into tectonic plates that move relative to one another.",
+    "source": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-03.png",
+    "alt": "Earth & the Natural World thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Earth's rigid outer layer is divided into tectonic plates that move relative to one another.",
+        "title": "Plate tectonics",
+        "publisher": "USGS",
+        "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-boundary",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-03",
+    "prompt": "At a divergent plate boundary, the plates do what?",
+    "choices": [
+      "Move apart",
+      "Slide past each other",
+      "Stop moving",
+      "Always collide"
+    ],
+    "correct": 0,
+    "explanation": "Divergent boundaries occur where plates separate and new crust can form.",
+    "lesson": "At a divergent plate boundary, the plates do what?\n\nDivergent boundaries occur where plates separate and new crust can form.",
+    "source": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-03.png",
+    "alt": "Earth & the Natural World thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Divergent boundaries occur where plates separate and new crust can form.",
+        "title": "Plate tectonics",
+        "publisher": "USGS",
+        "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-earthquake",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-03",
+    "prompt": "What commonly causes an earthquake at a fault?",
+    "choices": [
+      "A change in moonlight",
+      "Sudden slipping of rock",
+      "Seasonal leaf growth",
+      "A drop in cloud cover"
+    ],
+    "correct": 1,
+    "explanation": "Stress can build up along a fault and be released when rocks abruptly slip.",
+    "lesson": "What commonly causes an earthquake at a fault?\n\nStress can build up along a fault and be released when rocks abruptly slip.",
+    "source": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-03.png",
+    "alt": "Earth & the Natural World thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Stress can build up along a fault and be released when rocks abruptly slip.",
+        "title": "What causes earthquakes?",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-selection",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-04",
+    "prompt": "Natural selection directly favors traits that improve what in a particular environment?",
+    "choices": [
+      "Similarity to humans",
+      "Reproductive success",
+      "Physical size in every case",
+      "An organism's age alone"
+    ],
+    "correct": 1,
+    "explanation": "A heritable trait can become more common when its bearers leave more surviving offspring.",
+    "lesson": "Natural selection directly favors traits that improve what in a particular environment?\n\nA heritable trait can become more common when its bearers leave more surviving offspring.",
+    "source": "https://humanorigins.si.edu/education/introduction-human-evolution",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-04.png",
+    "alt": "Evolution & Life thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A heritable trait can become more common when its bearers leave more surviving offspring.",
+        "title": "Introduction to human evolution",
+        "publisher": "Smithsonian",
+        "url": "https://humanorigins.si.edu/education/introduction-human-evolution",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-ancestor",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-04",
+    "prompt": "Humans and modern chimpanzees are related because they share what?",
+    "choices": [
+      "A direct parent-child relationship",
+      "Identical genomes",
+      "The same species name",
+      "A common ancestor"
+    ],
+    "correct": 3,
+    "explanation": "Humans did not descend from chimpanzees alive today. The two lineages share earlier ancestors.",
+    "lesson": "Humans and modern chimpanzees are related because they share what?\n\nHumans did not descend from chimpanzees alive today. The two lineages share earlier ancestors.",
+    "source": "https://humanorigins.si.edu/education/introduction-human-evolution",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-04.png",
+    "alt": "Evolution & Life thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Humans did not descend from chimpanzees alive today. The two lineages share earlier ancestors.",
+        "title": "Introduction to human evolution",
+        "publisher": "Smithsonian",
+        "url": "https://humanorigins.si.edu/education/introduction-human-evolution",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-fossil",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-04",
+    "prompt": "Which evidence can preserve traces of organisms from long ago?",
+    "choices": [
+      "Satellite clocks",
+      "Weather forecasts",
+      "Modern road maps",
+      "Fossils"
+    ],
+    "correct": 3,
+    "explanation": "Fossils include preserved remains and traces, such as footprints, from past life.",
+    "lesson": "Which evidence can preserve traces of organisms from long ago?\n\nFossils include preserved remains and traces, such as footprints, from past life.",
+    "source": "https://humanorigins.si.edu/education/introduction-human-evolution",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-04.png",
+    "alt": "Evolution & Life thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Fossils include preserved remains and traces, such as footprints, from past life.",
+        "title": "Introduction to human evolution",
+        "publisher": "Smithsonian",
+        "url": "https://humanorigins.si.edu/education/introduction-human-evolution",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-encoding",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-05",
+    "prompt": "What is the process of getting information into memory called?",
+    "choices": [
+      "Encoding",
+      "Retrieval",
+      "Reinforcement",
+      "Extinction"
+    ],
+    "correct": 0,
+    "explanation": "Encoding transforms incoming information into a form that can be stored.",
+    "lesson": "What is the process of getting information into memory called?\n\nEncoding transforms incoming information into a form that can be stored.",
+    "source": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-05.png",
+    "alt": "The Human Mind & Consciousness thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Encoding transforms incoming information into a form that can be stored.",
+        "title": "How memory functions",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-retrieval",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-05",
+    "prompt": "Remembering a stored fact is an example of what?",
+    "choices": [
+      "Habituation",
+      "Mutation",
+      "Retrieval",
+      "Sensation"
+    ],
+    "correct": 2,
+    "explanation": "Retrieval brings stored information back into use.",
+    "lesson": "Remembering a stored fact is an example of what?\n\nRetrieval brings stored information back into use.",
+    "source": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-05.png",
+    "alt": "The Human Mind & Consciousness thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Retrieval brings stored information back into use.",
+        "title": "How memory functions",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-semantic",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-05",
+    "prompt": "Knowledge of the meaning of a word belongs mainly to which memory type?",
+    "choices": [
+      "Procedural",
+      "Semantic",
+      "Episodic",
+      "Sensory"
+    ],
+    "correct": 1,
+    "explanation": "Semantic memory stores general knowledge, including facts and word meanings.",
+    "lesson": "Knowledge of the meaning of a word belongs mainly to which memory type?\n\nSemantic memory stores general knowledge, including facts and word meanings.",
+    "source": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-05.png",
+    "alt": "The Human Mind & Consciousness thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Semantic memory stores general knowledge, including facts and word meanings.",
+        "title": "How memory functions",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-appraisal",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-06",
+    "prompt": "In emotion research, cognitive appraisal refers to what?",
+    "choices": [
+      "Copying a gene",
+      "Recording a heartbeat alone",
+      "Interpreting a situation",
+      "Measuring body height"
+    ],
+    "correct": 2,
+    "explanation": "Appraisal concerns how someone interprets an event and its significance.",
+    "lesson": "In emotion research, cognitive appraisal refers to what?\n\nAppraisal concerns how someone interprets an event and its significance.",
+    "source": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-06.png",
+    "alt": "Emotions & Relationships thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Appraisal concerns how someone interprets an event and its significance.",
+        "title": "Emotion",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-expression",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-06",
+    "prompt": "Which is an example of an outward emotional expression?",
+    "choices": [
+      "A blood type",
+      "A smile",
+      "A bone length",
+      "A chromosome"
+    ],
+    "correct": 1,
+    "explanation": "Facial expressions can communicate emotion, although context affects their meaning.",
+    "lesson": "Which is an example of an outward emotional expression?\n\nFacial expressions can communicate emotion, although context affects their meaning.",
+    "source": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-06.png",
+    "alt": "Emotions & Relationships thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Facial expressions can communicate emotion, although context affects their meaning.",
+        "title": "Emotion",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-physiology",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-06",
+    "prompt": "Which is a physiological response that can accompany emotion?",
+    "choices": [
+      "A faster heartbeat",
+      "A new blood group",
+      "A changed surname",
+      "A different birth date"
+    ],
+    "correct": 0,
+    "explanation": "Emotions can involve bodily changes, such as changes in heart rate.",
+    "lesson": "Which is a physiological response that can accompany emotion?\n\nEmotions can involve bodily changes, such as changes in heart rate.",
+    "source": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-06.png",
+    "alt": "Emotions & Relationships thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Emotions can involve bodily changes, such as changes in heart rate.",
+        "title": "Emotion",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-material",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-07",
+    "prompt": "Which is an example of material culture?",
+    "choices": [
+      "A ceramic cooking pot",
+      "A belief about luck",
+      "An unwritten greeting rule",
+      "A shared moral value"
+    ],
+    "correct": 0,
+    "explanation": "Material culture includes physical objects people make and use.",
+    "lesson": "Which is an example of material culture?\n\nMaterial culture includes physical objects people make and use.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-07.png",
+    "alt": "Society & Civilization thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Material culture includes physical objects people make and use.",
+        "title": "What is culture?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-norm",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-07",
+    "prompt": "What is a social norm?",
+    "choices": [
+      "A shared expectation for behavior",
+      "A genetic sequence",
+      "A physical constant",
+      "A weather pattern"
+    ],
+    "correct": 0,
+    "explanation": "Norms guide behavior in a group and can vary between communities.",
+    "lesson": "What is a social norm?\n\nNorms guide behavior in a group and can vary between communities.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-07.png",
+    "alt": "Society & Civilization thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Norms guide behavior in a group and can vary between communities.",
+        "title": "What is culture?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-ethnocentrism",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-07",
+    "prompt": "Judging another culture solely by the standards of one's own is called what?",
+    "choices": [
+      "Ethnocentrism",
+      "Photosynthesis",
+      "Migration",
+      "Urbanization"
+    ],
+    "correct": 0,
+    "explanation": "Ethnocentrism treats one's own cultural standards as the basis for judging other groups.",
+    "lesson": "Judging another culture solely by the standards of one's own is called what?\n\nEthnocentrism treats one's own cultural standards as the basis for judging other groups.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-07.png",
+    "alt": "Society & Civilization thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Ethnocentrism treats one's own cultural standards as the basis for judging other groups.",
+        "title": "What is culture?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-primary",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-08",
+    "prompt": "Which is a primary source for studying a person's daily life in 1910?",
+    "choices": [
+      "A modern textbook summary",
+      "A novel written about them in 2020",
+      "Their diary written in 1910",
+      "A recent fictional film"
+    ],
+    "correct": 2,
+    "explanation": "A contemporary diary provides firsthand evidence, though it still reflects its author's perspective.",
+    "lesson": "Which is a primary source for studying a person's daily life in 1910?\n\nA contemporary diary provides firsthand evidence, though it still reflects its author's perspective.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-08.png",
+    "alt": "History & Memory thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A contemporary diary provides firsthand evidence, though it still reflects its author's perspective.",
+        "title": "Getting started with primary sources",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-corroboration",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-08",
+    "prompt": "What does corroborating a historical claim involve?",
+    "choices": [
+      "Repeating one account many times",
+      "Choosing the oldest rumor",
+      "Removing contradictory records",
+      "Comparing independent evidence"
+    ],
+    "correct": 3,
+    "explanation": "Independent sources can support, complicate or challenge a historical claim.",
+    "lesson": "What does corroborating a historical claim involve?\n\nIndependent sources can support, complicate or challenge a historical claim.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-08.png",
+    "alt": "History & Memory thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Independent sources can support, complicate or challenge a historical claim.",
+        "title": "Getting started with primary sources",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-context",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-08",
+    "prompt": "Why ask who created a historical document and why?",
+    "choices": [
+      "To replace its text with guesses",
+      "To ignore its date",
+      "To prove it is automatically false",
+      "To evaluate its perspective and purpose"
+    ],
+    "correct": 3,
+    "explanation": "Authorship and purpose help a reader interpret what a source can and cannot establish.",
+    "lesson": "Why ask who created a historical document and why?\n\nAuthorship and purpose help a reader interpret what a source can and cannot establish.",
+    "source": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-08.png",
+    "alt": "History & Memory thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Authorship and purpose help a reader interpret what a source can and cannot establish.",
+        "title": "Getting started with primary sources",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-charter",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-09",
+    "prompt": "Which document sets out the purposes of the United Nations?",
+    "choices": [
+      "Universal Postal Convention",
+      "Treaty of Versailles",
+      "UN Charter",
+      "Magna Carta"
+    ],
+    "correct": 2,
+    "explanation": "The UN Charter is the organization's founding document.",
+    "lesson": "Which document sets out the purposes of the United Nations?\n\nThe UN Charter is the organization's founding document.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-09.png",
+    "alt": "Politics & Power thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The UN Charter is the organization's founding document.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-assembly",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-09",
+    "prompt": "In the UN General Assembly, each member state has how many votes?",
+    "choices": [
+      "One",
+      "Ten",
+      "Two",
+      "Five"
+    ],
+    "correct": 0,
+    "explanation": "The Charter gives each General Assembly member one vote.",
+    "lesson": "In the UN General Assembly, each member state has how many votes?\n\nThe Charter gives each General Assembly member one vote.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-09.png",
+    "alt": "Politics & Power thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Charter gives each General Assembly member one vote.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-peaceful",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-09",
+    "prompt": "Which approach is consistent with the UN Charter's principle for settling international disputes?",
+    "choices": [
+      "Peaceful settlement",
+      "Automatic annexation",
+      "Permanent isolation",
+      "Mandatory retaliation"
+    ],
+    "correct": 0,
+    "explanation": "The Charter calls for international disputes to be settled by peaceful means.",
+    "lesson": "Which approach is consistent with the UN Charter's principle for settling international disputes?\n\nThe Charter calls for international disputes to be settled by peaceful means.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-09.png",
+    "alt": "Politics & Power thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Charter calls for international disputes to be settled by peaceful means.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-cost",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-10",
+    "prompt": "What is the opportunity cost of choosing one option?",
+    "choices": [
+      "The value of the best forgone alternative",
+      "The sum of all available alternatives",
+      "Only its price label",
+      "Only its sales tax"
+    ],
+    "correct": 0,
+    "explanation": "Choosing how to use limited resources means giving up the next-best alternative.",
+    "lesson": "What is the opportunity cost of choosing one option?\n\nChoosing how to use limited resources means giving up the next-best alternative.",
+    "source": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-10.png",
+    "alt": "Economics & Wealth thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Choosing how to use limited resources means giving up the next-best alternative.",
+        "title": "Opportunity cost",
+        "publisher": "Federal Reserve Bank of St. Louis",
+        "url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-time",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-10",
+    "prompt": "Spending an hour studying instead of your best alternative use of that hour illustrates what?",
+    "choices": [
+      "A cost-free choice",
+      "Unlimited resources",
+      "An opportunity cost",
+      "A guaranteed profit"
+    ],
+    "correct": 2,
+    "explanation": "Time is scarce too. The best activity you forgo is the opportunity cost of your choice.",
+    "lesson": "Spending an hour studying instead of your best alternative use of that hour illustrates what?\n\nTime is scarce too. The best activity you forgo is the opportunity cost of your choice.",
+    "source": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-10.png",
+    "alt": "Economics & Wealth thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Time is scarce too. The best activity you forgo is the opportunity cost of your choice.",
+        "title": "Opportunity cost",
+        "publisher": "Federal Reserve Bank of St. Louis",
+        "url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-scarcity",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-10",
+    "prompt": "Why do opportunity costs arise?",
+    "choices": [
+      "Resources have competing uses",
+      "Every choice earns money",
+      "All goods are identical",
+      "Prices never change"
+    ],
+    "correct": 0,
+    "explanation": "Limited time and other resources can be used in different ways, so choosing involves tradeoffs.",
+    "lesson": "Why do opportunity costs arise?\n\nLimited time and other resources can be used in different ways, so choosing involves tradeoffs.",
+    "source": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-10.png",
+    "alt": "Economics & Wealth thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Limited time and other resources can be used in different ways, so choosing involves tradeoffs.",
+        "title": "Opportunity cost",
+        "publisher": "Federal Reserve Bank of St. Louis",
+        "url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-normative",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-11",
+    "prompt": "What question is central to normative ethics?",
+    "choices": [
+      "How ought we to act?",
+      "How old is this rock?",
+      "How fast does light travel?",
+      "How heavy is an atom?"
+    ],
+    "correct": 0,
+    "explanation": "Normative ethics examines standards for evaluating actions and conduct.",
+    "lesson": "What question is central to normative ethics?\n\nNormative ethics examines standards for evaluating actions and conduct.",
+    "source": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-11.png",
+    "alt": "Ethics & Morality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Normative ethics examines standards for evaluating actions and conduct.",
+        "title": "Normative moral theory",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-descriptive",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-11",
+    "prompt": "Which question describes behavior rather than prescribing it?",
+    "choices": [
+      "What do people in this survey believe is fair?",
+      "What should everyone do?",
+      "Which action is morally best?",
+      "Which duties must we fulfill?"
+    ],
+    "correct": 0,
+    "explanation": "A descriptive question asks what people believe or do, without itself deciding what they ought to do.",
+    "lesson": "Which question describes behavior rather than prescribing it?\n\nA descriptive question asks what people believe or do, without itself deciding what they ought to do.",
+    "source": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-11.png",
+    "alt": "Ethics & Morality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A descriptive question asks what people believe or do, without itself deciding what they ought to do.",
+        "title": "Normative moral theory",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-dilemma",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-11",
+    "prompt": "What makes a moral dilemma challenging?",
+    "choices": [
+      "All options have identical reasons",
+      "Only arithmetic is involved",
+      "Important moral considerations conflict",
+      "There is no choice at all"
+    ],
+    "correct": 2,
+    "explanation": "Moral dilemmas can involve competing responsibilities or values.",
+    "lesson": "What makes a moral dilemma challenging?\n\nMoral dilemmas can involve competing responsibilities or values.",
+    "source": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-11.png",
+    "alt": "Ethics & Morality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Moral dilemmas can involve competing responsibilities or values.",
+        "title": "Normative moral theory",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-philosophy/pages/9-1-requirements-of-a-normative-moral-theory",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-ritual",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-12",
+    "prompt": "Which term describes a patterned ceremonial practice?",
+    "choices": [
+      "Latitude",
+      "Ritual",
+      "Erosion",
+      "Inflation"
+    ],
+    "correct": 1,
+    "explanation": "Rituals are patterned practices that can carry religious or social meaning.",
+    "lesson": "Which term describes a patterned ceremonial practice?\n\nRituals are patterned practices that can carry religious or social meaning.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/15-1-the-sociological-approach-to-religion",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-12.png",
+    "alt": "Religion & Spirituality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Rituals are patterned practices that can carry religious or social meaning.",
+        "title": "The sociological approach to religion",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/15-1-the-sociological-approach-to-religion",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-monotheism",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-12",
+    "prompt": "What does monotheism refer to?",
+    "choices": [
+      "Absence of all ceremonies",
+      "Study of rocks",
+      "Belief in many deities",
+      "Belief in one deity"
+    ],
+    "correct": 3,
+    "explanation": "Monotheism denotes belief in one god. This defines a belief category without judging its truth.",
+    "lesson": "What does monotheism refer to?\n\nMonotheism denotes belief in one god. This defines a belief category without judging its truth.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-12.png",
+    "alt": "Religion & Spirituality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Monotheism denotes belief in one god. This defines a belief category without judging its truth.",
+        "title": "World religions",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-polytheism",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-12",
+    "prompt": "What does polytheism refer to?",
+    "choices": [
+      "Belief in multiple deities",
+      "Study of language sounds",
+      "Measurement of time",
+      "Belief in one deity"
+    ],
+    "correct": 0,
+    "explanation": "Polytheism denotes belief in more than one deity.",
+    "lesson": "What does polytheism refer to?\n\nPolytheism denotes belief in more than one deity.",
+    "source": "https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-12.png",
+    "alt": "Religion & Spirituality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Polytheism denotes belief in more than one deity.",
+        "title": "World religions",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/15-2-world-religions",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-hypothesis",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-13",
+    "prompt": "Which is a testable scientific hypothesis?",
+    "choices": [
+      "This flower is the most beautiful",
+      "Every explanation is equally reliable",
+      "Nature has a secret purpose that cannot be examined",
+      "A seed type germinates faster at 20 degrees C than at 10 degrees C"
+    ],
+    "correct": 3,
+    "explanation": "The seed claim specifies conditions and an outcome that can be measured.",
+    "lesson": "Which is a testable scientific hypothesis?\n\nThe seed claim specifies conditions and an outcome that can be measured.",
+    "source": "https://undsci.berkeley.edu/understanding-science-101/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-13.png",
+    "alt": "Science & Knowledge thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The seed claim specifies conditions and an outcome that can be measured.",
+        "title": "Understanding science",
+        "publisher": "UC Berkeley",
+        "url": "https://undsci.berkeley.edu/understanding-science-101/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-replication",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-13",
+    "prompt": "Why repeat an experiment independently?",
+    "choices": [
+      "To eliminate the need for evidence",
+      "To check whether its findings recur",
+      "To guarantee the same result",
+      "To prove a claim by popularity"
+    ],
+    "correct": 1,
+    "explanation": "Independent repetition can reveal whether findings are robust or depend on particular conditions.",
+    "lesson": "Why repeat an experiment independently?\n\nIndependent repetition can reveal whether findings are robust or depend on particular conditions.",
+    "source": "https://undsci.berkeley.edu/understanding-science-101/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-13.png",
+    "alt": "Science & Knowledge thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Independent repetition can reveal whether findings are robust or depend on particular conditions.",
+        "title": "Understanding science",
+        "publisher": "UC Berkeley",
+        "url": "https://undsci.berkeley.edu/understanding-science-101/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-evidence",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-13",
+    "prompt": "What should happen when strong evidence conflicts with a scientific explanation?",
+    "choices": [
+      "Discard the evidence automatically",
+      "Reassess the explanation",
+      "Treat the explanation as untouchable",
+      "Stop collecting observations"
+    ],
+    "correct": 1,
+    "explanation": "Scientific explanations remain open to revision when evidence warrants it.",
+    "lesson": "What should happen when strong evidence conflicts with a scientific explanation?\n\nScientific explanations remain open to revision when evidence warrants it.",
+    "source": "https://undsci.berkeley.edu/understanding-science-101/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-13.png",
+    "alt": "Science & Knowledge thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Scientific explanations remain open to revision when evidence warrants it.",
+        "title": "Understanding science",
+        "publisher": "UC Berkeley",
+        "url": "https://undsci.berkeley.edu/understanding-science-101/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-web",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-14",
+    "prompt": "Who proposed the World Wide Web at CERN in 1989?",
+    "choices": [
+      "Ada Lovelace",
+      "Alan Turing",
+      "Tim Berners-Lee",
+      "Charles Babbage"
+    ],
+    "correct": 2,
+    "explanation": "Tim Berners-Lee proposed the Web while working at CERN.",
+    "lesson": "Who proposed the World Wide Web at CERN in 1989?\n\nTim Berners-Lee proposed the Web while working at CERN.",
+    "source": "https://home.cern/science/computing/the-birth-of-the-web/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-14.png",
+    "alt": "Technology & Innovation thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Tim Berners-Lee proposed the Web while working at CERN.",
+        "title": "The birth of the Web",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-hyperlink",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-14",
+    "prompt": "What lets a Web reader follow a connection to another resource?",
+    "choices": [
+      "A battery cell",
+      "A cooling fan",
+      "A processor socket",
+      "A hyperlink"
+    ],
+    "correct": 3,
+    "explanation": "Hyperlinks connect documents and resources, a central feature of the Web.",
+    "lesson": "What lets a Web reader follow a connection to another resource?\n\nHyperlinks connect documents and resources, a central feature of the Web.",
+    "source": "https://home.cern/science/computing/the-birth-of-the-web/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-14.png",
+    "alt": "Technology & Innovation thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Hyperlinks connect documents and resources, a central feature of the Web.",
+        "title": "The birth of the Web",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-web-internet",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-14",
+    "prompt": "How does the Web relate to the Internet?",
+    "choices": [
+      "It existed before computer networks",
+      "It is the physical name for every cable",
+      "It is a service that uses the Internet",
+      "It excludes linked documents"
+    ],
+    "correct": 2,
+    "explanation": "The Internet supports multiple services. The Web is the system of linked resources accessed through it.",
+    "lesson": "How does the Web relate to the Internet?\n\nThe Internet supports multiple services. The Web is the system of linked resources accessed through it.",
+    "source": "https://home.cern/science/computing/the-birth-of-the-web/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-14.png",
+    "alt": "Technology & Innovation thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Internet supports multiple services. The Web is the system of linked resources accessed through it.",
+        "title": "The birth of the Web",
+        "publisher": "CERN",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-overfit",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-15",
+    "prompt": "A model performs well on training data but poorly on new data. What may have happened?",
+    "choices": [
+      "Guaranteed fairness",
+      "Perfect generalization",
+      "Overfitting",
+      "Lossless compression"
+    ],
+    "correct": 2,
+    "explanation": "An overfitted model learns details that do not transfer well beyond its training examples.",
+    "lesson": "A model performs well on training data but poorly on new data. What may have happened?\n\nAn overfitted model learns details that do not transfer well beyond its training examples.",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-15.png",
+    "alt": "Artificial Intelligence thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "An overfitted model learns details that do not transfer well beyond its training examples.",
+        "title": "Machine learning crash course",
+        "publisher": "Google",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-testset",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-15",
+    "prompt": "Why evaluate a model on data held out from training?",
+    "choices": [
+      "To increase the number of training labels",
+      "To estimate performance on unseen examples",
+      "To guarantee consciousness",
+      "To make every error disappear"
+    ],
+    "correct": 1,
+    "explanation": "Held-out evaluation helps assess how well the learned patterns generalize.",
+    "lesson": "Why evaluate a model on data held out from training?\n\nHeld-out evaluation helps assess how well the learned patterns generalize.",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-15.png",
+    "alt": "Artificial Intelligence thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Held-out evaluation helps assess how well the learned patterns generalize.",
+        "title": "Machine learning crash course",
+        "publisher": "Google",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-generalization",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-15",
+    "prompt": "In machine learning, generalization means what?",
+    "choices": [
+      "Memorizing every training row",
+      "Repeating one answer for all inputs",
+      "Using the largest possible file",
+      "Performing well on new examples"
+    ],
+    "correct": 3,
+    "explanation": "Generalization concerns useful performance beyond the examples used to train the model.",
+    "lesson": "In machine learning, generalization means what?\n\nGeneralization concerns useful performance beyond the examples used to train the model.",
+    "source": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-15.png",
+    "alt": "Artificial Intelligence thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Generalization concerns useful performance beyond the examples used to train the model.",
+        "title": "Machine learning crash course",
+        "publisher": "Google",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-sdg-count",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-16",
+    "prompt": "How many Sustainable Development Goals were adopted in 2015?",
+    "choices": [
+      "25",
+      "17",
+      "8",
+      "12"
+    ],
+    "correct": 1,
+    "explanation": "The 2030 Agenda established 17 Sustainable Development Goals.",
+    "lesson": "How many Sustainable Development Goals were adopted in 2015?\n\nThe 2030 Agenda established 17 Sustainable Development Goals.",
+    "source": "https://sdgs.un.org/goals",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-16.png",
+    "alt": "The Future of Humanity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The 2030 Agenda established 17 Sustainable Development Goals.",
+        "title": "Sustainable Development Goals",
+        "publisher": "United Nations",
+        "url": "https://sdgs.un.org/goals",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-sdg-year",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-16",
+    "prompt": "The Sustainable Development Goals are part of which agenda?",
+    "choices": [
+      "2050 Agenda",
+      "1980 Agenda",
+      "2100 Agenda",
+      "2030 Agenda"
+    ],
+    "correct": 3,
+    "explanation": "The goals form part of the UN's 2030 Agenda for Sustainable Development.",
+    "lesson": "The Sustainable Development Goals are part of which agenda?\n\nThe goals form part of the UN's 2030 Agenda for Sustainable Development.",
+    "source": "https://sdgs.un.org/goals",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-16.png",
+    "alt": "The Future of Humanity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The goals form part of the UN's 2030 Agenda for Sustainable Development.",
+        "title": "Sustainable Development Goals",
+        "publisher": "United Nations",
+        "url": "https://sdgs.un.org/goals",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-education",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-16",
+    "prompt": "Which SDG focuses on quality education?",
+    "choices": [
+      "Goal 7",
+      "Goal 4",
+      "Goal 2",
+      "Goal 14"
+    ],
+    "correct": 1,
+    "explanation": "Goal 4 addresses inclusive, equitable quality education and lifelong learning.",
+    "lesson": "Which SDG focuses on quality education?\n\nGoal 4 addresses inclusive, equitable quality education and lifelong learning.",
+    "source": "https://sdgs.un.org/goals",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-16.png",
+    "alt": "The Future of Humanity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Goal 4 addresses inclusive, equitable quality education and lifelong learning.",
+        "title": "Sustainable Development Goals",
+        "publisher": "United Nations",
+        "url": "https://sdgs.un.org/goals",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-planets",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-17",
+    "prompt": "How many planets are recognized in our solar system?",
+    "choices": [
+      "Twelve",
+      "Nine",
+      "Six",
+      "Eight"
+    ],
+    "correct": 3,
+    "explanation": "The solar system contains eight planets. Pluto is classified as a dwarf planet.",
+    "lesson": "How many planets are recognized in our solar system?\n\nThe solar system contains eight planets. Pluto is classified as a dwarf planet.",
+    "source": "https://science.nasa.gov/solar-system/facts/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-17.png",
+    "alt": "Space Exploration thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The solar system contains eight planets. Pluto is classified as a dwarf planet.",
+        "title": "Solar system facts",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/facts/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-largest",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-17",
+    "prompt": "Which is the largest planet in our solar system?",
+    "choices": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Jupiter"
+    ],
+    "correct": 3,
+    "explanation": "Jupiter is the largest of the eight planets.",
+    "lesson": "Which is the largest planet in our solar system?\n\nJupiter is the largest of the eight planets.",
+    "source": "https://science.nasa.gov/solar-system/facts/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-17.png",
+    "alt": "Space Exploration thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Jupiter is the largest of the eight planets.",
+        "title": "Solar system facts",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/facts/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-star",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-17",
+    "prompt": "Which object is the star at the center of our solar system?",
+    "choices": [
+      "Sirius",
+      "Jupiter",
+      "The Moon",
+      "The Sun"
+    ],
+    "correct": 3,
+    "explanation": "The Sun is our local star. Sirius is a different star beyond the solar system.",
+    "lesson": "Which object is the star at the center of our solar system?\n\nThe Sun is our local star. Sirius is a different star beyond the solar system.",
+    "source": "https://science.nasa.gov/solar-system/facts/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-17.png",
+    "alt": "Space Exploration thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Sun is our local star. Sirius is a different star beyond the solar system.",
+        "title": "Solar system facts",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/facts/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-life-expectancy",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-18",
+    "prompt": "Life expectancy at birth is best understood as what?",
+    "choices": [
+      "A population estimate based on mortality rates",
+      "A guaranteed lifespan for each baby",
+      "The oldest recorded age",
+      "The age everyone retires"
+    ],
+    "correct": 0,
+    "explanation": "Life expectancy summarizes mortality conditions for a population. It cannot predict an individual's exact lifespan.",
+    "lesson": "Life expectancy at birth is best understood as what?\n\nLife expectancy summarizes mortality conditions for a population. It cannot predict an individual's exact lifespan.",
+    "source": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-18.png",
+    "alt": "Death & Mortality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Life expectancy summarizes mortality conditions for a population. It cannot predict an individual's exact lifespan.",
+        "title": "Life expectancy",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-mortality-rate",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-18",
+    "prompt": "A mortality rate measures which events relative to a population over time?",
+    "choices": [
+      "School enrollments",
+      "Births only",
+      "Deaths",
+      "Marriages only"
+    ],
+    "correct": 2,
+    "explanation": "Mortality rates describe how frequently deaths occur in a specified population and period.",
+    "lesson": "A mortality rate measures which events relative to a population over time?\n\nMortality rates describe how frequently deaths occur in a specified population and period.",
+    "source": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-18.png",
+    "alt": "Death & Mortality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Mortality rates describe how frequently deaths occur in a specified population and period.",
+        "title": "Life expectancy",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-life-table",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-18",
+    "prompt": "Which tool summarizes survival and mortality across ages?",
+    "choices": [
+      "A life table",
+      "A weather chart",
+      "A periodic table",
+      "A language atlas"
+    ],
+    "correct": 0,
+    "explanation": "Life tables organize age-specific mortality and survival patterns for demographic analysis.",
+    "lesson": "Which tool summarizes survival and mortality across ages?\n\nLife tables organize age-specific mortality and survival patterns for demographic analysis.",
+    "source": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-18.png",
+    "alt": "Death & Mortality thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Life tables organize age-specific mortality and survival patterns for demographic analysis.",
+        "title": "Life expectancy",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/2977",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-phoneme",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-19",
+    "prompt": "What is a phoneme?",
+    "choices": [
+      "A hand-held dictionary",
+      "A basic sound unit that can distinguish meaning",
+      "A complete paragraph",
+      "A writing surface"
+    ],
+    "correct": 1,
+    "explanation": "Changing a phoneme can distinguish words, as with the initial sounds in bat and pat.",
+    "lesson": "What is a phoneme?\n\nChanging a phoneme can distinguish words, as with the initial sounds in bat and pat.",
+    "source": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-19.png",
+    "alt": "Language & Communication thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Changing a phoneme can distinguish words, as with the initial sounds in bat and pat.",
+        "title": "Language",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-syntax",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-19",
+    "prompt": "What does syntax concern?",
+    "choices": [
+      "Only handwriting speed",
+      "Rules for arranging words into sentences",
+      "Only the volume of speech",
+      "The age of a manuscript"
+    ],
+    "correct": 1,
+    "explanation": "Syntax concerns how words combine into structured phrases and sentences.",
+    "lesson": "What does syntax concern?\n\nSyntax concerns how words combine into structured phrases and sentences.",
+    "source": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-19.png",
+    "alt": "Language & Communication thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Syntax concerns how words combine into structured phrases and sentences.",
+        "title": "Language",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-morpheme",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-19",
+    "prompt": "What is a morpheme?",
+    "choices": [
+      "Every whole sentence",
+      "A kind of punctuation only",
+      "A unit of sound volume",
+      "A smallest unit carrying meaning"
+    ],
+    "correct": 3,
+    "explanation": "A morpheme carries meaning. A word can contain more than one, such as a base and a suffix.",
+    "lesson": "What is a morpheme?\n\nA morpheme carries meaning. A word can contain more than one, such as a base and a suffix.",
+    "source": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-19.png",
+    "alt": "Language & Communication thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A morpheme carries meaning. A word can contain more than one, such as a base and a suffix.",
+        "title": "Language",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-portrait",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-20",
+    "prompt": "What is a portrait primarily a representation of?",
+    "choices": [
+      "A chemical reaction",
+      "A weather forecast",
+      "A person",
+      "A musical scale"
+    ],
+    "correct": 2,
+    "explanation": "Portraits represent people and can use many media, including painting and photography.",
+    "lesson": "What is a portrait primarily a representation of?\n\nPortraits represent people and can use many media, including painting and photography.",
+    "source": "https://www.moma.org/collection/terms/portrait",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-20.png",
+    "alt": "Art & Creativity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Portraits represent people and can use many media, including painting and photography.",
+        "title": "Portrait",
+        "publisher": "MoMA",
+        "url": "https://www.moma.org/collection/terms/portrait",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-sculpture",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-20",
+    "prompt": "Which art form works primarily with three-dimensional form?",
+    "choices": [
+      "Novel",
+      "Calligraphy",
+      "Sculpture",
+      "Sonnet"
+    ],
+    "correct": 2,
+    "explanation": "Sculpture creates or assembles forms with physical depth as well as height and width.",
+    "lesson": "Which art form works primarily with three-dimensional form?\n\nSculpture creates or assembles forms with physical depth as well as height and width.",
+    "source": "https://www.moma.org/collection/terms/sculpture",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-20.png",
+    "alt": "Art & Creativity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Sculpture creates or assembles forms with physical depth as well as height and width.",
+        "title": "Sculpture",
+        "publisher": "MoMA",
+        "url": "https://www.moma.org/collection/terms/sculpture",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-collage",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-20",
+    "prompt": "Which technique assembles materials such as paper onto a surface?",
+    "choices": [
+      "Collage",
+      "Weaving",
+      "Casting",
+      "Engraving"
+    ],
+    "correct": 0,
+    "explanation": "Collage combines pieces of material to form an artwork.",
+    "lesson": "Which technique assembles materials such as paper onto a surface?\n\nCollage combines pieces of material to form an artwork.",
+    "source": "https://www.moma.org/collection/terms/collage",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-20.png",
+    "alt": "Art & Creativity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Collage combines pieces of material to form an artwork.",
+        "title": "Collage",
+        "publisher": "MoMA",
+        "url": "https://www.moma.org/collection/terms/collage",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-observational",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-21",
+    "prompt": "Learning a skill by watching someone demonstrate it is called what?",
+    "choices": [
+      "Observational learning",
+      "Radioactive decay",
+      "Plate tectonics",
+      "Natural selection"
+    ],
+    "correct": 0,
+    "explanation": "Watching and imitating others is one route to learning a behavior.",
+    "lesson": "Learning a skill by watching someone demonstrate it is called what?\n\nWatching and imitating others is one route to learning a behavior.",
+    "source": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-21.png",
+    "alt": "Education & Learning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Watching and imitating others is one route to learning a behavior.",
+        "title": "What is learning?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-operant",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-21",
+    "prompt": "Learning that an action leads to a reward is an example of what?",
+    "choices": [
+      "Sensory adaptation alone",
+      "Operant conditioning",
+      "Classical conditioning alone",
+      "Genetic drift"
+    ],
+    "correct": 1,
+    "explanation": "Operant conditioning links behavior with its consequences.",
+    "lesson": "Learning that an action leads to a reward is an example of what?\n\nOperant conditioning links behavior with its consequences.",
+    "source": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-21.png",
+    "alt": "Education & Learning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Operant conditioning links behavior with its consequences.",
+        "title": "What is learning?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-classical",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-21",
+    "prompt": "Learning an association between two stimuli is central to what?",
+    "choices": [
+      "Genetic inheritance",
+      "Random sampling",
+      "Continental drift",
+      "Classical conditioning"
+    ],
+    "correct": 3,
+    "explanation": "Classical conditioning concerns learned associations between stimuli.",
+    "lesson": "Learning an association between two stimuli is central to what?\n\nClassical conditioning concerns learned associations between stimuli.",
+    "source": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-21.png",
+    "alt": "Education & Learning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Classical conditioning concerns learned associations between stimuli.",
+        "title": "What is learning?",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-subjective",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-22",
+    "prompt": "Why is the term subjective used in subjective wellbeing?",
+    "choices": [
+      "It includes a person's own evaluation of life",
+      "It measures only national income",
+      "It has no connection to feelings",
+      "It ignores personal experience"
+    ],
+    "correct": 0,
+    "explanation": "Subjective wellbeing includes how people judge and experience their own lives.",
+    "lesson": "Why is the term subjective used in subjective wellbeing?\n\nSubjective wellbeing includes how people judge and experience their own lives.",
+    "source": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-22.png",
+    "alt": "Happiness & Meaning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Subjective wellbeing includes how people judge and experience their own lives.",
+        "title": "The pursuit of happiness",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-life-satisfaction",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-22",
+    "prompt": "A question asking someone to evaluate their life as a whole measures what?",
+    "choices": [
+      "Reaction time",
+      "Blood pressure",
+      "Life satisfaction",
+      "Visual acuity"
+    ],
+    "correct": 2,
+    "explanation": "Life satisfaction is an evaluative aspect of wellbeing.",
+    "lesson": "A question asking someone to evaluate their life as a whole measures what?\n\nLife satisfaction is an evaluative aspect of wellbeing.",
+    "source": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-22.png",
+    "alt": "Happiness & Meaning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Life satisfaction is an evaluative aspect of wellbeing.",
+        "title": "The pursuit of happiness",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-flow",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-22",
+    "prompt": "What term describes deep absorption in an engaging activity?",
+    "choices": [
+      "Habituation",
+      "Flow",
+      "Extinction",
+      "Projection"
+    ],
+    "correct": 1,
+    "explanation": "Flow describes concentrated involvement in an activity, often with a balance of challenge and skill.",
+    "lesson": "What term describes deep absorption in an engaging activity?\n\nFlow describes concentrated involvement in an activity, often with a balance of challenge and skill.",
+    "source": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-22.png",
+    "alt": "Happiness & Meaning thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Flow describes concentrated involvement in an activity, often with a balance of challenge and skill.",
+        "title": "The pursuit of happiness",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-co2",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-23",
+    "prompt": "Which gas released by burning fossil fuels contributes to warming?",
+    "choices": [
+      "Neon",
+      "Carbon dioxide",
+      "Helium",
+      "Argon"
+    ],
+    "correct": 1,
+    "explanation": "Burning coal, oil and gas adds carbon dioxide, a greenhouse gas, to the atmosphere.",
+    "lesson": "Which gas released by burning fossil fuels contributes to warming?\n\nBurning coal, oil and gas adds carbon dioxide, a greenhouse gas, to the atmosphere.",
+    "source": "https://science.nasa.gov/climate-change/causes/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-23.png",
+    "alt": "Climate & Environment thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Burning coal, oil and gas adds carbon dioxide, a greenhouse gas, to the atmosphere.",
+        "title": "Causes of climate change",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/climate-change/causes/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-greenhouse",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-23",
+    "prompt": "Greenhouse gases warm Earth's surface mainly by interacting with what?",
+    "choices": [
+      "Only ocean salt",
+      "Only seismic waves",
+      "Outgoing infrared radiation",
+      "Only visible green light"
+    ],
+    "correct": 2,
+    "explanation": "Greenhouse gases absorb and emit infrared radiation, affecting Earth's energy balance.",
+    "lesson": "Greenhouse gases warm Earth's surface mainly by interacting with what?\n\nGreenhouse gases absorb and emit infrared radiation, affecting Earth's energy balance.",
+    "source": "https://science.nasa.gov/climate-change/causes/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-23.png",
+    "alt": "Climate & Environment thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Greenhouse gases absorb and emit infrared radiation, affecting Earth's energy balance.",
+        "title": "Causes of climate change",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/climate-change/causes/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-human",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-23",
+    "prompt": "What is the main driver of recent global warming?",
+    "choices": [
+      "A recent increase in Earth's size",
+      "A permanent halt in ocean circulation",
+      "Human greenhouse gas emissions",
+      "The Moon becoming hotter"
+    ],
+    "correct": 2,
+    "explanation": "Human activities, especially fossil fuel use, have increased heat-trapping gases.",
+    "lesson": "What is the main driver of recent global warming?\n\nHuman activities, especially fossil fuel use, have increased heat-trapping gases.",
+    "source": "https://science.nasa.gov/climate-change/causes/",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-23.png",
+    "alt": "Climate & Environment thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Human activities, especially fossil fuel use, have increased heat-trapping gases.",
+        "title": "Causes of climate change",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/climate-change/causes/",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-un-purpose",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-24",
+    "prompt": "Which is a stated purpose of the United Nations?",
+    "choices": [
+      "Maintaining international peace and security",
+      "Replacing every national language",
+      "Eliminating all cultural differences",
+      "Selecting every country's government"
+    ],
+    "correct": 0,
+    "explanation": "The UN Charter identifies international peace and security as a core purpose.",
+    "lesson": "Which is a stated purpose of the United Nations?\n\nThe UN Charter identifies international peace and security as a core purpose.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-24.png",
+    "alt": "War & Peace thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The UN Charter identifies international peace and security as a core purpose.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-negotiation",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-24",
+    "prompt": "What does negotiation involve?",
+    "choices": [
+      "Automatic surrender by all sides",
+      "A ban on communication",
+      "A guaranteed use of force",
+      "Parties discussing terms to reach agreement"
+    ],
+    "correct": 3,
+    "explanation": "Negotiation is one peaceful means of seeking a settlement between parties.",
+    "lesson": "What does negotiation involve?\n\nNegotiation is one peaceful means of seeking a settlement between parties.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-24.png",
+    "alt": "War & Peace thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Negotiation is one peaceful means of seeking a settlement between parties.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-mediation",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-24",
+    "prompt": "In mediation, what role does a third party generally play?",
+    "choices": [
+      "Helping parties seek a settlement",
+      "Erasing the dispute's history",
+      "Replacing all participants",
+      "Automatically declaring war"
+    ],
+    "correct": 0,
+    "explanation": "Mediation brings assistance to a settlement process. It does not guarantee agreement.",
+    "lesson": "In mediation, what role does a third party generally play?\n\nMediation brings assistance to a settlement process. It does not guarantee agreement.",
+    "source": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-24.png",
+    "alt": "War & Peace thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Mediation brings assistance to a settlement process. It does not guarantee agreement.",
+        "title": "UN Charter",
+        "publisher": "United Nations",
+        "url": "https://treaties.un.org/doc/Publication/CTC/uncharter.pdf",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-living-heritage",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-25",
+    "prompt": "Which is an example of intangible cultural heritage?",
+    "choices": [
+      "An atom's mass",
+      "A planet's orbit",
+      "A traditional storytelling practice",
+      "A mountain's height"
+    ],
+    "correct": 2,
+    "explanation": "Living heritage includes practices, expressions and knowledge passed on within communities.",
+    "lesson": "Which is an example of intangible cultural heritage?\n\nLiving heritage includes practices, expressions and knowledge passed on within communities.",
+    "source": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-25.png",
+    "alt": "Culture & Identity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Living heritage includes practices, expressions and knowledge passed on within communities.",
+        "title": "What is intangible cultural heritage?",
+        "publisher": "UNESCO",
+        "url": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-transmission",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-25",
+    "prompt": "What is central to keeping living heritage alive?",
+    "choices": [
+      "Treating traditions as unchangeable objects",
+      "Replacing all local languages",
+      "Keeping every practice secret forever",
+      "Passing knowledge and skills between generations"
+    ],
+    "correct": 3,
+    "explanation": "Transmission allows communities to continue and recreate their living heritage.",
+    "lesson": "What is central to keeping living heritage alive?\n\nTransmission allows communities to continue and recreate their living heritage.",
+    "source": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-25.png",
+    "alt": "Culture & Identity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Transmission allows communities to continue and recreate their living heritage.",
+        "title": "What is intangible cultural heritage?",
+        "publisher": "UNESCO",
+        "url": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  },
+  {
+    "id": "world-knowledge-community",
+    "category": "world-knowledge",
+    "region": "world",
+    "topicId": "world-topic-25",
+    "prompt": "Whose recognition is central to identifying intangible cultural heritage?",
+    "choices": [
+      "Only foreign visitors",
+      "Only advertising agencies",
+      "Only building contractors",
+      "The communities that practice it"
+    ],
+    "correct": 3,
+    "explanation": "Communities and groups recognize practices as part of their own cultural heritage.",
+    "lesson": "Whose recognition is central to identifying intangible cultural heritage?\n\nCommunities and groups recognize practices as part of their own cultural heritage.",
+    "source": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+    "kind": "science",
+    "difficulty": 1,
+    "image": "/media/photos/world-topic-25.png",
+    "alt": "Culture & Identity thematic illustration",
+    "credit": "SochaaNaa! original topic illustration · CC0",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Communities and groups recognize practices as part of their own cultural heritage.",
+        "title": "What is intangible cultural heritage?",
+        "publisher": "UNESCO",
+        "url": "https://ich.unesco.org/en/what-is-intangible-heritage-00003",
+        "attribution": "SochaaNaa! original educational text",
+        "sourceNote": "Companion knowledge question; not an answer to the open reflection prompts."
+      }
+    ]
+  }
+]

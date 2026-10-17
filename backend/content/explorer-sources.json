@@ -1,0 +1,86 @@
+{
+  "chitwan": {
+    "title": "Chitwan National Park",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/284/",
+    "checked": "2026-09-21"
+  },
+  "sagarmatha": {
+    "title": "Sagarmatha National Park",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/120/",
+    "checked": "2026-09-21"
+  },
+  "koshi": {
+    "title": "Koshi Tappu Wildlife Reserve",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+    "checked": "2026-09-21"
+  },
+  "rara": {
+    "title": "Rara",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/rara",
+    "checked": "2026-09-21"
+  },
+  "pokhara": {
+    "title": "Pokhara",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/pokhara",
+    "checked": "2026-09-21"
+  },
+  "barahi": {
+    "title": "Taal Barahi, Kaski",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/taal-barahi--kaski",
+    "checked": "2026-09-21"
+  },
+  "phoksundo": {
+    "title": "Phoksundo Lake",
+    "publisher": "Film Development Board, Nepal",
+    "url": "https://film.gov.np/destination/52",
+    "checked": "2026-09-21"
+  },
+  "yomari": {
+    "title": "Yomari Punhi",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/yomari-punhi",
+    "checked": "2026-09-21"
+  },
+  "maghe": {
+    "title": "Maghe Sankranti",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/en/maghe-sankranti",
+    "checked": "2026-09-21"
+  },
+  "tihar": {
+    "title": "Tihar",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/tihar",
+    "checked": "2026-09-21"
+  },
+  "evaporation": {
+    "title": "Evaporation and the Water Cycle",
+    "publisher": "USGS",
+    "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+    "checked": "2026-09-21"
+  },
+  "condensation": {
+    "title": "Condensation and the Water Cycle",
+    "publisher": "USGS",
+    "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+    "checked": "2026-09-21"
+  },
+  "seasons": {
+    "title": "What Causes the Seasons?",
+    "publisher": "NASA",
+    "url": "https://spaceplace.nasa.gov/seasons/en/",
+    "checked": "2026-09-21"
+  },
+  "plates": {
+    "title": "Seismicity of the Earth 1900?2010: Himalaya and vicinity",
+    "publisher": "USGS",
+    "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+    "checked": "2026-09-21"
+  }
+}

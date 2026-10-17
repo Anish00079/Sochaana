@@ -1,0 +1,35 @@
+# One persistent Node service. Render provides the public HTTPS/WSS endpoint.
+# The Starter instance and persistent disk are paid resources; review before launch.
+services:
+  - type: web
+    name: nepal-quest-api
+    runtime: node
+    region: singapore
+    plan: starter
+    numInstances: 1
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    disk:
+      name: nepal-quest-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 24.13.0
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: DATABASE_PATH
+        value: /var/data/nepal-quiz.sqlite
+      - key: BACKUP_DIR
+        value: /var/data/backups
+      - key: BACKUP_INTERVAL_HOURS
+        value: "24"
+      - key: BACKUP_RETENTION
+        value: "7"
+      - key: JWT_SECRET
+        generateValue: true

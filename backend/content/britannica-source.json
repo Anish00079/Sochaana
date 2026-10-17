@@ -1,0 +1,32 @@
+{
+  "title": "User-supplied Britannica article text",
+  "supplied": "2026-09-20",
+  "sha256": "f79e32f3da8cd19afba8ee1747d57f897bd0dbf8d1c5d22a84c3ea5d5e0c6127",
+  "sourceType": "User-provided text; not a successful website retrieval",
+  "sections": [
+    {
+      "title": "History of Nepal",
+      "url": "https://www.britannica.com/topic/history-of-Nepal",
+      "lines": [
+        36,
+        121
+      ]
+    },
+    {
+      "title": "Nepal",
+      "url": "https://www.britannica.com/place/Nepal",
+      "lines": [
+        206,
+        349
+      ]
+    }
+  ],
+  "notes": [
+    "Menus, ads and repeated history sections were excluded.",
+    "The large general Buddhism article and other related articles are not claimed as fully covered.",
+    "No current officeholders, population estimates, exchange rates or outdated urbanisation claims were imported.",
+    "Conflicting dynasty dates, simplified succession accounts and disputed historical details were not made into new scored questions.",
+    "The 100 new questions and short facts use original wording. The full article text and Britannica images are not bundled.",
+    "Previously published question IDs, choices and answer indexes are preserved."
+  ]
+}

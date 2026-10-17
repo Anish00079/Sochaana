@@ -1,0 +1,88 @@
+{
+  "worldTimeline": [
+    {
+      "id": "charter",
+      "date": "1215 AD",
+      "title": "Magna Carta",
+      "text": "Magna Carta emerged from an English political crisis in June 1215 AD.",
+      "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+      "questions": [
+        "world-charter-year",
+        "world-charter-place",
+        "world-charter-principle",
+        "world-charter-seal"
+      ]
+    },
+    {
+      "id": "printing",
+      "date": "Around 1455 AD",
+      "title": "Gutenberg printing",
+      "text": "The Library of Congress dates its probable completion to late 1455 AD.",
+      "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "questions": [
+        "world-printing-printer",
+        "world-printing-city",
+        "world-printing-year",
+        "world-printing-type"
+      ]
+    },
+    {
+      "id": "surrender",
+      "date": "1945 AD",
+      "title": "Germany’s surrender",
+      "text": "The Reims document was signed on 7 May 1945 AD.",
+      "source": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+      "questions": [
+        "world-surrender-date",
+        "world-surrender-place",
+        "world-surrender-signer",
+        "world-surrender-berlin"
+      ]
+    },
+    {
+      "id": "apollo",
+      "date": "1969 AD",
+      "title": "Apollo 11",
+      "text": "Apollo 11 brought astronauts to the lunar surface in 1969 AD.",
+      "source": "https://www.nasa.gov/mission/apollo-11/",
+      "questions": [
+        "world-apollo-year",
+        "world-apollo-first",
+        "world-apollo-pilot",
+        "world-apollo-return"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "nepal-valley",
+      "region": "nepal",
+      "title": "Kathmandu Valley, 1802–1803 AD",
+      "date": "1802–1803 AD",
+      "path": "/media/photos/history-map-nepal.jpg",
+      "caption": "Map of Kathmandu Valley and its surroundings by Charles Crawford.",
+      "note": "An archival view of the valley. Historical spellings and boundaries reflect the map’s own time.",
+      "author": "Charles Crawford; scan shared by Zulufive",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Nepaul_valley_map_1802.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nepaul_valley_map_1802.jpg#Licensing",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Nepaul_valley_map_1802.jpg",
+      "changes": "Resized and JPEG-compressed. Displayed without cropping."
+    },
+    {
+      "id": "korean-world",
+      "region": "world",
+      "title": "Korea in a historical atlas",
+      "date": "19th century AD",
+      "path": "/media/photos/history-map-world.jpg",
+      "caption": "Map of Korea from Ch’ŏnha chido (Atlas of the world), a 19th-century copy of a traditional Korean atlas.",
+      "note": "Examine how mountains, rivers and place names were drawn by hand. Historical maps record the geographic knowledge and perspective of their makers.",
+      "author": "Unidentified atlas maker; Library of Congress / World Digital Library",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Atlas_of_the_World_WDL2686.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Atlas_of_the_World_WDL2686.jpg",
+      "changes": "Resized and JPEG-compressed. Displayed without cropping."
+    }
+  ]
+}

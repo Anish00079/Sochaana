@@ -1,0 +1,27 @@
+[
+  {
+    "id": "geo-sagarmatha", "category": "geography", "kind": "geography",
+    "prompt": "Which mountain is also known as Sagarmatha in Nepal?",
+    "choices": ["Mount Everest", "Annapurna", "Dhaulagiri", "Manaslu"], "correct": 0,
+    "explanation": "Sagarmatha is the Nepali name for Mount Everest. The illustration is symbolic, not a photograph for identifying the peak.",
+    "source": "https://whc.unesco.org/en/list/120/",
+    "image": "/media/himalaya.svg", "alt": "Original illustration of snow-covered Himalayan mountains; not a specific mountain",
+    "credit": "Original project illustration, CC0", "lesson": "Nepal's mountain geography includes the Himalayas. Sagarmatha National Park includes Mount Everest."
+  },
+  {
+    "id": "history-lumbini", "category": "history", "kind": "history",
+    "prompt": "Which place in Nepal is recognized by UNESCO as the birthplace of the Lord Buddha?",
+    "choices": ["Janakpur", "Lumbini", "Pokhara", "Gorkha"], "correct": 1,
+    "explanation": "UNESCO lists Lumbini as the birthplace of the Lord Buddha.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "image": null, "alt": null, "credit": null, "lesson": "Lumbini is a pilgrimage site with archaeological remains associated with the birth of the Buddha."
+  },
+  {
+    "id": "arts-kathmandu", "category": "arts", "kind": "history",
+    "prompt": "The Durbar Squares of Kathmandu, Patan and Bhaktapur belong to which UNESCO World Heritage property?",
+    "choices": ["Chitwan National Park", "Lumbini", "Kathmandu Valley", "Sagarmatha National Park"], "correct": 2,
+    "explanation": "Kathmandu Valley's UNESCO property includes the Durbar Squares of Kathmandu, Patan and Bhaktapur.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "image": null, "alt": null, "credit": null, "lesson": "The Kathmandu Valley heritage property comprises seven monument zones, including three Durbar Squares."
+  }
+]

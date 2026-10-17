@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "np-focus-regions-names",
+    "category": "focus-regions",
+    "prompt": "Which list names only provinces of Nepal?",
+    "choices": [
+      "Lumbini, Madhesh, Seti",
+      "Koshi, Janakpur, Bagmati",
+      "Koshi, Madhesh, Bagmati",
+      "Karnali, Gandaki, Mechi"
+    ],
+    "correct": 2,
+    "explanation": "Koshi, Madhesh and Bagmati are three of Nepal’s seven provinces, alongside Gandaki, Lumbini, Karnali and Sudurpashchim.",
+    "source": "https://ntb.gov.np/en/provinces",
+    "lesson": "Which list names only provinces of Nepal?\n\nKoshi, Madhesh and Bagmati are three of Nepal’s seven provinces, alongside Gandaki, Lumbini, Karnali and Sudurpashchim.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "surprise": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "title": "Rara Lake",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-regions-landlocked",
+    "category": "focus-regions",
+    "prompt": "What does Nepal being landlocked mean?",
+    "choices": [
+      "It has a coastline but no international seaport",
+      "It has no direct land border with another country",
+      "It has no coastline on an ocean",
+      "It has no navigable rivers within its borders"
+    ],
+    "correct": 2,
+    "explanation": "Landlocked describes access to the sea. Nepal borders China and India and still has many rivers, lakes and wetlands.",
+    "source": "https://ntb.gov.np/plan-your-trip/about-nepal/geography",
+    "lesson": "What does Nepal being landlocked mean?\n\nLandlocked describes access to the sea. Nepal borders China and India and still has many rivers, lakes and wetlands.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "surprise": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "title": "Rara Lake",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-regions-belts",
+    "category": "focus-regions",
+    "prompt": "Which broad landscape sequence goes from low to high in Nepal?",
+    "choices": [
+      "Himalaya, hills, Terai",
+      "Terai, hills, Himalaya",
+      "Terai, Himalaya, hills",
+      "Hills, Terai, Himalaya"
+    ],
+    "correct": 1,
+    "explanation": "These are broad physical regions, not provincial boundaries. Elevation and local conditions vary within each province.",
+    "source": "https://ntb.gov.np/plan-your-trip/about-nepal/geography",
+    "lesson": "Which broad landscape sequence goes from low to high in Nepal?\n\nThese are broad physical regions, not provincial boundaries. Elevation and local conditions vary within each province.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "surprise": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "title": "Rara Lake",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-regions-rara",
+    "category": "focus-regions",
+    "prompt": "Through which small stream does Rara Lake drain?",
+    "choices": [
+      "Sinja Khola",
+      "Mugu Karnali",
+      "Nijar Khola",
+      "Tila River"
+    ],
+    "correct": 2,
+    "explanation": "The Nepal Tourism Board describes the lake’s outlet through Nijar Khola towards Mugu Karnali, linking lake and river landscapes.",
+    "source": "https://ntb.gov.np/rara",
+    "lesson": "Through which small stream does Rara Lake drain?\n\nThe Nepal Tourism Board describes the lake’s outlet through Nijar Khola towards Mugu Karnali, linking lake and river landscapes.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "surprise": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "title": "Rara Lake",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-regions-boundaries",
+    "category": "focus-regions",
+    "prompt": "Why should a province map and a mountain map be read differently?",
+    "choices": [
+      "One shows administrative units, the other physical features",
+      "One shows historical borders, the other current administrative borders",
+      "One shows population distribution, the other electoral constituencies",
+      "One shows drainage basins, the other provincial capitals"
+    ],
+    "correct": 0,
+    "explanation": "Provincial boundaries organise government. Physical maps show terrain; the two kinds of information can be compared without confusing them.",
+    "source": "https://ntb.gov.np/en/provinces",
+    "lesson": "Why should a province map and a mountain map be read differently?\n\nProvincial boundaries organise government. Physical maps show terrain; the two kinds of information can be compared without confusing them.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "surprise": "Rara drains through Nijar Khola towards the Mugu Karnali river system.",
+        "title": "Rara Lake",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-water-pharping",
+    "category": "focus-water",
+    "prompt": "In which year did the historic Pharping power station open?",
+    "choices": [
+      "1911",
+      "1912",
+      "1910",
+      "1909"
+    ],
+    "correct": 0,
+    "explanation": "The Nepal Electricity Authority records 22 May 1911 as the inauguration date of the Pharping station, also known as Chandrajyoti.",
+    "source": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+    "lesson": "In which year did the historic Pharping power station open?\n\nThe Nepal Electricity Authority records 22 May 1911 as the inauguration date of the Pharping station, also known as Chandrajyoti.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "surprise": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "title": "Generation Directorate Annual Report 2021/22",
+        "publisher": "Nepal Electricity Authority",
+        "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-water-electricity",
+    "category": "focus-water",
+    "prompt": "What energy source does a hydropower station use to turn turbines?",
+    "choices": [
+      "Wind directed through the turbine blades",
+      "Heat transferred directly from sunlight",
+      "Moving water",
+      "Steam produced by heating stored water"
+    ],
+    "correct": 2,
+    "explanation": "Water moving through a height difference turns turbines connected to generators. Rivers and engineering are both part of hydropower.",
+    "source": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+    "lesson": "What energy source does a hydropower station use to turn turbines?\n\nWater moving through a height difference turns turbines connected to generators. Rivers and engineering are both part of hydropower.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "surprise": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "title": "Generation Directorate Annual Report 2021/22",
+        "publisher": "Nepal Electricity Authority",
+        "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-water-lake",
+    "category": "focus-water",
+    "prompt": "What does Rara’s outlet illustrate about water geography?",
+    "choices": [
+      "A lake's outlet is also its main inflowing stream",
+      "Lakes can connect to wider river systems",
+      "Lakes with outlets cannot receive water from rainfall",
+      "Lake outlets always end within the same district"
+    ],
+    "correct": 1,
+    "explanation": "Rara’s connection through Nijar Khola to Mugu Karnali is a concrete example of water moving between a lake and a river network.",
+    "source": "https://ntb.gov.np/rara",
+    "lesson": "What does Rara’s outlet illustrate about water geography?\n\nRara’s connection through Nijar Khola to Mugu Karnali is a concrete example of water moving between a lake and a river network.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "surprise": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "title": "Generation Directorate Annual Report 2021/22",
+        "publisher": "Nepal Electricity Authority",
+        "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-water-school",
+    "category": "focus-water",
+    "prompt": "What did UNDP’s January 2026 Nepal school example connect electricity with?",
+    "choices": [
+      "Continuity of digital learning",
+      "Continuity of irrigation for school farmland",
+      "Continuity of cold storage for school meals",
+      "Continuity of electric transport for pupils"
+    ],
+    "correct": 0,
+    "explanation": "The Madhesh school example describes lessons continuing with reliable power. Access involves functioning services, not only a wire reaching a building.",
+    "source": "https://www.undp.org/asia-pacific/stories/powering-education",
+    "lesson": "What did UNDP’s January 2026 Nepal school example connect electricity with?\n\nThe Madhesh school example describes lessons continuing with reliable power. Access involves functioning services, not only a wire reaching a building.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "surprise": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "title": "Generation Directorate Annual Report 2021/22",
+        "publisher": "Nepal Electricity Authority",
+        "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-water-comparison",
+    "category": "focus-water",
+    "prompt": "Which comparison keeps a historical power date separate from a current energy statistic?",
+    "choices": [
+      "A station’s opening year versus generation in a stated year",
+      "A station's opening year treated as its latest output figure",
+      "Installed capacity treated as electricity generated that year",
+      "A national generation total treated as one station's output"
+    ],
+    "correct": 0,
+    "explanation": "An inauguration date is a historical event. Generation depends on the plant, water and reporting period, so figures need their own date.",
+    "source": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+    "lesson": "Which comparison keeps a historical power date separate from a current energy statistic?\n\nAn inauguration date is a historical event. Generation depends on the plant, water and reporting period, so figures need their own date.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "surprise": "Pharping’s early power station opened in 1911, decades before today’s national electricity network.",
+        "title": "Generation Directorate Annual Report 2021/22",
+        "publisher": "Nepal Electricity Authority",
+        "url": "https://www.nea.org.np/admin/assets/uploads/annual_publications/Generation_2021-22.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-wildlife-first",
+    "category": "focus-wildlife",
+    "prompt": "Which park began Nepal’s national park system in 1973?",
+    "choices": [
+      "Chitwan",
+      "Sagarmatha",
+      "Rara",
+      "Shey Phoksundo"
+    ],
+    "correct": 0,
+    "explanation": "Chitwan was established in 1973 as Nepal’s first national park. Its later World Heritage inscription was a separate event.",
+    "source": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+    "lesson": "Which park began Nepal’s national park system in 1973?\n\nChitwan was established in 1973 as Nepal’s first national park. Its later World Heritage inscription was a separate event.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "surprise": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "title": "Chitwan National Park",
+        "publisher": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-wildlife-heritage",
+    "category": "focus-wildlife",
+    "prompt": "When was Chitwan inscribed on UNESCO’s World Heritage List?",
+    "choices": [
+      "1984",
+      "1985",
+      "1987",
+      "1986"
+    ],
+    "correct": 0,
+    "explanation": "Chitwan became a national park in 1973 and a World Heritage property in 1984. These dates refer to different forms of recognition.",
+    "source": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+    "lesson": "When was Chitwan inscribed on UNESCO’s World Heritage List?\n\nChitwan became a national park in 1973 and a World Heritage property in 1984. These dates refer to different forms of recognition.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "surprise": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "title": "Chitwan National Park",
+        "publisher": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-wildlife-sagarmatha",
+    "category": "focus-wildlife",
+    "prompt": "Which Nepal park was established in 1976 and inscribed by UNESCO in 1979?",
+    "choices": [
+      "Banke National Park",
+      "Bardia National Park",
+      "Sagarmatha National Park",
+      "Chitwan National Park"
+    ],
+    "correct": 2,
+    "explanation": "Sagarmatha protects a high Himalayan landscape. Its establishment and World Heritage inscription happened three years apart.",
+    "source": "https://whc.unesco.org/en/list/120/",
+    "lesson": "Which Nepal park was established in 1976 and inscribed by UNESCO in 1979?\n\nSagarmatha protects a high Himalayan landscape. Its establishment and World Heritage inscription happened three years apart.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "surprise": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "title": "Chitwan National Park",
+        "publisher": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-wildlife-habitat",
+    "category": "focus-wildlife",
+    "prompt": "Which habitat combination is important in Chitwan?",
+    "choices": [
+      "Alpine meadows, glaciers and high mountain lakes",
+      "Forests, grasslands and river habitats",
+      "Dry trans-Himalayan scrub, cliffs and cold desert",
+      "Temperate conifer forests, alpine pasture and snowfields"
+    ],
+    "correct": 1,
+    "explanation": "Different species depend on connected habitats. Chitwan’s conservation history includes protecting a landscape, not simply counting rhinos.",
+    "source": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+    "lesson": "Which habitat combination is important in Chitwan?\n\nDifferent species depend on connected habitats. Chitwan’s conservation history includes protecting a landscape, not simply counting rhinos.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "surprise": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "title": "Chitwan National Park",
+        "publisher": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-wildlife-dated-count",
+    "category": "focus-wildlife",
+    "prompt": "How should a wildlife count from 2015 be labelled in a 2026 lesson?",
+    "choices": [
+      "As a current estimate without recording the survey year",
+      "As the average count for the entire intervening period",
+      "As a 2026 count because the lesson was published then",
+      "As a 2015 count, not a live total"
+    ],
+    "correct": 3,
+    "explanation": "Population estimates belong to a survey period and place. Retaining those labels lets learners compare surveys without inventing current numbers.",
+    "source": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+    "lesson": "How should a wildlife count from 2015 be labelled in a 2026 lesson?\n\nPopulation estimates belong to a survey period and place. Retaining those labels lets learners compare surveys without inventing current numbers.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "surprise": "Chitwan’s protected landscape includes forests, grasslands and rivers, rather than one animal’s habitat alone.",
+        "title": "Chitwan National Park",
+        "publisher": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/content/26/chitwan-national-park/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-environment-glaciers",
+    "category": "focus-environment",
+    "prompt": "What makes repeated glacier mapping useful?",
+    "choices": [
+      "It lets glacier area stand in for every measurement of ice volume",
+      "It turns one mapped outline into a complete annual melt record",
+      "It allows changes across dated observations to be compared",
+      "It makes the date of each satellite image unnecessary"
+    ],
+    "correct": 2,
+    "explanation": "Comparable methods and dated observations help identify change. A map series does not by itself predict the time of a particular disaster.",
+    "source": "https://geoapps.icimod.org/glacier/nepalglacier/",
+    "lesson": "What makes repeated glacier mapping useful?\n\nComparable methods and dated observations help identify change. A map series does not by itself predict the time of a particular disaster.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "surprise": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "title": "Decadal glacier observations in Nepal",
+        "publisher": "ICIMOD",
+        "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-environment-forestry",
+    "category": "focus-environment",
+    "prompt": "What did the Dolakha community-forestry study combine to examine landscape change?",
+    "choices": [
+      "Household income surveys and timber auction prices",
+      "Repeat photographs and satellite remote sensing",
+      "Forest permit records and district population projections",
+      "Tree-ring measurements and river sediment samples"
+    ],
+    "correct": 1,
+    "explanation": "The ICIMOD study uses repeat photography with satellite observations. Comparing the same place over time can reveal forest-cover changes.",
+    "source": "https://lib.icimod.org/records/ycn0x-30x49",
+    "lesson": "What did the Dolakha community-forestry study combine to examine landscape change?\n\nThe ICIMOD study uses repeat photography with satellite observations. Comparing the same place over time can reveal forest-cover changes.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "surprise": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "title": "Decadal glacier observations in Nepal",
+        "publisher": "ICIMOD",
+        "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-environment-appeal",
+    "category": "focus-environment",
+    "prompt": "What was the purpose of the UN’s 4 September 2026 Nepal appeal?",
+    "choices": [
+      "Emergency support after a prolonged drought",
+      "Emergency support after widespread forest fires",
+      "Emergency support after an earthquake",
+      "Emergency support after floods"
+    ],
+    "correct": 3,
+    "explanation": "The dated appeal supported government-led flood relief. It was an emergency response document, not a statement that all rebuilding had finished.",
+    "source": "https://nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal",
+    "lesson": "What was the purpose of the UN’s 4 September 2026 Nepal appeal?\n\nThe dated appeal supported government-led flood relief. It was an emergency response document, not a statement that all rebuilding had finished.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "surprise": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "title": "Decadal glacier observations in Nepal",
+        "publisher": "ICIMOD",
+        "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-environment-observation",
+    "category": "focus-environment",
+    "prompt": "Which evidence is stronger for comparing a glacier in two different years?",
+    "choices": [
+      "A recent measurement compared with an undated estimate",
+      "Images from different seasons treated as directly comparable",
+      "Dated measurements made with comparable methods",
+      "Measurements from different glaciers with the dates removed"
+    ],
+    "correct": 2,
+    "explanation": "Location, date and method make observations comparable. Visually dramatic pictures without that context can lead to mistaken comparisons.",
+    "source": "https://geoapps.icimod.org/glacier/nepalglacier/",
+    "lesson": "Which evidence is stronger for comparing a glacier in two different years?\n\nLocation, date and method make observations comparable. Visually dramatic pictures without that context can lead to mistaken comparisons.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "surprise": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "title": "Decadal glacier observations in Nepal",
+        "publisher": "ICIMOD",
+        "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-environment-response",
+    "category": "focus-environment",
+    "prompt": "Why should a relief appeal and completed reconstruction have different timeline labels?",
+    "choices": [
+      "A reconstruction plan proves that recovery has already finished",
+      "They describe different stages of recovery",
+      "An appeal date automatically becomes the reconstruction end date",
+      "They are interchangeable labels for the same completed work"
+    ],
+    "correct": 1,
+    "explanation": "An appeal records needs and planned assistance at a particular time. Completing repairs requires later evidence about actual work.",
+    "source": "https://nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal",
+    "lesson": "Why should a relief appeal and completed reconstruction have different timeline labels?\n\nAn appeal records needs and planned assistance at a particular time. Completing repairs requires later evidence about actual work.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "surprise": "ICIMOD’s Nepal glacier application compares observations from 1980, 1990, 2000 and 2010 using a consistent method.",
+        "title": "Decadal glacier observations in Nepal",
+        "publisher": "ICIMOD",
+        "url": "https://geoapps.icimod.org/glacier/nepalglacier/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-farms-khet",
+    "category": "focus-farms",
+    "prompt": "What does khet commonly describe in Nepal’s hill farming systems?",
+    "choices": [
+      "High-altitude seasonal pasture used mainly for livestock",
+      "Rainfed upland terraces often used for maize",
+      "Irrigated terraces often used for rice",
+      "Orchard terraces managed mainly for temperate fruit"
+    ],
+    "correct": 2,
+    "explanation": "FAO distinguishes irrigated khet terraces from upland bari systems. Water availability influences which crops can be grown.",
+    "source": "https://www.fao.org/4/ag120e/ag120e10.htm",
+    "lesson": "What does khet commonly describe in Nepal’s hill farming systems?\n\nFAO distinguishes irrigated khet terraces from upland bari systems. Water availability influences which crops can be grown.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "surprise": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "title": "Crop diversification in Nepal",
+        "publisher": "Food and Agriculture Organization",
+        "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-farms-bari",
+    "category": "focus-farms",
+    "prompt": "Which crop is closely associated with Nepal’s upland bari systems in FAO’s overview?",
+    "choices": [
+      "Jute grown on humid lowland plains",
+      "Sugarcane grown on warm lowland farms",
+      "Maize",
+      "Paddy rice under standing water"
+    ],
+    "correct": 2,
+    "explanation": "Upland bari systems commonly include maize, sometimes followed or accompanied by other crops. Farming changes with slope, water and season.",
+    "source": "https://www.fao.org/4/ag120e/ag120e10.htm",
+    "lesson": "Which crop is closely associated with Nepal’s upland bari systems in FAO’s overview?\n\nUpland bari systems commonly include maize, sometimes followed or accompanied by other crops. Farming changes with slope, water and season.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "surprise": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "title": "Crop diversification in Nepal",
+        "publisher": "Food and Agriculture Organization",
+        "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-farms-mountain",
+    "category": "focus-farms",
+    "prompt": "Which crop group appears in FAO’s discussion of mountain agriculture in Nepal?",
+    "choices": [
+      "Cotton, jute and tropical oil palm",
+      "Potato, barley and buckwheat",
+      "Rubber, cocoa and coconut",
+      "Rice, jute and sugarcane"
+    ],
+    "correct": 1,
+    "explanation": "FAO lists potato, barley and buckwheat among crops suited to mountain areas. That does not mean every mountain household grows the same crops.",
+    "source": "https://www.fao.org/4/X6906E/x6906e09.htm",
+    "lesson": "Which crop group appears in FAO’s discussion of mountain agriculture in Nepal?\n\nFAO lists potato, barley and buckwheat among crops suited to mountain areas. That does not mean every mountain household grows the same crops.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "surprise": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "title": "Crop diversification in Nepal",
+        "publisher": "Food and Agriculture Organization",
+        "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-farms-diversity",
+    "category": "focus-farms",
+    "prompt": "Why is one food photograph insufficient to represent every Nepali community?",
+    "choices": [
+      "A festival meal represents the same household's daily meals",
+      "A restaurant menu records every local community's food traditions",
+      "A single dish fixes the diet of every household in its province",
+      "Crops, access and food traditions differ"
+    ],
+    "correct": 3,
+    "explanation": "Regional crops and livelihoods vary across Nepal. A meal photograph illustrates one example, not a complete national menu.",
+    "source": "https://www.fao.org/4/X6906E/x6906e09.htm",
+    "lesson": "Why is one food photograph insufficient to represent every Nepali community?\n\nRegional crops and livelihoods vary across Nepal. A meal photograph illustrates one example, not a complete national menu.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "surprise": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "title": "Crop diversification in Nepal",
+        "publisher": "Food and Agriculture Organization",
+        "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-farms-water",
+    "category": "focus-farms",
+    "prompt": "What is an important difference between irrigated khet and rainfed bari?",
+    "choices": [
+      "Whether the farmer owns rather than rents the field",
+      "How water reaches the crop",
+      "Whether the harvest is intended only for sale",
+      "Whether the land is legally allowed to grow grain"
+    ],
+    "correct": 1,
+    "explanation": "Irrigation and rainfall support different cultivation conditions. These terms help explain farming decisions rather than ranking farming communities.",
+    "source": "https://www.fao.org/4/ag120e/ag120e10.htm",
+    "lesson": "What is an important difference between irrigated khet and rainfed bari?\n\nIrrigation and rainfall support different cultivation conditions. These terms help explain farming decisions rather than ranking farming communities.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "surprise": "FAO describes different crop combinations in the Terai, hills and mountains; Nepal’s agriculture is not one uniform system.",
+        "title": "Crop diversification in Nepal",
+        "publisher": "Food and Agriculture Organization",
+        "url": "https://www.fao.org/4/X6906E/x6906e09.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-economy-remittance",
+    "category": "focus-economy",
+    "prompt": "What is a remittance in the context of labour migration?",
+    "choices": [
+      "Money a migrant sends home",
+      "Money an employer pays as a recruitment fee",
+      "Money a government receives as foreign aid",
+      "Money a visitor spends on accommodation abroad"
+    ],
+    "correct": 0,
+    "explanation": "Remittances are money transfers, often from workers to households. They are connected to employment and family life across borders.",
+    "source": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+    "lesson": "What is a remittance in the context of labour migration?\n\nRemittances are money transfers, often from workers to households. They are connected to employment and family life across borders.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "surprise": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "title": "Intermediaries in labour migration from Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-economy-central-bank",
+    "category": "focus-economy",
+    "prompt": "Which institution publishes Nepal’s central-bank annual report?",
+    "choices": [
+      "Nepal Rastra Bank",
+      "Nepal Bank Limited",
+      "Securities Board of Nepal",
+      "Rastriya Banijya Bank"
+    ],
+    "correct": 0,
+    "explanation": "Nepal Rastra Bank is the central bank. Its annual reports distinguish financial years and publication dates for monetary and economic information.",
+    "source": "https://www.nrb.org.np/contents/uploads/2026/05/Annual-Report-2024-25-English.pdf",
+    "lesson": "Which institution publishes Nepal’s central-bank annual report?\n\nNepal Rastra Bank is the central bank. Its annual reports distinguish financial years and publication dates for monetary and economic information.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "surprise": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "title": "Intermediaries in labour migration from Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-economy-period",
+    "category": "focus-economy",
+    "prompt": "A report published in 2026 covers 2024/25. Which period should accompany its annual figures?",
+    "choices": [
+      "2024/25, the reporting period",
+      "2025/26, the year containing publication",
+      "2026/27, the next reporting period",
+      "2023/24, the previous reporting period"
+    ],
+    "correct": 0,
+    "explanation": "A publication year and the period measured are different. Keeping both prevents old economic figures being presented as live 2026 totals.",
+    "source": "https://www.nrb.org.np/contents/uploads/2026/05/Annual-Report-2024-25-English.pdf",
+    "lesson": "A report published in 2026 covers 2024/25. Which period should accompany its annual figures?\n\nA publication year and the period measured are different. Keeping both prevents old economic figures being presented as live 2026 totals.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "surprise": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "title": "Intermediaries in labour migration from Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-economy-recruitment",
+    "category": "focus-economy",
+    "prompt": "What does the ILO’s study of migration intermediaries examine?",
+    "choices": [
+      "How workers interact with recruitment intermediaries",
+      "How central banks calculate exchange rates for migrant savings",
+      "How customs offices classify imported goods from migrants",
+      "How tourist agencies set prices for international holidays"
+    ],
+    "correct": 0,
+    "explanation": "The study follows prospective and returning migrants and their recruitment experiences. It shows that migration includes processes as well as destinations.",
+    "source": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+    "lesson": "What does the ILO’s study of migration intermediaries examine?\n\nThe study follows prospective and returning migrants and their recruitment experiences. It shows that migration includes processes as well as destinations.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "surprise": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "title": "Intermediaries in labour migration from Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-economy-ldc",
+    "category": "focus-economy",
+    "prompt": "As reviewed on 22 September 2026, how should Nepal’s 24 November 2026 LDC graduation be described?",
+    "choices": [
+      "A graduation already completed before the review date",
+      "A scheduled future milestone",
+      "A past graduation being marked by an anniversary",
+      "A scheduled milestone that had been formally cancelled"
+    ],
+    "correct": 1,
+    "explanation": "The UN listed 24 November 2026 as the scheduled graduation date. The review date comes earlier, so the app must not mark it completed.",
+    "source": "https://www.un.org/ohrlls/news/nepal-graduation-readiness-assessment",
+    "lesson": "As reviewed on 22 September 2026, how should Nepal’s 24 November 2026 LDC graduation be described?\n\nThe UN listed 24 November 2026 as the scheduled graduation date. The review date comes earlier, so the app must not mark it completed.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "surprise": "Labour migration connects decisions made in Nepali households with recruiters, employers and institutions in other countries.",
+        "title": "Intermediaries in labour migration from Nepal",
+        "publisher": "International Labour Organization",
+        "url": "https://www.ilo.org/publications/facilitating-journeys-role-intermediaries-labour-migration-process-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-communities-population",
+    "category": "focus-communities",
+    "prompt": "What population did Nepal’s 2021 census report?",
+    "choices": [
+      "29,146,578",
+      "29,164,758",
+      "29,614,578",
+      "29,164,578"
+    ],
+    "correct": 3,
+    "explanation": "The census reported 29,164,578 people for 2021. This is a dated census result and should not be presented as a live population counter.",
+    "source": "https://censusnepal.cbs.gov.np/results/files/result-folder/National%20Report_English.pdf",
+    "lesson": "What population did Nepal’s 2021 census report?\n\nThe census reported 29,164,578 people for 2021. This is a dated census result and should not be presented as a live population counter.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "surprise": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "title": "Caste, ethnicity, language and religion: Census 2021",
+        "publisher": "National Statistics Office",
+        "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-communities-tongues",
+    "category": "focus-communities",
+    "prompt": "How many mother tongues were recorded in the 2021 census language report?",
+    "choices": [
+      "123",
+      "124",
+      "125",
+      "126"
+    ],
+    "correct": 1,
+    "explanation": "The report records 124 mother tongues. A language category is not the same thing as a province or an ethnic category.",
+    "source": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+    "lesson": "How many mother tongues were recorded in the 2021 census language report?\n\nThe report records 124 mother tongues. A language category is not the same thing as a province or an ethnic category.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "surprise": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "title": "Caste, ethnicity, language and religion: Census 2021",
+        "publisher": "National Statistics Office",
+        "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-communities-mother-tongue",
+    "category": "focus-communities",
+    "prompt": "What does a mother-tongue census question primarily record?",
+    "choices": [
+      "A person’s reported first language",
+      "The language used most often in their current workplace",
+      "The official language used by their local government",
+      "The language in which they completed formal schooling"
+    ],
+    "correct": 0,
+    "explanation": "Mother-tongue information concerns language. People can use several languages, so one category does not describe every part of their identity.",
+    "source": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+    "lesson": "What does a mother-tongue census question primarily record?\n\nMother-tongue information concerns language. People can use several languages, so one category does not describe every part of their identity.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "surprise": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "title": "Caste, ethnicity, language and religion: Census 2021",
+        "publisher": "National Statistics Office",
+        "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-communities-national-language",
+    "category": "focus-communities",
+    "prompt": "How does the 2015 Constitution describe languages spoken as mother tongues in Nepal?",
+    "choices": [
+      "Only languages with a written script are languages of the nation",
+      "Only languages used in federal offices are languages of the nation",
+      "Only languages approved separately by each province qualify",
+      "All are languages of the nation"
+    ],
+    "correct": 3,
+    "explanation": "Article 6 recognises all mother tongues spoken in Nepal as languages of the nation. This differs from provisions about official language use.",
+    "source": "https://lawcommission.gov.np/content/13437/",
+    "lesson": "How does the 2015 Constitution describe languages spoken as mother tongues in Nepal?\n\nArticle 6 recognises all mother tongues spoken in Nepal as languages of the nation. This differs from provisions about official language use.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "surprise": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "title": "Caste, ethnicity, language and religion: Census 2021",
+        "publisher": "National Statistics Office",
+        "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-communities-identity",
+    "category": "focus-communities",
+    "prompt": "Which approach best respects Nepal’s linguistic diversity?",
+    "choices": [
+      "Record only the official language and omit other home languages",
+      "Use a person's surname as a substitute for their reported language",
+      "Use a province's majority language as every resident's mother tongue",
+      "Name languages carefully and avoid equating one language with every person"
+    ],
+    "correct": 3,
+    "explanation": "Census categories help describe patterns, but individuals and communities have richer identities than a single statistical label can express.",
+    "source": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+    "lesson": "Which approach best respects Nepal’s linguistic diversity?\n\nCensus categories help describe patterns, but individuals and communities have richer identities than a single statistical label can express.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "surprise": "The 2021 census language report distinguishes a mother-tongue count from the number of caste and ethnic categories.",
+        "title": "Caste, ethnicity, language and religion: Census 2021",
+        "publisher": "National Statistics Office",
+        "url": "https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-arts-film-year",
+    "category": "focus-arts",
+    "prompt": "When did Kathmandu join UNESCO’s Creative Cities Network as a City of Film?",
+    "choices": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "correct": 2,
+    "explanation": "Kathmandu’s City of Film designation dates to 2023. It is separate from the Kathmandu Valley’s 1979 World Heritage inscription.",
+    "source": "https://www.unesco.org/en/creative-cities/kathmandu",
+    "lesson": "When did Kathmandu join UNESCO’s Creative Cities Network as a City of Film?\n\nKathmandu’s City of Film designation dates to 2023. It is separate from the Kathmandu Valley’s 1979 World Heritage inscription.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "surprise": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "title": "Cultural and creative industries in the Kathmandu Valley",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-arts-music-city",
+    "category": "focus-arts",
+    "prompt": "Which Nepali city joined the Creative Cities Network for music in 2025?",
+    "choices": [
+      "Pokhara",
+      "Bhaktapur",
+      "Kathmandu",
+      "Lalitpur"
+    ],
+    "correct": 3,
+    "explanation": "UNESCO lists Lalitpur as a Creative City of Music from 2025, connecting living musical traditions with contemporary creative activity.",
+    "source": "https://www.unesco.org/en/creative-cities/lalitpur",
+    "lesson": "Which Nepali city joined the Creative Cities Network for music in 2025?\n\nUNESCO lists Lalitpur as a Creative City of Music from 2025, connecting living musical traditions with contemporary creative activity.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "surprise": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "title": "Cultural and creative industries in the Kathmandu Valley",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-arts-network",
+    "category": "focus-arts",
+    "prompt": "What is the difference between Creative City membership and World Heritage inscription?",
+    "choices": [
+      "They are different UNESCO programmes with different purposes",
+      "Creative City membership is the first stage of World Heritage inscription",
+      "The two titles are awarded through one shared nomination process",
+      "World Heritage inscription automatically grants Creative City membership"
+    ],
+    "correct": 0,
+    "explanation": "Creative Cities focus on creative fields and cooperation. World Heritage inscription identifies properties of outstanding universal value.",
+    "source": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+    "lesson": "What is the difference between Creative City membership and World Heritage inscription?\n\nCreative Cities focus on creative fields and cooperation. World Heritage inscription identifies properties of outstanding universal value.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "surprise": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "title": "Cultural and creative industries in the Kathmandu Valley",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-arts-industry",
+    "category": "focus-arts",
+    "prompt": "Why study crafts and music alongside Nepal’s political history?",
+    "choices": [
+      "They date each craft precisely from the reign in which it was photographed",
+      "They reveal livelihoods, skills and cultural participation",
+      "They let one royal commission represent every community's creative work",
+      "They establish that all cultural change follows a change of ruler"
+    ],
+    "correct": 1,
+    "explanation": "The UNESCO assessment treats cultural activity as work and community life. It broadens history beyond changes of government alone.",
+    "source": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+    "lesson": "Why study crafts and music alongside Nepal’s political history?\n\nThe UNESCO assessment treats cultural activity as work and community life. It broadens history beyond changes of government alone.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "surprise": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "title": "Cultural and creative industries in the Kathmandu Valley",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-arts-film-context",
+    "category": "focus-arts",
+    "prompt": "Which activity belongs to Kathmandu’s recognised film ecosystem?",
+    "choices": [
+      "Traditional metal casting and craft exhibitions",
+      "Classical music training and concert programming",
+      "Manuscript copying and literary translation",
+      "Film festivals and local filmmaking"
+    ],
+    "correct": 3,
+    "explanation": "UNESCO describes film festivals, filmmakers and supporting local communities as part of Kathmandu’s creative film scene.",
+    "source": "https://www.unesco.org/en/creative-cities/kathmandu",
+    "lesson": "Which activity belongs to Kathmandu’s recognised film ecosystem?\n\nUNESCO describes film festivals, filmmakers and supporting local communities as part of Kathmandu’s creative film scene.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "surprise": "Kathmandu’s City of Film designation and Lalitpur’s City of Music designation recognise different creative fields.",
+        "title": "Cultural and creative industries in the Kathmandu Valley",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-services-health-year",
+    "category": "focus-services",
+    "prompt": "When did Nepal’s Female Community Health Volunteer programme begin?",
+    "choices": [
+      "1988",
+      "1989",
+      "1991",
+      "1990"
+    ],
+    "correct": 0,
+    "explanation": "UNICEF dates the programme’s beginning to 1988. Community volunteers help connect households with public-health services and information.",
+    "source": "https://www.unicef.org/nepal/stories/sense-security",
+    "lesson": "When did Nepal’s Female Community Health Volunteer programme begin?\n\nUNICEF dates the programme’s beginning to 1988. Community volunteers help connect households with public-health services and information.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "surprise": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "title": "NepaliSat-1 deployed from Kibo, June 2019",
+        "publisher": "Japan Aerospace Exploration Agency",
+        "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-services-tu",
+    "category": "focus-services",
+    "prompt": "In which year was Tribhuvan University established?",
+    "choices": [
+      "1962",
+      "1961",
+      "1960",
+      "1959"
+    ],
+    "correct": 3,
+    "explanation": "Tribhuvan University’s institutional history records its establishment in 1959, a milestone in the development of higher education in Nepal.",
+    "source": "https://tu.edu.np/pages/about-us-2",
+    "lesson": "In which year was Tribhuvan University established?\n\nTribhuvan University’s institutional history records its establishment in 1959, a milestone in the development of higher education in Nepal.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "surprise": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "title": "NepaliSat-1 deployed from Kibo, June 2019",
+        "publisher": "Japan Aerospace Exploration Agency",
+        "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-services-satellite-date",
+    "category": "focus-services",
+    "prompt": "When was NepaliSat-1 deployed from the Kibo module?",
+    "choices": [
+      "17 June 2019",
+      "14 June 2019",
+      "16 June 2019",
+      "15 June 2019"
+    ],
+    "correct": 0,
+    "explanation": "JAXA reports deployment on 17 June 2019. The date describes release from the space station, not the earlier launch carrying it there.",
+    "source": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+    "lesson": "When was NepaliSat-1 deployed from the Kibo module?\n\nJAXA reports deployment on 17 June 2019. The date describes release from the space station, not the earlier launch carrying it there.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "surprise": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "title": "NepaliSat-1 deployed from Kibo, June 2019",
+        "publisher": "Japan Aerospace Exploration Agency",
+        "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-services-satellite-partners",
+    "category": "focus-services",
+    "prompt": "Which partnership developed NepaliSat-1?",
+    "choices": [
+      "Tribhuvan University and Kyushu Institute of Technology",
+      "NAST and the University of Tokyo",
+      "NAST and Kyushu Institute of Technology",
+      "Kathmandu University and the Indian Space Research Organisation"
+    ],
+    "correct": 2,
+    "explanation": "JAXA names Nepal Academy of Science and Technology and Kyushu Institute of Technology as co-developers within the BIRDS collaboration.",
+    "source": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+    "lesson": "Which partnership developed NepaliSat-1?\n\nJAXA names Nepal Academy of Science and Technology and Kyushu Institute of Technology as co-developers within the BIRDS collaboration.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "surprise": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "title": "NepaliSat-1 deployed from Kibo, June 2019",
+        "publisher": "Japan Aerospace Exploration Agency",
+        "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-services-public-service",
+    "category": "focus-services",
+    "prompt": "Why include a school’s electricity supply in a lesson about education?",
+    "choices": [
+      "A connected school represents equal access in every district",
+      "Electricity availability alone proves that learning outcomes improved",
+      "Learning depends partly on reliable supporting services",
+      "Installing computers removes the need to train teachers"
+    ],
+    "correct": 2,
+    "explanation": "The UNDP school example links dependable power with digital lessons. Equipment, trained people and usable services work together.",
+    "source": "https://www.undp.org/asia-pacific/stories/powering-education",
+    "lesson": "Why include a school’s electricity supply in a lesson about education?\n\nThe UNDP school example links dependable power with digital lessons. Equipment, trained people and usable services work together.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "surprise": "NepaliSat-1 travelled to space before its June 2019 deployment from the International Space Station: launch and deployment are different events.",
+        "title": "NepaliSat-1 deployed from Kibo, June 2019",
+        "publisher": "Japan Aerospace Exploration Agency",
+        "url": "https://iss.jaxa.jp/en/kiboexp/news/190625_jssod11.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-citizenship-government",
+    "category": "focus-citizenship",
+    "prompt": "Which three levels form Nepal’s federal structure under the 2015 Constitution?",
+    "choices": [
+      "Federation, provinces and local level",
+      "Federation, zones and local level",
+      "Provinces, districts and wards",
+      "Federation, districts and municipalities"
+    ],
+    "correct": 0,
+    "explanation": "Article 56 describes the federation, provinces and local level. Their constitutional relationship is different from Nepal’s earlier centralised systems.",
+    "source": "https://lawcommission.gov.np/content/13437/",
+    "lesson": "Which three levels form Nepal’s federal structure under the 2015 Constitution?\n\nArticle 56 describes the federation, provinces and local level. Their constitutional relationship is different from Nepal’s earlier centralised systems.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "surprise": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "title": "Nepal’s multilateral affairs",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-citizenship-un-date",
+    "category": "focus-citizenship",
+    "prompt": "On which date did Nepal join the United Nations?",
+    "choices": [
+      "15 December 1955",
+      "14 December 1955",
+      "13 December 1955",
+      "16 December 1955"
+    ],
+    "correct": 1,
+    "explanation": "Nepal’s Ministry of Foreign Affairs records admission on 14 December 1955 under General Assembly resolution 995(X).",
+    "source": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+    "lesson": "On which date did Nepal join the United Nations?\n\nNepal’s Ministry of Foreign Affairs records admission on 14 December 1955 under General Assembly resolution 995(X).",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "surprise": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "title": "Nepal’s multilateral affairs",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-citizenship-peacekeeping",
+    "category": "focus-citizenship",
+    "prompt": "When did Nepal begin participating in UN peacekeeping?",
+    "choices": [
+      "1959",
+      "1958",
+      "1960",
+      "1961"
+    ],
+    "correct": 1,
+    "explanation": "The Ministry of Foreign Affairs dates Nepal’s peacekeeping participation to 1958, three years after joining the United Nations.",
+    "source": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+    "lesson": "When did Nepal begin participating in UN peacekeeping?\n\nThe Ministry of Foreign Affairs dates Nepal’s peacekeeping participation to 1958, three years after joining the United Nations.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "surprise": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "title": "Nepal’s multilateral affairs",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-citizenship-indigenous",
+    "category": "focus-citizenship",
+    "prompt": "Which ILO convention did Nepal ratify in 2007 concerning Indigenous and tribal peoples?",
+    "choices": [
+      "Convention 111",
+      "Convention 182",
+      "Convention 169",
+      "Convention 107"
+    ],
+    "correct": 2,
+    "explanation": "ILO records Nepal’s ratification of Convention 169 in 2007. Ratification is a dated international commitment, not proof that every challenge is resolved.",
+    "source": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+    "lesson": "Which ILO convention did Nepal ratify in 2007 concerning Indigenous and tribal peoples?\n\nILO records Nepal’s ratification of Convention 169 in 2007. Ratification is a dated international commitment, not proof that every challenge is resolved.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "surprise": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "title": "Nepal’s multilateral affairs",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-citizenship-sources",
+    "category": "focus-citizenship",
+    "prompt": "For a question about the 2015 constitutional structure, which source is most direct?",
+    "choices": [
+      "A political party's proposed constitutional amendments",
+      "The Constitution’s text",
+      "A textbook chapter explaining federalism",
+      "A newspaper summary of constitutional provisions"
+    ],
+    "correct": 1,
+    "explanation": "The constitutional text directly states institutional arrangements. Photographs and stories may provide context but do not replace that written source.",
+    "source": "https://lawcommission.gov.np/content/13437/",
+    "lesson": "For a question about the 2015 constitutional structure, which source is most direct?\n\nThe constitutional text directly states institutional arrangements. Photographs and stories may provide context but do not replace that written source.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "surprise": "Nepal joined the United Nations in 1955 and began contributing to UN peacekeeping in 1958: two related but distinct milestones.",
+        "title": "Nepal’s multilateral affairs",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/pages/multilateral-affairs-of-nepal/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-sport-scotland",
+    "category": "focus-sport",
+    "prompt": "Which opponent did Nepal beat at the Men’s T20 World Cup on 17 February 2026?",
+    "choices": [
+      "Scotland",
+      "Netherlands",
+      "Namibia",
+      "Ireland"
+    ],
+    "correct": 0,
+    "explanation": "The ICC’s dated match page records Scotland versus Nepal on 17 February 2026 and Nepal’s landmark victory. This is a specific match result.",
+    "source": "https://www.icc-cricket.com/videos/categories/match-268098",
+    "lesson": "Which opponent did Nepal beat at the Men’s T20 World Cup on 17 February 2026?\n\nThe ICC’s dated match page records Scotland versus Nepal on 17 February 2026 and Nepal’s landmark victory. This is a specific match result.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "surprise": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "title": "Scotland v Nepal, 17 February 2026",
+        "publisher": "International Cricket Council",
+        "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-sport-format",
+    "category": "focus-sport",
+    "prompt": "Which cricket format was used in Nepal’s February 2026 World Cup match with Scotland?",
+    "choices": [
+      "Test cricket",
+      "T20",
+      "T10",
+      "One Day International"
+    ],
+    "correct": 1,
+    "explanation": "The match belonged to the ICC Men’s T20 World Cup. Naming the format avoids confusing it with ODI or Test cricket competitions.",
+    "source": "https://www.icc-cricket.com/videos/categories/match-268098",
+    "lesson": "Which cricket format was used in Nepal’s February 2026 World Cup match with Scotland?\n\nThe match belonged to the ICC Men’s T20 World Cup. Naming the format avoids confusing it with ODI or Test cricket competitions.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "surprise": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "title": "Scotland v Nepal, 17 February 2026",
+        "publisher": "International Cricket Council",
+        "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-sport-2024",
+    "category": "focus-sport",
+    "prompt": "What happened to Nepal’s scheduled 2024 World Cup match against Sri Lanka in Florida?",
+    "choices": [
+      "It was abandoned because of rain",
+      "It ended as a tie after both teams completed their innings",
+      "Nepal won after a reduced-overs chase",
+      "Sri Lanka won under the rain-adjusted target method"
+    ],
+    "correct": 0,
+    "explanation": "The ICC reported the match abandoned after heavy rain. A scheduled fixture does not always produce a completed match result.",
+    "source": "https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-rain-delays-toss-in-florida-as-sri-lanka-and-nepal-chase-first-victory/",
+    "lesson": "What happened to Nepal’s scheduled 2024 World Cup match against Sri Lanka in Florida?\n\nThe ICC reported the match abandoned after heavy rain. A scheduled fixture does not always produce a completed match result.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "surprise": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "title": "Scotland v Nepal, 17 February 2026",
+        "publisher": "International Cricket Council",
+        "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-sport-match-date",
+    "category": "focus-sport",
+    "prompt": "Which detail makes a sporting milestone suitable for a historical timeline?",
+    "choices": [
+      "The date, competition and verified result",
+      "The final score without identifying the opponent or competition",
+      "The announcement date treated as the day the match was played",
+      "The scheduled date and a predicted result before play"
+    ],
+    "correct": 0,
+    "explanation": "A dated match record identifies what happened in a particular competition. A prediction or generic venue image cannot establish the result.",
+    "source": "https://www.icc-cricket.com/videos/categories/match-268098",
+    "lesson": "Which detail makes a sporting milestone suitable for a historical timeline?\n\nA dated match record identifies what happened in a particular competition. A prediction or generic venue image cannot establish the result.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "surprise": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "title": "Scotland v Nepal, 17 February 2026",
+        "publisher": "International Cricket Council",
+        "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-sport-record",
+    "category": "focus-sport",
+    "prompt": "How should a rain-abandoned match appear in learning notes?",
+    "choices": [
+      "As a tie because both teams received a point",
+      "As abandoned, with its date and context",
+      "As postponed with a confirmed replay date",
+      "As a loss for the team that did not complete its innings"
+    ],
+    "correct": 1,
+    "explanation": "An abandoned fixture is part of sporting history even without a winner. Reporting its actual status is more accurate than inventing a result.",
+    "source": "https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-rain-delays-toss-in-florida-as-sri-lanka-and-nepal-chase-first-victory/",
+    "lesson": "How should a rain-abandoned match appear in learning notes?\n\nAn abandoned fixture is part of sporting history even without a winner. Reporting its actual status is more accurate than inventing a result.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "surprise": "A photograph of Kirtipur’s cricket ground shows a place, not proof that a particular international match was played there.",
+        "title": "Scotland v Nepal, 17 February 2026",
+        "publisher": "International Cricket Council",
+        "url": "https://www.icc-cricket.com/videos/categories/match-268098",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-2026-election-date",
+    "category": "focus-2026",
+    "prompt": "In Nepal’s March 2026 timeline, which date marks the House election rather than the prime minister’s appointment?",
+    "choices": [
+      "4 March 2026",
+      "5 March 2026",
+      "6 March 2026",
+      "7 March 2026"
+    ],
+    "correct": 1,
+    "explanation": "The UNDP election report documents the House election held on 5 March 2026. Election day and a later government’s appointment are different events.",
+    "source": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+    "lesson": "In Nepal’s March 2026 timeline, which date marks the House election rather than the prime minister’s appointment?\n\nThe UNDP election report documents the House election held on 5 March 2026. Election day and a later government’s appointment are different events.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "surprise": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-2026-appointment",
+    "category": "focus-2026",
+    "prompt": "Who took office as Nepal’s prime minister on 27 March 2026?",
+    "choices": [
+      "Pushpa Kamal Dahal",
+      "K.P. Sharma Oli",
+      "Balendra Shah",
+      "Sher Bahadur Deuba"
+    ],
+    "correct": 2,
+    "explanation": "Japan’s Ministry of Foreign Affairs issued congratulations on Balendra Shah taking office on 27 March 2026, providing a dated diplomatic record.",
+    "source": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+    "lesson": "Who took office as Nepal’s prime minister on 27 March 2026?\n\nJapan’s Ministry of Foreign Affairs issued congratulations on Balendra Shah taking office on 27 March 2026, providing a dated diplomatic record.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "surprise": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-2026-review",
+    "category": "focus-2026",
+    "prompt": "What does “reviewed through 22 September 2026” tell a learner?",
+    "choices": [
+      "The date on which each statistic was directly measured",
+      "The latest date covered by this checked snapshot",
+      "The date on which every event in the lesson occurred",
+      "The original publication date of every source cited"
+    ],
+    "correct": 1,
+    "explanation": "A review date marks the information cutoff. Individual facts still retain their event or survey dates, and later developments need a new review.",
+    "source": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+    "lesson": "What does “reviewed through 22 September 2026” tell a learner?\n\nA review date marks the information cutoff. Individual facts still retain their event or survey dates, and later developments need a new review.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "surprise": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-2026-sequence",
+    "category": "focus-2026",
+    "prompt": "Which sequence correctly places Nepal’s March 2026 milestones?",
+    "choices": [
+      "Shah taking office before the election schedule was announced",
+      "House election, then Shah taking office",
+      "Shah taking office, then the House election",
+      "House election and Shah taking office on the same day"
+    ],
+    "correct": 1,
+    "explanation": "The House election was on 5 March and Shah took office on 27 March 2026. A timeline keeps related events distinct and ordered.",
+    "source": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+    "lesson": "Which sequence correctly places Nepal’s March 2026 milestones?\n\nThe House election was on 5 March and Shah took office on 27 March 2026. A timeline keeps related events distinct and ordered.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "surprise": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-focus-2026-multiple-fields",
+    "category": "focus-2026",
+    "prompt": "Which approach gives a broader picture of Nepal through 2026?",
+    "choices": [
+      "Combine political, social, cultural and environmental histories",
+      "Treat changes of government as the complete record of social change",
+      "Treat Kathmandu's history as representative of every region",
+      "Use one national economic indicator to explain all cultural change"
+    ],
+    "correct": 0,
+    "explanation": "Creative industries, communities, public services and environmental change belong alongside political milestones in a wider study of Nepal.",
+    "source": "https://www.unesco.org/en/articles/strengthening-nepals-cultural-and-creative-industries-findings-kathmandu-valleys-first-baseline",
+    "lesson": "Which approach gives a broader picture of Nepal through 2026?\n\nCreative industries, communities, public services and environmental change belong alongside political milestones in a wider study of Nepal.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "surprise": "A current-affairs lesson needs both the event date and a review date so readers know the limits of the snapshot.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dated statistics and events are not live updates."
+      }
+    ]
+  }
+]

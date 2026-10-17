@@ -1,0 +1,817 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "id": "history",
+      "title": "Nepal through time",
+      "summary": "Follow the evidence from early sites to the modern republic.",
+      "steps": [
+        {
+          "title": "Early evidence",
+          "lesson": "reading-the-past"
+        },
+        {
+          "title": "Lumbini",
+          "lesson": "lumbini"
+        },
+        {
+          "title": "Licchavi period",
+          "lesson": "licchavi-evidence"
+        },
+        {
+          "title": "Malla kingdoms",
+          "lesson": "malla-cities"
+        },
+        {
+          "title": "Regional kingdoms",
+          "lesson": "regional-kingdoms"
+        },
+        {
+          "title": "Unification",
+          "lesson": "gorkha-unification"
+        },
+        {
+          "title": "Changing power",
+          "lesson": "rana-democracy"
+        },
+        {
+          "title": "Modern Nepal",
+          "lesson": "peace-republic"
+        },
+        {
+          "title": "Trade and towns",
+          "lesson": "towns-exchange"
+        },
+        {
+          "title": "Diplomatic connections",
+          "lesson": "diplomatic-connections"
+        },
+        {
+          "title": "Many regions, connected histories",
+          "lesson": "coverage-regions"
+        },
+        {
+          "title": "History from the lives of ordinary people",
+          "lesson": "coverage-society"
+        },
+        {
+          "title": "How modern institutions changed Nepal",
+          "lesson": "coverage-institutions"
+        },
+        {
+          "title": "Beginnings: stories, settlements and inscriptions",
+          "lesson": "chronicle-origins"
+        },
+        {
+          "title": "Many kingdoms, connected communities",
+          "lesson": "chronicle-kingdoms"
+        },
+        {
+          "title": "State formation, diplomacy and Rana rule",
+          "lesson": "chronicle-state"
+        },
+        {
+          "title": "Democracy, Panchayat and people’s movements",
+          "lesson": "chronicle-democracy"
+        },
+        {
+          "title": "Republic, constitution and federal Nepal",
+          "lesson": "chronicle-republic"
+        },
+        {
+          "title": "Recent Nepal: a dated view of the present",
+          "lesson": "chronicle-today"
+        },
+        {
+          "title": "Schools, health, science and citizenship",
+          "lesson": "focus-services-citizens"
+        },
+        {
+          "title": "Nepal on the world stage, through 2026",
+          "lesson": "focus-world-2026"
+        }
+      ]
+    },
+    {
+      "id": "mythology",
+      "title": "Sacred stories & living traditions",
+      "summary": "Explore stories as traditions and see how communities keep them alive.",
+      "steps": [
+        {
+          "title": "A sacred landscape",
+          "lesson": "swayambhu-stories"
+        },
+        {
+          "title": "Gods and sacred waters",
+          "lesson": "shiva-vishnu"
+        },
+        {
+          "title": "Sita and Mithila",
+          "lesson": "sita-mithila"
+        },
+        {
+          "title": "Compassion and protection",
+          "lesson": "compassion-protection"
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "People, craft & celebration",
+      "summary": "Connect festivals, languages, objects and food with everyday life.",
+      "steps": [
+        {
+          "title": "Festivals in the city",
+          "lesson": "festival-city"
+        },
+        {
+          "title": "Languages and memory",
+          "lesson": "languages-voices"
+        },
+        {
+          "title": "Makers and monuments",
+          "lesson": "craft-and-art"
+        },
+        {
+          "title": "Food and seasons",
+          "lesson": "food-and-seasons"
+        },
+        {
+          "title": "Communities, languages and creative life",
+          "lesson": "focus-people-culture"
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "title": "Land, water & heritage",
+      "summary": "Follow the connections between landscapes and the people who care for them.",
+      "steps": [
+        {
+          "title": "Mountains and rain",
+          "lesson": "mountains-and-rain"
+        },
+        {
+          "title": "Rivers and communities",
+          "lesson": "rivers-connections"
+        },
+        {
+          "title": "Habitats and wildlife",
+          "lesson": "wild-nepal"
+        },
+        {
+          "title": "Caring for heritage",
+          "lesson": "heritage-care"
+        },
+        {
+          "title": "Seven provinces, connected by land and water",
+          "lesson": "focus-land-water"
+        },
+        {
+          "title": "Wildlife, forests and a changing climate",
+          "lesson": "focus-nature-climate"
+        },
+        {
+          "title": "From fields to markets and migration",
+          "lesson": "focus-work-food"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "lumbini",
+      "name": "Lumbini",
+      "lat": 27.47,
+      "lon": 83.28,
+      "lesson": "lumbini",
+      "detail": "Pillar inscription, archaeology and Buddhist pilgrimage.",
+      "source": "https://whc.unesco.org/en/list/666/"
+    },
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu Valley",
+      "lat": 27.7,
+      "lon": 85.32,
+      "lesson": "malla-cities",
+      "detail": "Cities, sacred sites and the material record of several periods.",
+      "source": "https://whc.unesco.org/en/list/121/"
+    },
+    {
+      "id": "gorkha",
+      "name": "Gorkha",
+      "lat": 28.0,
+      "lon": 84.63,
+      "lesson": "gorkha-unification",
+      "detail": "A hill kingdom connected with eighteenth-century state expansion.",
+      "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/"
+    },
+    {
+      "id": "sinja",
+      "name": "Sinja",
+      "lat": 29.35,
+      "lon": 81.98,
+      "lesson": "regional-kingdoms",
+      "detail": "Archaeological remains associated with the Khasa kingdom.",
+      "source": "https://whc.unesco.org/en/tentativelists/5263/"
+    },
+    {
+      "id": "lo",
+      "name": "Lo Manthang",
+      "lat": 29.18,
+      "lon": 83.96,
+      "lesson": "regional-kingdoms",
+      "detail": "A walled settlement connected with trans-Himalayan exchange.",
+      "source": "https://whc.unesco.org/en/tentativelists/5256/"
+    },
+    {
+      "id": "tansen",
+      "name": "Tansen",
+      "lat": 27.87,
+      "lon": 83.55,
+      "lesson": "towns-exchange",
+      "detail": "A hill town linked with trade, craft and movement.",
+      "source": "https://whc.unesco.org/en/tentativelists/5262/"
+    },
+    {
+      "id": "janakpur",
+      "name": "Janakpur",
+      "lat": 26.73,
+      "lon": 85.93,
+      "lesson": "sita-mithila",
+      "detail": "A centre of Mithila culture and traditions associated with Sita.",
+      "source": "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
+    }
+  ],
+  "contexts": {
+    "reading-the-past": {
+      "kind": "Evidence & interpretation",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Ashoka"
+      ],
+      "places": [
+        "Changu Narayan",
+        "Lumbini"
+      ],
+      "period": "Early evidence"
+    },
+    "lumbini": {
+      "kind": "Documented history",
+      "note": "The pillar, archaeological layers and religious traditions answer different questions. Archaeological interpretation should be distinguished from certainty about an individual life event.",
+      "people": [
+        "Gautama Buddha",
+        "Ashoka"
+      ],
+      "places": [
+        "Lumbini"
+      ],
+      "period": "Third century BCE inscription; earlier archaeological layers"
+    },
+    "licchavi-evidence": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Manadeva"
+      ],
+      "places": [
+        "Changu Narayan"
+      ],
+      "period": "Fifth-century inscription"
+    },
+    "malla-cities": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Malla rulers",
+        "Newar artisans"
+      ],
+      "places": [
+        "Kathmandu",
+        "Patan",
+        "Bhaktapur"
+      ],
+      "period": "Medieval and early modern valley"
+    },
+    "regional-kingdoms": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Khasa communities",
+        "Loba communities"
+      ],
+      "places": [
+        "Sinja",
+        "Lo Manthang"
+      ],
+      "period": "Medieval regional kingdoms"
+    },
+    "gorkha-unification": {
+      "kind": "Documented history",
+      "note": "State expansion is documented history. Its consequences and the meaning of unification are interpreted from different regional and community perspectives.",
+      "people": [
+        "Prithvi Narayan Shah"
+      ],
+      "places": [
+        "Gorkha",
+        "Kathmandu Valley"
+      ],
+      "period": "Eighteenth century"
+    },
+    "rana-democracy": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Rana prime ministers",
+        "Political movements"
+      ],
+      "places": [
+        "Kathmandu"
+      ],
+      "period": "1846–1951 Rana rule; later political transitions"
+    },
+    "peace-republic": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [
+        "Constituent Assembly",
+        "Nepali citizens"
+      ],
+      "places": [
+        "Nepal"
+      ],
+      "period": "2006 peace agreement · 2008 republic · 2015 constitution"
+    },
+    "towns-exchange": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "diplomatic-connections": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "swayambhu-stories": {
+      "kind": "Religious tradition",
+      "note": "Sacred narratives are presented as traditions. They are not archaeological proof of the events they describe.",
+      "people": [
+        "Manjushri"
+      ],
+      "places": [
+        "Swayambhu",
+        "Kathmandu Valley"
+      ],
+      "period": "A sacred account of the valley"
+    },
+    "shiva-vishnu": {
+      "kind": "Religious tradition",
+      "note": "Sacred narratives are presented as traditions. They are not archaeological proof of the events they describe.",
+      "people": [],
+      "places": []
+    },
+    "sita-mithila": {
+      "kind": "Religious tradition",
+      "note": "Sacred narratives are presented as traditions. They are not archaeological proof of the events they describe.",
+      "people": [
+        "Sita",
+        "Janaka",
+        "Rama"
+      ],
+      "places": [
+        "Janakpur",
+        "Mithila"
+      ],
+      "period": "An epic tradition with many retellings"
+    },
+    "compassion-protection": {
+      "kind": "Religious tradition",
+      "note": "Sacred narratives are presented as traditions. They are not archaeological proof of the events they describe.",
+      "people": [],
+      "places": []
+    },
+    "festival-city": {
+      "kind": "Living culture",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "languages-voices": {
+      "kind": "Living culture",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "craft-and-art": {
+      "kind": "Living culture",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "food-and-seasons": {
+      "kind": "Living culture",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "mountains-and-rain": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "rivers-connections": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "wild-nepal": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "heritage-care": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "coverage-regions": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "coverage-society": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "coverage-institutions": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-origins": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-kingdoms": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-state": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-democracy": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-republic": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "chronicle-today": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-land-water": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-nature-climate": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-work-food": {
+      "kind": "Landscape & heritage",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-people-culture": {
+      "kind": "Living culture",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-services-citizens": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    },
+    "focus-world-2026": {
+      "kind": "Documented history",
+      "note": "Sources support the background; interpretation and reflection invite you to examine what the evidence can establish.",
+      "people": [],
+      "places": []
+    }
+  },
+  "timeline": [
+    {
+      "year": "Third century BCE",
+      "title": "An inscription at Lumbini",
+      "text": "Ashoka’s pillar gives material evidence for an early pilgrimage.",
+      "source": "https://whc.unesco.org/en/list/666/",
+      "chapter": "atlas-evidence",
+      "eraId": "ancient"
+    },
+    {
+      "year": "Fifth century CE",
+      "title": "The valley speaks in stone",
+      "text": "Changu Narayan preserves one of the valley’s early inscriptions.",
+      "source": "https://whc.unesco.org/en/list/121/",
+      "chapter": "history-02",
+      "eraId": "ancient"
+    },
+    {
+      "year": "12th–14th centuries",
+      "title": "A western capital at Sinja",
+      "text": "Palaces, temples and water pipes reveal the Khasa settlement.",
+      "source": "https://whc.unesco.org/en/tentativelists/5263/",
+      "chapter": "atlas-west",
+      "eraId": "medieval"
+    },
+    {
+      "year": "15th century",
+      "title": "A walled city in Mustang",
+      "text": "Lo Manthang develops along a trans-Himalayan trade corridor.",
+      "source": "https://whc.unesco.org/en/tentativelists/5256/",
+      "chapter": "atlas-routes",
+      "eraId": "medieval"
+    },
+    {
+      "year": "18th century",
+      "title": "Nuwakot on the trade route",
+      "text": "A fortified palace connects the valley’s architecture with state expansion.",
+      "source": "https://whc.unesco.org/en/tentativelists/5260/",
+      "chapter": "atlas-forts",
+      "eraId": "unification"
+    },
+    {
+      "year": "1816",
+      "title": "Formal ties with Britain",
+      "text": "The Sugauli settlement provides for diplomatic representation.",
+      "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "unification"
+    },
+    {
+      "year": "1934",
+      "title": "A legation in London",
+      "text": "Nepal establishes its first diplomatic mission overseas.",
+      "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "rana"
+    },
+    {
+      "year": "1955",
+      "title": "Nepal joins the United Nations",
+      "text": "Admission on 14 December is followed by a permanent mission in New York.",
+      "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "modern"
+    },
+    {
+      "year": "1979",
+      "title": "The valley joins the World Heritage List",
+      "text": "The valley’s seven monument zones are inscribed as one cultural property.",
+      "source": "https://whc.unesco.org/en/statesparties/np/",
+      "chapter": "atlas-heritage",
+      "eraId": "cross-era"
+    },
+    {
+      "year": "1990",
+      "title": "Multiparty politics restored",
+      "text": "The People’s Movement brings constitutional reform.",
+      "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+      "chapter": "history-10",
+      "eraId": "modern"
+    },
+    {
+      "year": "2006",
+      "title": "An agreement to end the conflict",
+      "text": "The government and CPN (Maoist) sign the Comprehensive Peace Agreement.",
+      "source": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+      "chapter": "atlas-transition",
+      "eraId": "modern"
+    },
+    {
+      "year": "2008",
+      "title": "The Assembly declares a republic",
+      "text": "The elected Constituent Assembly ends the monarchy at its first meeting.",
+      "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+      "chapter": "atlas-transition",
+      "eraId": "modern"
+    }
+  ],
+  "annotations": {
+    "lumbini": [
+      {
+        "title": "Temple enclosure",
+        "text": "The white enclosure is a visible building at the site. A photograph of its exterior cannot reveal all the archaeological layers beneath it.",
+        "rect": [
+          0.2,
+          0.12,
+          0.65,
+          0.4
+        ]
+      },
+      {
+        "title": "Pillar beside the temple",
+        "text": "Notice the tall stone pillar to the left. Read the lesson and its sources to understand why inscriptions matter; the wording cannot be read from this photograph.",
+        "rect": [
+          0.115,
+          0.31,
+          0.035,
+          0.17
+        ]
+      },
+      {
+        "title": "Pond and steps",
+        "text": "The foreground includes a pond and stepped edges. Compare the use of water and open space here with the courtyard in the Patan photograph.",
+        "rect": [
+          0.02,
+          0.55,
+          0.96,
+          0.41
+        ]
+      }
+    ],
+    "malla-cities": [
+      {
+        "title": "Tiered roofs",
+        "text": "The roofs on the left step outward in layers. Look at the relationship between roof, supporting timber and the open space around the building.",
+        "rect": [
+          0.06,
+          0.25,
+          0.14,
+          0.38
+        ]
+      },
+      {
+        "title": "Different architectural forms",
+        "text": "The taller structure right of centre has a different silhouette from the tiered roofs. A shared square can contain several architectural forms.",
+        "rect": [
+          0.63,
+          0.19,
+          0.15,
+          0.46
+        ]
+      },
+      {
+        "title": "A lived-in square",
+        "text": "People and open paving occupy the foreground. The monument is part of a city where people gather, move and carry out everyday activities.",
+        "rect": [
+          0.02,
+          0.65,
+          0.94,
+          0.3
+        ]
+      }
+    ]
+  },
+  "chapterLessons": {
+    "atlas-evidence": "reading-the-past",
+    "history-36": "reading-the-past",
+    "history-01": "lumbini",
+    "history-02": "licchavi-evidence",
+    "history-03": "malla-cities",
+    "dynasty-malla-patan": "malla-cities",
+    "dynasty-malla-bhaktapur": "malla-cities",
+    "atlas-west": "regional-kingdoms",
+    "atlas-routes": "regional-kingdoms",
+    "dynasty-khas-malla": "regional-kingdoms",
+    "history-04": "gorkha-unification",
+    "atlas-forts": "gorkha-unification",
+    "discovery-shah": "gorkha-unification",
+    "history-07": "rana-democracy",
+    "history-08": "rana-democracy",
+    "history-09": "rana-democracy",
+    "history-10": "rana-democracy",
+    "history-11": "peace-republic",
+    "history-12": "peace-republic",
+    "atlas-transition": "peace-republic",
+    "atlas-settlements": "towns-exchange",
+    "atlas-diplomacy": "diplomatic-connections",
+    "history-15": "diplomatic-connections",
+    "mythology-stories": "swayambhu-stories",
+    "mythology-gods": "shiva-vishnu",
+    "history-22": "sita-mithila",
+    "mythology-goddesses": "compassion-protection",
+    "mythology-living": "festival-city",
+    "history-45": "festival-city",
+    "history-17": "languages-voices",
+    "history-31": "languages-voices",
+    "discovery-culture": "craft-and-art",
+    "explore-table": "food-and-seasons",
+    "explore-science": "mountains-and-rain",
+    "discovery-land": "mountains-and-rain",
+    "explore-waters": "rivers-connections",
+    "explore-wild": "wild-nepal",
+    "history-18": "wild-nepal",
+    "history-34": "heritage-care",
+    "atlas-heritage": "heritage-care",
+    "coverage-early-terai": "coverage-regions",
+    "coverage-mithila": "coverage-regions",
+    "coverage-east": "coverage-regions",
+    "coverage-farwest": "coverage-regions",
+    "coverage-himalayan": "coverage-regions",
+    "coverage-labour": "coverage-society",
+    "coverage-rights": "coverage-society",
+    "coverage-representation": "coverage-society",
+    "coverage-education": "coverage-institutions",
+    "coverage-economy": "coverage-institutions",
+    "coverage-transport": "coverage-institutions",
+    "coverage-peace-federalism": "coverage-institutions",
+    "chronicle-origins": "chronicle-origins",
+    "chronicle-kingdoms": "chronicle-kingdoms",
+    "chronicle-state": "chronicle-state",
+    "chronicle-democracy": "chronicle-democracy",
+    "chronicle-republic": "chronicle-republic",
+    "chronicle-today": "chronicle-today",
+    "focus-regions": "focus-land-water",
+    "focus-water": "focus-land-water",
+    "focus-wildlife": "focus-nature-climate",
+    "focus-environment": "focus-nature-climate",
+    "focus-farms": "focus-work-food",
+    "focus-economy": "focus-work-food",
+    "focus-communities": "focus-people-culture",
+    "focus-arts": "focus-people-culture",
+    "focus-services": "focus-services-citizens",
+    "focus-citizenship": "focus-services-citizens",
+    "focus-sport": "focus-world-2026",
+    "focus-2026": "focus-world-2026",
+    "dynasty-gopala": "reading-the-past",
+    "dynasty-mahispala": "reading-the-past",
+    "dynasty-kirat": "reading-the-past",
+    "history-20": "reading-the-past",
+    "history-40": "reading-the-past",
+    "history-42": "reading-the-past",
+    "trail-early": "reading-the-past",
+    "discovery-early": "licchavi-evidence",
+    "dynasty-thakuri": "licchavi-evidence",
+    "dynasty-malla-kathmandu": "malla-cities",
+    "discovery-malla": "malla-cities",
+    "trail-kingdoms": "malla-cities",
+    "dynasty-karnata": "regional-kingdoms",
+    "history-05": "gorkha-unification",
+    "history-06": "gorkha-unification",
+    "history-27": "gorkha-unification",
+    "dynasty-shah-monarchy": "rana-democracy",
+    "history-19": "rana-democracy",
+    "history-23": "rana-democracy",
+    "discovery-rana": "rana-democracy",
+    "discovery-monarchy": "rana-democracy",
+    "discovery-democracy": "rana-democracy",
+    "trail-royal": "rana-democracy",
+    "history-13": "peace-republic",
+    "history-14": "peace-republic",
+    "history-25": "peace-republic",
+    "history-29": "peace-republic",
+    "history-35": "peace-republic",
+    "history-43": "peace-republic",
+    "discovery-peace": "peace-republic",
+    "discovery-republic": "peace-republic",
+    "trail-republic": "peace-republic",
+    "history-16": "diplomatic-connections",
+    "history-30": "diplomatic-connections",
+    "history-21": "languages-voices",
+    "history-41": "languages-voices",
+    "history": "reading-the-past",
+    "geography": "mountains-and-rain",
+    "culture": "craft-and-art",
+    "science": "mountains-and-rain",
+    "traditions": "festival-city",
+    "nature": "wild-nepal",
+    "languages": "languages-voices",
+    "arts": "craft-and-art",
+    "food": "food-and-seasons",
+    "civics": "peace-republic",
+    "people": "rana-democracy"
+  }
+}

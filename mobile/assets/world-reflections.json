@@ -1,0 +1,3745 @@
+{
+  "title": "Questions About This World",
+  "sourceFile": "questions_about_this_world.pdf",
+  "sourceSha256": "4b1e966c32590b4ca100fdde94d0bce4e6e2d5c64600eb869b66a8d86c8bcb75",
+  "sourcePages": 27,
+  "answerKeyProvided": false,
+  "note": "Open questions for reflection. Premises may be debated; these prompts are not established facts or scored quiz items.",
+  "topics": [
+    {
+      "id": "world-topic-01",
+      "number": 1,
+      "title": "Existence & Cosmology",
+      "image": "/media/photos/world-topic-01.png",
+      "prompts": [
+        {
+          "id": "world-reflect-01-01",
+          "prompt": "Why is there something rather than nothing?",
+          "sourceNumber": 1,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-02",
+          "prompt": "Did time have a beginning, or has it always existed?",
+          "sourceNumber": 2,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-03",
+          "prompt": "Is the universe finite or infinite in size?",
+          "sourceNumber": 3,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-04",
+          "prompt": "What lies beyond the observable universe?",
+          "sourceNumber": 4,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-05",
+          "prompt": "Could there be other universes with different physical laws?",
+          "sourceNumber": 5,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-06",
+          "prompt": "Is our universe a simulation, and could we ever know?",
+          "sourceNumber": 6,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-07",
+          "prompt": "What existed, if anything, 'before' the Big Bang?",
+          "sourceNumber": 7,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-08",
+          "prompt": "Will the universe end, and if so, how?",
+          "sourceNumber": 8,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-09",
+          "prompt": "Is space something real, or just a relationship between objects?",
+          "sourceNumber": 9,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-10",
+          "prompt": "Why do the constants of physics have the exact values they do?",
+          "sourceNumber": 10,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-11",
+          "prompt": "Could there be more than three spatial dimensions we simply cannot perceive?",
+          "sourceNumber": 11,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-12",
+          "prompt": "Is the multiverse a scientific idea or a philosophical one?",
+          "sourceNumber": 12,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-13",
+          "prompt": "What is 'nothing,' and can it truly exist?",
+          "sourceNumber": 13,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-14",
+          "prompt": "Does the universe have a purpose, or is that a human projection?",
+          "sourceNumber": 14,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-15",
+          "prompt": "Are the laws of physics the same everywhere in the universe?",
+          "sourceNumber": 15,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-16",
+          "prompt": "Could the universe be cyclical, expanding and collapsing forever?",
+          "sourceNumber": 16,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-17",
+          "prompt": "Is mathematics discovered or invented, and what does that say about reality?",
+          "sourceNumber": 17,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-18",
+          "prompt": "What would it mean for the universe to be infinite in time but finite in space?",
+          "sourceNumber": 18,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-19",
+          "prompt": "Is dark matter a substance, or a sign we're missing a deeper theory?",
+          "sourceNumber": 19,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-20",
+          "prompt": "What is dark energy actually doing to the fabric of space?",
+          "sourceNumber": 20,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-21",
+          "prompt": "Could black holes be gateways to other regions of spacetime?",
+          "sourceNumber": 21,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-22",
+          "prompt": "Is the arrow of time fundamental, or does it emerge from probability?",
+          "sourceNumber": 22,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-23",
+          "prompt": "Why does the universe appear so finely tuned for life?",
+          "sourceNumber": 23,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-24",
+          "prompt": "Could there be a 'theory of everything' that unifies all physical laws?",
+          "sourceNumber": 24,
+          "sourcePage": 3,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-01-25",
+          "prompt": "What would it mean for reality if the universe truly is infinite?",
+          "sourceNumber": 25,
+          "sourcePage": 3,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-02",
+      "number": 2,
+      "title": "Physics & the Fabric of Reality",
+      "image": "/media/photos/world-topic-02.png",
+      "prompts": [
+        {
+          "id": "world-reflect-02-01",
+          "prompt": "Why does quantum mechanics behave so differently from the physics of everyday life?",
+          "sourceNumber": 1,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-02",
+          "prompt": "What does it really mean for a particle to be in two places at once?",
+          "sourceNumber": 2,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-03",
+          "prompt": "Does observation actually change reality, or just our knowledge of it?",
+          "sourceNumber": 3,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-04",
+          "prompt": "Is there a smallest possible unit of space or time?",
+          "sourceNumber": 4,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-05",
+          "prompt": "What is gravity at its most fundamental level?",
+          "sourceNumber": 5,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-06",
+          "prompt": "Could faster-than-light travel ever be physically possible?",
+          "sourceNumber": 6,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-07",
+          "prompt": "What happens to information that falls into a black hole?",
+          "sourceNumber": 7,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-08",
+          "prompt": "Is randomness in quantum physics truly random, or just unpredictable to us?",
+          "sourceNumber": 8,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-09",
+          "prompt": "Could wormholes exist, and could anything survive passing through one?",
+          "sourceNumber": 9,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-10",
+          "prompt": "What is the relationship between energy and matter at the deepest level?",
+          "sourceNumber": 10,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-11",
+          "prompt": "Why does entropy always increase, and what does that mean for the universe's fate?",
+          "sourceNumber": 11,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-12",
+          "prompt": "Could there be a limit to how small we can ever measure something?",
+          "sourceNumber": 12,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-13",
+          "prompt": "What is the nature of time at the quantum scale?",
+          "sourceNumber": 13,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-14",
+          "prompt": "Is reality fundamentally made of particles, fields, or something else entirely?",
+          "sourceNumber": 14,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-15",
+          "prompt": "Could quantum entanglement ever be used to send information instantly?",
+          "sourceNumber": 15,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-16",
+          "prompt": "What would unifying gravity and quantum mechanics actually change about our worldview?",
+          "sourceNumber": 16,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-17",
+          "prompt": "Is the speed of light truly an absolute limit, or a limit of our current understanding?",
+          "sourceNumber": 17,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-18",
+          "prompt": "Why does antimatter exist so much less abundantly than matter?",
+          "sourceNumber": 18,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-19",
+          "prompt": "What role does the observer play in determining physical outcomes?",
+          "sourceNumber": 19,
+          "sourcePage": 4,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-02-20",
+          "prompt": "Could the fundamental constants of the universe change over time?",
+          "sourceNumber": 20,
+          "sourcePage": 4,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-03",
+      "number": 3,
+      "title": "Earth & the Natural World",
+      "image": "/media/photos/world-topic-03.png",
+      "prompts": [
+        {
+          "id": "world-reflect-03-01",
+          "prompt": "How many species share this planet with us, and how many remain undiscovered?",
+          "sourceNumber": 1,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-02",
+          "prompt": "What would happen to Earth's ecosystems without a single keystone species?",
+          "sourceNumber": 2,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-03",
+          "prompt": "How much of the deep ocean remains truly unexplored?",
+          "sourceNumber": 3,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-04",
+          "prompt": "Could Earth naturally recover from a sixth mass extinction?",
+          "sourceNumber": 4,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-05",
+          "prompt": "What is really happening beneath Earth's crust that we still don't understand?",
+          "sourceNumber": 5,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-06",
+          "prompt": "How do migratory animals navigate thousands of miles with such precision?",
+          "sourceNumber": 6,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-07",
+          "prompt": "Could ecosystems adapt fast enough to survive rapid climate change?",
+          "sourceNumber": 7,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-08",
+          "prompt": "What role do fungi play in the health of the planet's ecosystems?",
+          "sourceNumber": 8,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-09",
+          "prompt": "How interconnected is all life on Earth, really?",
+          "sourceNumber": 9,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-10",
+          "prompt": "What secrets do ancient ice cores still hold about our planet's past?",
+          "sourceNumber": 10,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-11",
+          "prompt": "Could a natural disaster ever threaten the survival of an entire continent's ecosystem?",
+          "sourceNumber": 11,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-12",
+          "prompt": "How much does the ocean actually regulate global climate?",
+          "sourceNumber": 12,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-13",
+          "prompt": "What would Earth look like if humans had never evolved?",
+          "sourceNumber": 13,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-14",
+          "prompt": "How resilient is the Amazon rainforest to continued deforestation?",
+          "sourceNumber": 14,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-15",
+          "prompt": "What is the true scale of biodiversity loss happening right now?",
+          "sourceNumber": 15,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-16",
+          "prompt": "Could reintroducing extinct species ever meaningfully restore an ecosystem?",
+          "sourceNumber": 16,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-17",
+          "prompt": "How do coral reefs support such a disproportionate share of marine life?",
+          "sourceNumber": 17,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-18",
+          "prompt": "What natural processes on Earth still can't be fully explained by science?",
+          "sourceNumber": 18,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-19",
+          "prompt": "How do volcanic eruptions shape long-term climate patterns?",
+          "sourceNumber": 19,
+          "sourcePage": 5,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-03-20",
+          "prompt": "Could the planet's magnetic field ever flip, and what would that mean for life?",
+          "sourceNumber": 20,
+          "sourcePage": 5,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-04",
+      "number": 4,
+      "title": "Evolution & Life",
+      "image": "/media/photos/world-topic-04.png",
+      "prompts": [
+        {
+          "id": "world-reflect-04-01",
+          "prompt": "How did life first emerge from non-living matter?",
+          "sourceNumber": 1,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-02",
+          "prompt": "Is evolution still actively shaping the human species today?",
+          "sourceNumber": 2,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-03",
+          "prompt": "Could intelligence have evolved along a completely different path on another planet?",
+          "sourceNumber": 3,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-04",
+          "prompt": "What defines the boundary between living and non-living matter?",
+          "sourceNumber": 4,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-05",
+          "prompt": "Why did complex multicellular life take billions of years to appear?",
+          "sourceNumber": 5,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-06",
+          "prompt": "Could humans have evolved differently if a single historical event had gone another way?",
+          "sourceNumber": 6,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-07",
+          "prompt": "What advantage does sexual reproduction offer that outweighs its costs?",
+          "sourceNumber": 7,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-08",
+          "prompt": "Is there a common thread connecting all life on Earth back to a single origin?",
+          "sourceNumber": 8,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-09",
+          "prompt": "Could life exist based on chemistry other than carbon?",
+          "sourceNumber": 9,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-10",
+          "prompt": "Why do some species evolve rapidly while others remain unchanged for millions of years?",
+          "sourceNumber": 10,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-11",
+          "prompt": "What role does chance versus necessity play in the direction evolution takes?",
+          "sourceNumber": 11,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-12",
+          "prompt": "Could artificial selection eventually replace natural selection in shaping species?",
+          "sourceNumber": 12,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-13",
+          "prompt": "How much of human behavior is a direct product of evolutionary pressures?",
+          "sourceNumber": 13,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-14",
+          "prompt": "What would 'convergent evolution' on another planet look like?",
+          "sourceNumber": 14,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-15",
+          "prompt": "Is death an evolutionary necessity, or could some organisms be biologically immortal?",
+          "sourceNumber": 15,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-16",
+          "prompt": "How did cooperation evolve if natural selection rewards self-interest?",
+          "sourceNumber": 16,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-17",
+          "prompt": "Could a virus ever push a species to extinction outright?",
+          "sourceNumber": 17,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-18",
+          "prompt": "What separates instinct from learned behavior in animals?",
+          "sourceNumber": 18,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-19",
+          "prompt": "How do symbiotic relationships shape the evolution of the species involved?",
+          "sourceNumber": 19,
+          "sourcePage": 6,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-04-20",
+          "prompt": "Could humans still be evolving toward a meaningfully different future form?",
+          "sourceNumber": 20,
+          "sourcePage": 6,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-05",
+      "number": 5,
+      "title": "The Human Mind & Consciousness",
+      "image": "/media/photos/world-topic-05.png",
+      "prompts": [
+        {
+          "id": "world-reflect-05-01",
+          "prompt": "What is consciousness, and can it be fully explained by physical processes?",
+          "sourceNumber": 1,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-02",
+          "prompt": "Why does subjective experience exist at all rather than just physical reaction?",
+          "sourceNumber": 2,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-03",
+          "prompt": "Do animals experience consciousness the way humans do?",
+          "sourceNumber": 3,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-04",
+          "prompt": "Could consciousness exist without a physical brain?",
+          "sourceNumber": 4,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-05",
+          "prompt": "Is the self a stable, continuous thing, or a constantly shifting construction?",
+          "sourceNumber": 5,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-06",
+          "prompt": "What happens to consciousness during dreamless sleep?",
+          "sourceNumber": 6,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-07",
+          "prompt": "Why do humans dream, and what purpose might it serve?",
+          "sourceNumber": 7,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-08",
+          "prompt": "Could two people ever truly know they experience colors the same way?",
+          "sourceNumber": 8,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-09",
+          "prompt": "Is free will real, or a convincing illusion created by the brain?",
+          "sourceNumber": 9,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-10",
+          "prompt": "What causes the feeling of 'me' behind our thoughts and perceptions?",
+          "sourceNumber": 10,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-11",
+          "prompt": "How much of decision-making happens before we're consciously aware of it?",
+          "sourceNumber": 11,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-12",
+          "prompt": "Could machines ever have genuine subjective experience?",
+          "sourceNumber": 12,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-13",
+          "prompt": "Why does the brain create a single unified experience from so many separate processes?",
+          "sourceNumber": 13,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-14",
+          "prompt": "What is memory, really, and how reliable is it?",
+          "sourceNumber": 14,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-15",
+          "prompt": "Could altered states of consciousness reveal something true about reality?",
+          "sourceNumber": 15,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-16",
+          "prompt": "Is intelligence separate from consciousness, or do they always come together?",
+          "sourceNumber": 16,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-17",
+          "prompt": "What explains the placebo effect at a neurological level?",
+          "sourceNumber": 17,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-18",
+          "prompt": "How much of personality is fixed at birth versus shaped by experience?",
+          "sourceNumber": 18,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-19",
+          "prompt": "Could consciousness be a spectrum rather than an on/off switch?",
+          "sourceNumber": 19,
+          "sourcePage": 7,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-05-20",
+          "prompt": "Why do humans seem uniquely capable of reflecting on their own thoughts?",
+          "sourceNumber": 20,
+          "sourcePage": 7,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-06",
+      "number": 6,
+      "title": "Emotions & Relationships",
+      "image": "/media/photos/world-topic-06.png",
+      "prompts": [
+        {
+          "id": "world-reflect-06-01",
+          "prompt": "Why do humans form such strong emotional attachments to other people?",
+          "sourceNumber": 1,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-02",
+          "prompt": "Is love best understood as a biological drive, a choice, or both?",
+          "sourceNumber": 2,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-03",
+          "prompt": "Why do humans feel empathy, and how far does it naturally extend?",
+          "sourceNumber": 3,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-04",
+          "prompt": "What makes some relationships resilient and others fragile under stress?",
+          "sourceNumber": 4,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-05",
+          "prompt": "Do all cultures experience and express emotions in the same way?",
+          "sourceNumber": 5,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-06",
+          "prompt": "Why does loneliness feel physically painful?",
+          "sourceNumber": 6,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-07",
+          "prompt": "What role does vulnerability play in building deep trust between people?",
+          "sourceNumber": 7,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-08",
+          "prompt": "Why do humans seek approval from others so persistently?",
+          "sourceNumber": 8,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-09",
+          "prompt": "Is jealousy a universal emotion, or shaped entirely by culture?",
+          "sourceNumber": 9,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-10",
+          "prompt": "What makes forgiveness possible after deep betrayal?",
+          "sourceNumber": 10,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-11",
+          "prompt": "Why do shared experiences bond people more than shared beliefs?",
+          "sourceNumber": 11,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-12",
+          "prompt": "How much of attraction is biological versus psychological?",
+          "sourceNumber": 12,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-13",
+          "prompt": "What explains the comfort of nostalgia for a past that wasn't perfect?",
+          "sourceNumber": 13,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-14",
+          "prompt": "Why do humans grieve, and does grief serve any evolutionary purpose?",
+          "sourceNumber": 14,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-15",
+          "prompt": "Can genuine friendship exist without any self-interest at all?",
+          "sourceNumber": 15,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-16",
+          "prompt": "Why does laughter strengthen social bonds so effectively?",
+          "sourceNumber": 16,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-17",
+          "prompt": "What makes some people more resilient to emotional pain than others?",
+          "sourceNumber": 17,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-18",
+          "prompt": "Is compassion something that can be taught, or only cultivated?",
+          "sourceNumber": 18,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-19",
+          "prompt": "Why do first impressions have such a lasting effect on relationships?",
+          "sourceNumber": 19,
+          "sourcePage": 8,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-06-20",
+          "prompt": "What separates healthy attachment from dependency in relationships?",
+          "sourceNumber": 20,
+          "sourcePage": 8,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-07",
+      "number": 7,
+      "title": "Society & Civilization",
+      "image": "/media/photos/world-topic-07.png",
+      "prompts": [
+        {
+          "id": "world-reflect-07-01",
+          "prompt": "Why do some civilizations collapse while others endure for millennia?",
+          "sourceNumber": 1,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-02",
+          "prompt": "What conditions allow a society to remain stable over long periods of time?",
+          "sourceNumber": 2,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-03",
+          "prompt": "Is inequality an unavoidable feature of complex societies?",
+          "sourceNumber": 3,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-04",
+          "prompt": "Why do humans organize themselves into hierarchies so readily?",
+          "sourceNumber": 4,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-05",
+          "prompt": "Could a truly classless society ever function at scale?",
+          "sourceNumber": 5,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-06",
+          "prompt": "What role does shared myth or narrative play in holding societies together?",
+          "sourceNumber": 6,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-07",
+          "prompt": "Why do social norms change faster in some societies than others?",
+          "sourceNumber": 7,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-08",
+          "prompt": "Could a global, borderless culture ever realistically emerge?",
+          "sourceNumber": 8,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-09",
+          "prompt": "What makes a society resilient to sudden economic or political shocks?",
+          "sourceNumber": 9,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-10",
+          "prompt": "Why do cities keep growing even as their costs of living rise?",
+          "sourceNumber": 10,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-11",
+          "prompt": "How much does geography shape the destiny of a civilization?",
+          "sourceNumber": 11,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-12",
+          "prompt": "What causes trust between strangers to break down in large societies?",
+          "sourceNumber": 12,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-13",
+          "prompt": "Could a society ever be organized without money as we know it?",
+          "sourceNumber": 13,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-14",
+          "prompt": "Why do revolutions so often fail to achieve their original goals?",
+          "sourceNumber": 14,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-15",
+          "prompt": "What role does infrastructure play in the rise or fall of a civilization?",
+          "sourceNumber": 15,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-16",
+          "prompt": "How do societies decide which traditions to keep and which to abandon?",
+          "sourceNumber": 16,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-17",
+          "prompt": "Could isolated societies still exist untouched by global civilization?",
+          "sourceNumber": 17,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-18",
+          "prompt": "What makes some institutions endure for centuries while others collapse quickly?",
+          "sourceNumber": 18,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-19",
+          "prompt": "Why does social trust vary so widely between different countries?",
+          "sourceNumber": 19,
+          "sourcePage": 9,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-07-20",
+          "prompt": "Could humanity ever agree on a single shared set of values?",
+          "sourceNumber": 20,
+          "sourcePage": 9,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-08",
+      "number": 8,
+      "title": "History & Memory",
+      "image": "/media/photos/world-topic-08.png",
+      "prompts": [
+        {
+          "id": "world-reflect-08-01",
+          "prompt": "How much of recorded history is shaped by who happened to write it down?",
+          "sourceNumber": 1,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-02",
+          "prompt": "Why do civilizations often repeat the same historical mistakes?",
+          "sourceNumber": 2,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-03",
+          "prompt": "What ancient knowledge has been permanently lost to time?",
+          "sourceNumber": 3,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-04",
+          "prompt": "How different would the modern world be if a single historical event had gone differently?",
+          "sourceNumber": 4,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-05",
+          "prompt": "Why do some historical figures become mythologized while others are forgotten?",
+          "sourceNumber": 5,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-06",
+          "prompt": "What can ruins and artifacts tell us that written records cannot?",
+          "sourceNumber": 6,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-07",
+          "prompt": "How reliable is oral history compared to written history?",
+          "sourceNumber": 7,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-08",
+          "prompt": "Why do nations construct different narratives about the same historical events?",
+          "sourceNumber": 8,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-09",
+          "prompt": "What forgotten civilizations might still be waiting to be discovered?",
+          "sourceNumber": 9,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-10",
+          "prompt": "How much of ancient technology still isn't fully understood today?",
+          "sourceNumber": 10,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-11",
+          "prompt": "Why does history tend to be written by the victors?",
+          "sourceNumber": 11,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-12",
+          "prompt": "Could a lost language ever be fully reconstructed from fragments?",
+          "sourceNumber": 12,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-13",
+          "prompt": "What historical turning points are underappreciated compared to their true impact?",
+          "sourceNumber": 13,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-14",
+          "prompt": "How does collective memory shape a nation's identity over generations?",
+          "sourceNumber": 14,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-15",
+          "prompt": "Why do some empires leave lasting cultural influence long after they fall?",
+          "sourceNumber": 15,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-16",
+          "prompt": "What can pandemics throughout history teach us about resilience?",
+          "sourceNumber": 16,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-17",
+          "prompt": "How much of history is driven by individuals versus larger impersonal forces?",
+          "sourceNumber": 17,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-18",
+          "prompt": "Why do societies sometimes deliberately erase parts of their own past?",
+          "sourceNumber": 18,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-19",
+          "prompt": "What everyday aspects of ancient life are hardest for us to reconstruct?",
+          "sourceNumber": 19,
+          "sourcePage": 10,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-08-20",
+          "prompt": "Could historical patterns actually help predict future events?",
+          "sourceNumber": 20,
+          "sourcePage": 10,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-09",
+      "number": 9,
+      "title": "Politics & Power",
+      "image": "/media/photos/world-topic-09.png",
+      "prompts": [
+        {
+          "id": "world-reflect-09-01",
+          "prompt": "What makes a system of government legitimate in the eyes of its people?",
+          "sourceNumber": 1,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-02",
+          "prompt": "Why does power tend to corrupt even well-intentioned leaders?",
+          "sourceNumber": 2,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-03",
+          "prompt": "Is democracy the best system of government, or simply the least flawed one?",
+          "sourceNumber": 3,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-04",
+          "prompt": "What conditions allow authoritarianism to take hold in a free society?",
+          "sourceNumber": 4,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-05",
+          "prompt": "Why do political movements often shift over time from their founding ideals?",
+          "sourceNumber": 5,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-06",
+          "prompt": "Could global cooperation ever override national self-interest on major issues?",
+          "sourceNumber": 6,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-07",
+          "prompt": "What role should experts play in decisions meant to represent the public will?",
+          "sourceNumber": 7,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-08",
+          "prompt": "Why do so many revolutions replace one form of oppression with another?",
+          "sourceNumber": 8,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-09",
+          "prompt": "Is a truly neutral, unbiased media possible in a democracy?",
+          "sourceNumber": 9,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-10",
+          "prompt": "What separates persuasion from manipulation in political discourse?",
+          "sourceNumber": 10,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-11",
+          "prompt": "Why do political identities become so deeply tied to personal identity?",
+          "sourceNumber": 11,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-12",
+          "prompt": "Could term limits meaningfully reduce the corrupting effects of long-held power?",
+          "sourceNumber": 12,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-13",
+          "prompt": "What makes a political compromise different from a betrayal of principle?",
+          "sourceNumber": 13,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-14",
+          "prompt": "Why does polarization increase even as people gain access to more information?",
+          "sourceNumber": 14,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-15",
+          "prompt": "Could a system of government be designed to resist corruption structurally?",
+          "sourceNumber": 15,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-16",
+          "prompt": "What historical checks on power have proven most effective over time?",
+          "sourceNumber": 16,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-17",
+          "prompt": "Why do voters sometimes act against their own apparent self-interest?",
+          "sourceNumber": 17,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-18",
+          "prompt": "Is national sovereignty compatible with solving genuinely global problems?",
+          "sourceNumber": 18,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-19",
+          "prompt": "What makes some countries far more resistant to political instability than others?",
+          "sourceNumber": 19,
+          "sourcePage": 11,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-09-20",
+          "prompt": "Could direct democracy ever work at the scale of a modern nation?",
+          "sourceNumber": 20,
+          "sourcePage": 11,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-10",
+      "number": 10,
+      "title": "Economics & Wealth",
+      "image": "/media/photos/world-topic-10.png",
+      "prompts": [
+        {
+          "id": "world-reflect-10-01",
+          "prompt": "What truly defines a 'fair' distribution of wealth in a society?",
+          "sourceNumber": 1,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-02",
+          "prompt": "Why does economic inequality tend to widen over time without intervention?",
+          "sourceNumber": 2,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-03",
+          "prompt": "Is unlimited economic growth compatible with a finite planet?",
+          "sourceNumber": 3,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-04",
+          "prompt": "What gives money its value if it's no longer backed by anything physical?",
+          "sourceNumber": 4,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-05",
+          "prompt": "Could an economy function well without traditional employment as its center?",
+          "sourceNumber": 5,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-06",
+          "prompt": "Why do markets sometimes behave irrationally despite rational participants?",
+          "sourceNumber": 6,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-07",
+          "prompt": "What separates genuine value creation from wealth extraction?",
+          "sourceNumber": 7,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-08",
+          "prompt": "Could automation eventually make the concept of a 'job' obsolete?",
+          "sourceNumber": 8,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-09",
+          "prompt": "Why do some countries escape poverty quickly while others remain trapped in it?",
+          "sourceNumber": 9,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-10",
+          "prompt": "What role does trust play in the functioning of financial systems?",
+          "sourceNumber": 10,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-11",
+          "prompt": "Is a universal basic income a realistic solution to automation-driven unemployment?",
+          "sourceNumber": 11,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-12",
+          "prompt": "Why does consumer behavior often contradict people's stated values?",
+          "sourceNumber": 12,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-13",
+          "prompt": "What makes some economic bubbles obvious only in hindsight?",
+          "sourceNumber": 13,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-14",
+          "prompt": "Could a post-scarcity economy for basic needs ever actually be achieved?",
+          "sourceNumber": 14,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-15",
+          "prompt": "Why do wealthy nations still struggle with internal inequality?",
+          "sourceNumber": 15,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-16",
+          "prompt": "What is the true cost of goods and services once environmental impact is included?",
+          "sourceNumber": 16,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-17",
+          "prompt": "Could cryptocurrencies fundamentally change how value is stored and exchanged?",
+          "sourceNumber": 17,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-18",
+          "prompt": "Why does economic growth not always translate into greater wellbeing?",
+          "sourceNumber": 18,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-19",
+          "prompt": "What causes some industries to consolidate into just a few dominant players?",
+          "sourceNumber": 19,
+          "sourcePage": 12,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-10-20",
+          "prompt": "Is there a meaningful ceiling to how wealthy one individual should be?",
+          "sourceNumber": 20,
+          "sourcePage": 12,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-11",
+      "number": 11,
+      "title": "Ethics & Morality",
+      "image": "/media/photos/world-topic-11.png",
+      "prompts": [
+        {
+          "id": "world-reflect-11-01",
+          "prompt": "Is morality objective, or a product of culture and circumstance?",
+          "sourceNumber": 1,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-02",
+          "prompt": "Why do humans across cultures share so many moral intuitions?",
+          "sourceNumber": 2,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-03",
+          "prompt": "What makes an action right or wrong independent of its consequences?",
+          "sourceNumber": 3,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-04",
+          "prompt": "Could a purely rational being arrive at moral conclusions without emotion?",
+          "sourceNumber": 4,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-05",
+          "prompt": "Why do moral judgments often change so much across generations?",
+          "sourceNumber": 5,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-06",
+          "prompt": "Is it ever justifiable to sacrifice one life to save many others?",
+          "sourceNumber": 6,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-07",
+          "prompt": "What do we owe to future generations who cannot advocate for themselves?",
+          "sourceNumber": 7,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-08",
+          "prompt": "Could ethics ever be reduced to a precise, calculable science?",
+          "sourceNumber": 8,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-09",
+          "prompt": "Why does intention matter so much in how we judge an action morally?",
+          "sourceNumber": 9,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-10",
+          "prompt": "Is moral progress real, or just a shift in prevailing values?",
+          "sourceNumber": 10,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-11",
+          "prompt": "What responsibilities do the privileged have toward the less fortunate?",
+          "sourceNumber": 11,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-12",
+          "prompt": "Could artificial intelligence ever make genuinely moral decisions?",
+          "sourceNumber": 12,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-13",
+          "prompt": "Why do humans excuse in themselves what they condemn in others?",
+          "sourceNumber": 13,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-14",
+          "prompt": "What separates a moral dilemma from a simple difficult choice?",
+          "sourceNumber": 14,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-15",
+          "prompt": "Is honesty always the most ethical policy, even when it causes harm?",
+          "sourceNumber": 15,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-16",
+          "prompt": "What do we owe to non-human animals in our daily choices?",
+          "sourceNumber": 16,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-17",
+          "prompt": "Could a universal, culture-independent code of ethics ever be established?",
+          "sourceNumber": 17,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-18",
+          "prompt": "Why does moral outrage spread so much faster than moral praise?",
+          "sourceNumber": 18,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-19",
+          "prompt": "What makes forgiveness a moral act rather than simply a practical one?",
+          "sourceNumber": 19,
+          "sourcePage": 13,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-11-20",
+          "prompt": "Is it possible to live a fully ethical life within an unjust system?",
+          "sourceNumber": 20,
+          "sourcePage": 13,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-12",
+      "number": 12,
+      "title": "Religion & Spirituality",
+      "image": "/media/photos/world-topic-12.png",
+      "prompts": [
+        {
+          "id": "world-reflect-12-01",
+          "prompt": "Why has some form of religion appeared in nearly every human culture?",
+          "sourceNumber": 1,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-02",
+          "prompt": "What psychological needs does religious belief fulfill?",
+          "sourceNumber": 2,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-03",
+          "prompt": "Could spirituality exist meaningfully without any belief in the supernatural?",
+          "sourceNumber": 3,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-04",
+          "prompt": "Why do near-death experiences share such similar features across cultures?",
+          "sourceNumber": 4,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-05",
+          "prompt": "What role does ritual play in binding communities together?",
+          "sourceNumber": 5,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-06",
+          "prompt": "Is the search for meaning inherently a spiritual pursuit?",
+          "sourceNumber": 6,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-07",
+          "prompt": "Why do so many religious traditions converge on similar ethical principles?",
+          "sourceNumber": 7,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-08",
+          "prompt": "Could scientific explanation and religious meaning coexist without conflict?",
+          "sourceNumber": 8,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-09",
+          "prompt": "What explains the persistence of belief in an afterlife across history?",
+          "sourceNumber": 9,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-10",
+          "prompt": "Why do sacred texts continue to shape modern law and culture?",
+          "sourceNumber": 10,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-11",
+          "prompt": "Is faith fundamentally different from other forms of belief?",
+          "sourceNumber": 11,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-12",
+          "prompt": "What draws people back to religion during times of crisis?",
+          "sourceNumber": 12,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-13",
+          "prompt": "Could a completely secular society still meet the needs religion once served?",
+          "sourceNumber": 13,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-14",
+          "prompt": "Why do mystical experiences feel so universally meaningful to those who have them?",
+          "sourceNumber": 14,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-15",
+          "prompt": "What separates genuine spiritual insight from psychological projection?",
+          "sourceNumber": 15,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-16",
+          "prompt": "Why has organized religion historically both united and divided societies?",
+          "sourceNumber": 16,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-17",
+          "prompt": "Could new forms of collective meaning-making replace traditional religion?",
+          "sourceNumber": 17,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-18",
+          "prompt": "What is the relationship between awe and religious experience?",
+          "sourceNumber": 18,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-19",
+          "prompt": "Why do so many belief systems include a version of the golden rule?",
+          "sourceNumber": 19,
+          "sourcePage": 14,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-12-20",
+          "prompt": "Is the decline of religious affiliation in some societies changing how people find purpose?",
+          "sourceNumber": 20,
+          "sourcePage": 14,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-13",
+      "number": 13,
+      "title": "Science & Knowledge",
+      "image": "/media/photos/world-topic-13.png",
+      "prompts": [
+        {
+          "id": "world-reflect-13-01",
+          "prompt": "How much of what we currently believe as scientific fact will later be revised?",
+          "sourceNumber": 1,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-02",
+          "prompt": "What are the limits, if any, of what science can ultimately explain?",
+          "sourceNumber": 2,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-03",
+          "prompt": "Why does scientific progress sometimes require abandoning intuitive ideas?",
+          "sourceNumber": 3,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-04",
+          "prompt": "Could there be entire categories of questions science is simply unequipped to answer?",
+          "sourceNumber": 4,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-05",
+          "prompt": "What separates a good scientific theory from a merely plausible one?",
+          "sourceNumber": 5,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-06",
+          "prompt": "Why do paradigm shifts in science often meet fierce initial resistance?",
+          "sourceNumber": 6,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-07",
+          "prompt": "How much of scientific discovery depends on luck versus deliberate effort?",
+          "sourceNumber": 7,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-08",
+          "prompt": "Could there be undiscovered forces or particles still hiding from our instruments?",
+          "sourceNumber": 8,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-09",
+          "prompt": "What role does intuition play in scientific breakthroughs?",
+          "sourceNumber": 9,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-10",
+          "prompt": "Why is reproducibility such a persistent challenge across scientific fields?",
+          "sourceNumber": 10,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-11",
+          "prompt": "Could human cognitive limitations be blocking us from understanding certain truths?",
+          "sourceNumber": 11,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-12",
+          "prompt": "What makes some scientific fields advance faster than others?",
+          "sourceNumber": 12,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-13",
+          "prompt": "Is there a meaningful difference between correlation and causation that we consistently overlook?",
+          "sourceNumber": 13,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-14",
+          "prompt": "How do scientific instruments shape the very questions scientists ask?",
+          "sourceNumber": 14,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-15",
+          "prompt": "Could future technology reveal that some 'settled' science was fundamentally incomplete?",
+          "sourceNumber": 15,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-16",
+          "prompt": "What is the proper relationship between scientific expertise and public trust?",
+          "sourceNumber": 16,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-17",
+          "prompt": "Why does peer review sometimes fail to catch flawed research?",
+          "sourceNumber": 17,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-18",
+          "prompt": "How much of our knowledge rests on assumptions we rarely question?",
+          "sourceNumber": 18,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-19",
+          "prompt": "Could there be a fundamentally different way of doing science we haven't yet conceived?",
+          "sourceNumber": 19,
+          "sourcePage": 15,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-13-20",
+          "prompt": "What separates genuine expertise from confident-sounding misinformation?",
+          "sourceNumber": 20,
+          "sourcePage": 15,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-14",
+      "number": 14,
+      "title": "Technology & Innovation",
+      "image": "/media/photos/world-topic-14.png",
+      "prompts": [
+        {
+          "id": "world-reflect-14-01",
+          "prompt": "Is technological progress making humanity more connected or more isolated?",
+          "sourceNumber": 1,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-02",
+          "prompt": "What technologies from a century ago would seem unimaginable to us today?",
+          "sourceNumber": 2,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-03",
+          "prompt": "Could a single technological breakthrough radically reshape society within a decade?",
+          "sourceNumber": 3,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-04",
+          "prompt": "Why do some transformative technologies take decades to be widely adopted?",
+          "sourceNumber": 4,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-05",
+          "prompt": "What ethical boundaries should guide biotechnology's advancement?",
+          "sourceNumber": 5,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-06",
+          "prompt": "Could technology eventually eliminate most forms of physical human labor?",
+          "sourceNumber": 6,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-07",
+          "prompt": "Why does new technology so often outpace the regulations meant to govern it?",
+          "sourceNumber": 7,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-08",
+          "prompt": "What unintended consequences of past innovations still shape our lives today?",
+          "sourceNumber": 8,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-09",
+          "prompt": "Could renewable energy fully replace fossil fuels within our lifetime?",
+          "sourceNumber": 9,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-10",
+          "prompt": "What technological risks are we currently underestimating?",
+          "sourceNumber": 10,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-11",
+          "prompt": "How much should convenience be weighed against privacy in new technology?",
+          "sourceNumber": 11,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-12",
+          "prompt": "Could gene editing fundamentally change what it means to be human?",
+          "sourceNumber": 12,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-13",
+          "prompt": "What would a truly sustainable global technology infrastructure look like?",
+          "sourceNumber": 13,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-14",
+          "prompt": "Why do some societies adopt new technologies faster than others?",
+          "sourceNumber": 14,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-15",
+          "prompt": "Could technology ever fully solve problems that are fundamentally social, not technical?",
+          "sourceNumber": 15,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-16",
+          "prompt": "What does the history of past technological panics teach us about current ones?",
+          "sourceNumber": 16,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-17",
+          "prompt": "How might quantum computing change what problems are solvable at all?",
+          "sourceNumber": 17,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-18",
+          "prompt": "Could brain-computer interfaces change the boundary between human and machine?",
+          "sourceNumber": 18,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-19",
+          "prompt": "What responsibility do inventors bear for how their creations are eventually used?",
+          "sourceNumber": 19,
+          "sourcePage": 16,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-14-20",
+          "prompt": "Is there a technology whose invention we might one day deeply regret?",
+          "sourceNumber": 20,
+          "sourcePage": 16,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-15",
+      "number": 15,
+      "title": "Artificial Intelligence",
+      "image": "/media/photos/world-topic-15.png",
+      "prompts": [
+        {
+          "id": "world-reflect-15-01",
+          "prompt": "Could artificial intelligence ever achieve genuine understanding rather than simulation?",
+          "sourceNumber": 1,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-02",
+          "prompt": "What would it actually mean for a machine to be conscious?",
+          "sourceNumber": 2,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-03",
+          "prompt": "Should AI systems ever be granted rights or moral consideration?",
+          "sourceNumber": 3,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-04",
+          "prompt": "Could AI eventually make better moral decisions than humans in some situations?",
+          "sourceNumber": 4,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-05",
+          "prompt": "What is the real risk of AI systems pursuing goals misaligned with human values?",
+          "sourceNumber": 5,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-06",
+          "prompt": "Will AI make certain human skills obsolete, or simply change what skills matter?",
+          "sourceNumber": 6,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-07",
+          "prompt": "Could an AI system ever be creative in a way indistinguishable from a human artist?",
+          "sourceNumber": 7,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-08",
+          "prompt": "What would meaningful human oversight of powerful AI systems actually require?",
+          "sourceNumber": 8,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-09",
+          "prompt": "Is it possible to build AI that is both highly capable and fully controllable?",
+          "sourceNumber": 9,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-10",
+          "prompt": "Could AI-driven automation widen or narrow global economic inequality?",
+          "sourceNumber": 10,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-11",
+          "prompt": "What does it mean for an AI to 'know' something versus merely predict it?",
+          "sourceNumber": 11,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-12",
+          "prompt": "Should there be limits on how humanlike an AI is allowed to appear?",
+          "sourceNumber": 12,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-13",
+          "prompt": "Could AI systems develop goals of their own that weren't explicitly programmed?",
+          "sourceNumber": 13,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-14",
+          "prompt": "What role should AI play in high-stakes decisions like medicine or criminal justice?",
+          "sourceNumber": 14,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-15",
+          "prompt": "How do we meaningfully test whether an AI system is trustworthy?",
+          "sourceNumber": 15,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-16",
+          "prompt": "Could widespread AI companionship change how humans relate to each other?",
+          "sourceNumber": 16,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-17",
+          "prompt": "What responsibility do AI developers bear for the downstream effects of their systems?",
+          "sourceNumber": 17,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-18",
+          "prompt": "Is there a meaningful difference between intelligence and genuine wisdom in a machine?",
+          "sourceNumber": 18,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-19",
+          "prompt": "Could AI ever help us answer questions humans alone have failed to solve?",
+          "sourceNumber": 19,
+          "sourcePage": 17,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-15-20",
+          "prompt": "What would it take for humans to trust an AI's judgment over their own?",
+          "sourceNumber": 20,
+          "sourcePage": 17,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-16",
+      "number": 16,
+      "title": "The Future of Humanity",
+      "image": "/media/photos/world-topic-16.png",
+      "prompts": [
+        {
+          "id": "world-reflect-16-01",
+          "prompt": "Will humans become a genuinely multi-planetary species someday?",
+          "sourceNumber": 1,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-02",
+          "prompt": "What global challenges will define the next century more than any other?",
+          "sourceNumber": 2,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-03",
+          "prompt": "Could human lifespans be radically extended through future medicine?",
+          "sourceNumber": 3,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-04",
+          "prompt": "Will future generations judge some of today's norms the way we judge past injustices?",
+          "sourceNumber": 4,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-05",
+          "prompt": "What does meaningful progress look like once basic needs are met for everyone?",
+          "sourceNumber": 5,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-06",
+          "prompt": "Could humanity ever unify around a shared long-term vision for the future?",
+          "sourceNumber": 6,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-07",
+          "prompt": "What existential risks pose the greatest threat to civilization's survival?",
+          "sourceNumber": 7,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-08",
+          "prompt": "Will cultural diversity increase or decrease as the world becomes more connected?",
+          "sourceNumber": 8,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-09",
+          "prompt": "Could future humans meaningfully differ from us biologically as well as culturally?",
+          "sourceNumber": 9,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-10",
+          "prompt": "What forgotten or dismissed ideas today might prove essential in the future?",
+          "sourceNumber": 10,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-11",
+          "prompt": "Will space colonization change humanity's relationship with Earth itself?",
+          "sourceNumber": 11,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-12",
+          "prompt": "Could global institutions evolve to solve problems no single nation can solve alone?",
+          "sourceNumber": 12,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-13",
+          "prompt": "What does a genuinely sustainable civilization look like a thousand years from now?",
+          "sourceNumber": 13,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-14",
+          "prompt": "Will future technology change what it fundamentally means to be human?",
+          "sourceNumber": 14,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-15",
+          "prompt": "Could humanity avoid repeating its worst historical mistakes as it advances?",
+          "sourceNumber": 15,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-16",
+          "prompt": "What role will empathy and cooperation play in humanity's long-term survival?",
+          "sourceNumber": 16,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-17",
+          "prompt": "Will future societies value privacy the same way we do today?",
+          "sourceNumber": 17,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-18",
+          "prompt": "Could a shared global crisis be the only thing that truly unites humanity?",
+          "sourceNumber": 18,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-19",
+          "prompt": "What legacy will this century leave for those living a thousand years from now?",
+          "sourceNumber": 19,
+          "sourcePage": 18,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-16-20",
+          "prompt": "Will curiosity remain the driving force behind human progress indefinitely?",
+          "sourceNumber": 20,
+          "sourcePage": 18,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-17",
+      "number": 17,
+      "title": "Space Exploration",
+      "image": "/media/photos/world-topic-17.png",
+      "prompts": [
+        {
+          "id": "world-reflect-17-01",
+          "prompt": "Could humans establish a permanently self-sufficient colony on Mars?",
+          "sourceNumber": 1,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-02",
+          "prompt": "What is the greatest technical barrier to deep space travel?",
+          "sourceNumber": 2,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-03",
+          "prompt": "Could we detect signs of life on another planet within our lifetime?",
+          "sourceNumber": 3,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-04",
+          "prompt": "Why haven't we found definitive evidence of extraterrestrial civilizations yet?",
+          "sourceNumber": 4,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-05",
+          "prompt": "What would first contact with intelligent alien life actually mean for humanity?",
+          "sourceNumber": 5,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-06",
+          "prompt": "Could asteroid mining become economically viable within the coming decades?",
+          "sourceNumber": 6,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-07",
+          "prompt": "What unknown dangers might long-duration spaceflight pose to the human body?",
+          "sourceNumber": 7,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-08",
+          "prompt": "Could interstellar travel ever become achievable within a human lifetime?",
+          "sourceNumber": 8,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-09",
+          "prompt": "What would it take to terraform a planet like Mars into a habitable world?",
+          "sourceNumber": 9,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-10",
+          "prompt": "How likely is it that microbial life exists elsewhere in our own solar system?",
+          "sourceNumber": 10,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-11",
+          "prompt": "Could space-based solar power ever meaningfully supply Earth's energy needs?",
+          "sourceNumber": 11,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-12",
+          "prompt": "What ethical questions arise from potentially disturbing life on another world?",
+          "sourceNumber": 12,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-13",
+          "prompt": "Why does the search for extraterrestrial intelligence continue despite decades of silence?",
+          "sourceNumber": 13,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-14",
+          "prompt": "Could private companies eventually surpass governments in space exploration?",
+          "sourceNumber": 14,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-15",
+          "prompt": "What would a truly international, cooperative mission to another planet look like?",
+          "sourceNumber": 15,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-16",
+          "prompt": "How much does gravity shape what kind of life could exist on other worlds?",
+          "sourceNumber": 16,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-17",
+          "prompt": "Could black holes ever be studied up close without catastrophic risk?",
+          "sourceNumber": 17,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-18",
+          "prompt": "What role will robotic exploration play compared to human spaceflight going forward?",
+          "sourceNumber": 18,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-19",
+          "prompt": "Could space debris eventually make low Earth orbit too dangerous to use?",
+          "sourceNumber": 19,
+          "sourcePage": 19,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-17-20",
+          "prompt": "What psychological challenges would a multi-year mission to Mars actually pose?",
+          "sourceNumber": 20,
+          "sourcePage": 19,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-18",
+      "number": 18,
+      "title": "Death & Mortality",
+      "image": "/media/photos/world-topic-18.png",
+      "prompts": [
+        {
+          "id": "world-reflect-18-01",
+          "prompt": "Why does the fear of death appear to be a near-universal human trait?",
+          "sourceNumber": 1,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-02",
+          "prompt": "What would it mean for society if radical life extension became widely available?",
+          "sourceNumber": 2,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-03",
+          "prompt": "Is mortality what gives human life much of its meaning?",
+          "sourceNumber": 3,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-04",
+          "prompt": "How do different cultures make peace with the inevitability of death?",
+          "sourceNumber": 4,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-05",
+          "prompt": "What actually happens to consciousness at the moment of death, if anything?",
+          "sourceNumber": 5,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-06",
+          "prompt": "Why do humans build monuments and rituals to remember the dead?",
+          "sourceNumber": 6,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-07",
+          "prompt": "Could technology ever meaningfully preserve a person's mind beyond their body?",
+          "sourceNumber": 7,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-08",
+          "prompt": "What separates a good death from a difficult one, across different perspectives?",
+          "sourceNumber": 8,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-09",
+          "prompt": "How does confronting mortality change the way people choose to live?",
+          "sourceNumber": 9,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-10",
+          "prompt": "Why does grief affect people so differently even within the same family?",
+          "sourceNumber": 10,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-11",
+          "prompt": "Could immortality, if achieved, create more problems than it solves?",
+          "sourceNumber": 11,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-12",
+          "prompt": "What do near-death experiences reveal about the boundaries of the mind?",
+          "sourceNumber": 12,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-13",
+          "prompt": "Why do so many cultures believe in some form of continuation after death?",
+          "sourceNumber": 13,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-14",
+          "prompt": "How should societies balance extending life with ensuring quality of life?",
+          "sourceNumber": 14,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-15",
+          "prompt": "What makes legacy feel meaningful to people facing the end of their lives?",
+          "sourceNumber": 15,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-16",
+          "prompt": "Could accepting mortality actually reduce anxiety about it?",
+          "sourceNumber": 16,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-17",
+          "prompt": "Why does the death of a stranger affect us so differently than the death of someone close?",
+          "sourceNumber": 17,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-18",
+          "prompt": "What ethical questions arise as medicine pushes the boundaries of end-of-life care?",
+          "sourceNumber": 18,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-19",
+          "prompt": "Could a society that eliminated death still function the way ours does today?",
+          "sourceNumber": 19,
+          "sourcePage": 20,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-18-20",
+          "prompt": "Why do humans find comfort in stories about what comes after death?",
+          "sourceNumber": 20,
+          "sourcePage": 20,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-19",
+      "number": 19,
+      "title": "Language & Communication",
+      "image": "/media/photos/world-topic-19.png",
+      "prompts": [
+        {
+          "id": "world-reflect-19-01",
+          "prompt": "Did language evolve gradually, or emerge relatively suddenly in human history?",
+          "sourceNumber": 1,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-02",
+          "prompt": "How much does the language we speak shape the way we think?",
+          "sourceNumber": 2,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-03",
+          "prompt": "Why do some concepts exist in one language but have no direct translation in another?",
+          "sourceNumber": 3,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-04",
+          "prompt": "Could a truly universal language ever be adopted worldwide?",
+          "sourceNumber": 4,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-05",
+          "prompt": "What is lost when a language goes extinct?",
+          "sourceNumber": 5,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-06",
+          "prompt": "Why do humans develop language so effortlessly as children compared to adults?",
+          "sourceNumber": 6,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-07",
+          "prompt": "Could animals ever be taught to use language in the way humans do?",
+          "sourceNumber": 7,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-08",
+          "prompt": "What role does body language play compared to spoken words in communication?",
+          "sourceNumber": 8,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-09",
+          "prompt": "Why do metaphors shape so much of how we understand abstract ideas?",
+          "sourceNumber": 9,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-10",
+          "prompt": "Could artificial intelligence ever fully master the nuance of human communication?",
+          "sourceNumber": 10,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-11",
+          "prompt": "What makes some languages more resistant to change than others?",
+          "sourceNumber": 11,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-12",
+          "prompt": "How much of misunderstanding between people stems purely from language itself?",
+          "sourceNumber": 12,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-13",
+          "prompt": "Why do accents and dialects carry so much social meaning?",
+          "sourceNumber": 13,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-14",
+          "prompt": "Could a shared visual or symbolic language communicate more universally than words?",
+          "sourceNumber": 14,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-15",
+          "prompt": "What does the structure of a language reveal about the culture that created it?",
+          "sourceNumber": 15,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-16",
+          "prompt": "Why do jokes so often fail to translate between languages?",
+          "sourceNumber": 16,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-17",
+          "prompt": "How do sign languages reveal the deeper structure of human language itself?",
+          "sourceNumber": 17,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-18",
+          "prompt": "Could future technology enable real-time, seamless translation between any two languages?",
+          "sourceNumber": 18,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-19",
+          "prompt": "What makes silence sometimes more communicative than words?",
+          "sourceNumber": 19,
+          "sourcePage": 21,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-19-20",
+          "prompt": "Why does written language change so much more slowly than spoken language?",
+          "sourceNumber": 20,
+          "sourcePage": 21,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-20",
+      "number": 20,
+      "title": "Art & Creativity",
+      "image": "/media/photos/world-topic-20.png",
+      "prompts": [
+        {
+          "id": "world-reflect-20-01",
+          "prompt": "What makes something art rather than simply a well-made object?",
+          "sourceNumber": 1,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-02",
+          "prompt": "Why does art created centuries ago still move people emotionally today?",
+          "sourceNumber": 2,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-03",
+          "prompt": "Could creativity be reduced to a describable, repeatable process?",
+          "sourceNumber": 3,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-04",
+          "prompt": "What is the relationship between suffering and artistic expression?",
+          "sourceNumber": 4,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-05",
+          "prompt": "Why do different cultures develop such distinct aesthetic sensibilities?",
+          "sourceNumber": 5,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-06",
+          "prompt": "Could AI-generated art ever be considered equal in value to human-made art?",
+          "sourceNumber": 6,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-07",
+          "prompt": "What makes a piece of music or art feel timeless rather than dated?",
+          "sourceNumber": 7,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-08",
+          "prompt": "Why does art often provoke stronger reactions than direct argument?",
+          "sourceNumber": 8,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-09",
+          "prompt": "What role does constraint play in fueling creative breakthroughs?",
+          "sourceNumber": 9,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-10",
+          "prompt": "Could originality in art ever be fully separated from what came before it?",
+          "sourceNumber": 10,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-11",
+          "prompt": "Why do humans feel compelled to create even without any practical benefit?",
+          "sourceNumber": 11,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-12",
+          "prompt": "What makes a story resonate across completely different cultures and eras?",
+          "sourceNumber": 12,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-13",
+          "prompt": "Could beauty be defined objectively, or is it entirely subjective?",
+          "sourceNumber": 13,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-14",
+          "prompt": "Why does collaborative art sometimes produce more than any individual could alone?",
+          "sourceNumber": 14,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-15",
+          "prompt": "What separates craftsmanship from artistic genius?",
+          "sourceNumber": 15,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-16",
+          "prompt": "How does technology change what forms artistic expression can take?",
+          "sourceNumber": 16,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-17",
+          "prompt": "Why do certain colors, shapes, or sounds evoke such consistent emotional responses?",
+          "sourceNumber": 17,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-18",
+          "prompt": "Could art ever fully capture an experience that words cannot describe?",
+          "sourceNumber": 18,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-19",
+          "prompt": "What role does imperfection play in making art feel authentic?",
+          "sourceNumber": 19,
+          "sourcePage": 22,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-20-20",
+          "prompt": "Why does humor differ so much from culture to culture despite universal human experiences?",
+          "sourceNumber": 20,
+          "sourcePage": 22,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-21",
+      "number": 21,
+      "title": "Education & Learning",
+      "image": "/media/photos/world-topic-21.png",
+      "prompts": [
+        {
+          "id": "world-reflect-21-01",
+          "prompt": "What is the most effective way for humans to genuinely learn new skills?",
+          "sourceNumber": 1,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-02",
+          "prompt": "Why does curiosity fade for many people as they grow older?",
+          "sourceNumber": 2,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-03",
+          "prompt": "Could traditional classroom education eventually be replaced by personalized learning?",
+          "sourceNumber": 3,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-04",
+          "prompt": "What separates memorizing information from truly understanding it?",
+          "sourceNumber": 4,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-05",
+          "prompt": "Why do some people learn best through failure rather than instruction?",
+          "sourceNumber": 5,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-06",
+          "prompt": "Could standardized testing ever fairly measure real intelligence or potential?",
+          "sourceNumber": 6,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-07",
+          "prompt": "What role should creativity play compared to rote knowledge in education?",
+          "sourceNumber": 7,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-08",
+          "prompt": "Why does the way we're taught as children shape our lifelong relationship with learning?",
+          "sourceNumber": 8,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-09",
+          "prompt": "Could lifelong learning become a practical necessity as careers change faster?",
+          "sourceNumber": 9,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-10",
+          "prompt": "What makes a teacher's influence last long after the lessons themselves are forgotten?",
+          "sourceNumber": 10,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-11",
+          "prompt": "Why do some subjects feel intuitive to certain people and impossible to others?",
+          "sourceNumber": 11,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-12",
+          "prompt": "Could virtual and immersive technology fundamentally change how we learn?",
+          "sourceNumber": 12,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-13",
+          "prompt": "What is lost when education focuses only on measurable outcomes?",
+          "sourceNumber": 13,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-14",
+          "prompt": "Why does learning a skill later in life often feel harder than in childhood?",
+          "sourceNumber": 14,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-15",
+          "prompt": "Could education systems be redesigned around curiosity rather than compliance?",
+          "sourceNumber": 15,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-16",
+          "prompt": "What role does struggle play in genuine mastery of a subject?",
+          "sourceNumber": 16,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-17",
+          "prompt": "Why do some cultures place such different values on formal education?",
+          "sourceNumber": 17,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-18",
+          "prompt": "Could self-directed learning ever outperform structured, formal instruction?",
+          "sourceNumber": 18,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-19",
+          "prompt": "What makes some ideas 'click' only after being explained a completely different way?",
+          "sourceNumber": 19,
+          "sourcePage": 23,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-21-20",
+          "prompt": "Why does teaching something to someone else deepen your own understanding of it?",
+          "sourceNumber": 20,
+          "sourcePage": 23,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-22",
+      "number": 22,
+      "title": "Happiness & Meaning",
+      "image": "/media/photos/world-topic-22.png",
+      "prompts": [
+        {
+          "id": "world-reflect-22-01",
+          "prompt": "What actually makes a human life feel meaningful?",
+          "sourceNumber": 1,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-02",
+          "prompt": "Is happiness a goal to pursue directly, or a byproduct of pursuing something else?",
+          "sourceNumber": 2,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-03",
+          "prompt": "Why does material wealth improve happiness only up to a certain point?",
+          "sourceNumber": 3,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-04",
+          "prompt": "What role does struggle play in creating a genuinely satisfying life?",
+          "sourceNumber": 4,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-05",
+          "prompt": "Could a life focused entirely on pleasure ever be truly fulfilling?",
+          "sourceNumber": 5,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-06",
+          "prompt": "Why do people often find more meaning in giving than in receiving?",
+          "sourceNumber": 6,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-07",
+          "prompt": "What separates contentment from complacency?",
+          "sourceNumber": 7,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-08",
+          "prompt": "Could meaning exist without any sense of purpose beyond oneself?",
+          "sourceNumber": 8,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-09",
+          "prompt": "Why does comparing ourselves to others so reliably undermine happiness?",
+          "sourceNumber": 9,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-10",
+          "prompt": "What makes some people resilient to hardship while others are overwhelmed by it?",
+          "sourceNumber": 10,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-11",
+          "prompt": "Could a shared sense of purpose within a community matter more than individual achievement?",
+          "sourceNumber": 11,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-12",
+          "prompt": "Why does gratitude have such a measurable effect on wellbeing?",
+          "sourceNumber": 12,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-13",
+          "prompt": "What is the relationship between meaning and the acceptance of mortality?",
+          "sourceNumber": 13,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-14",
+          "prompt": "Could chasing happiness directly actually make it harder to attain?",
+          "sourceNumber": 14,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-15",
+          "prompt": "Why do people often find the most meaning during their hardest periods?",
+          "sourceNumber": 15,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-16",
+          "prompt": "What makes work feel meaningful beyond simply earning a living?",
+          "sourceNumber": 16,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-17",
+          "prompt": "Could a society optimize for wellbeing as directly as it optimizes for wealth?",
+          "sourceNumber": 17,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-18",
+          "prompt": "Why does helping others tend to increase our own sense of purpose?",
+          "sourceNumber": 18,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-19",
+          "prompt": "What separates a fulfilling life from merely a comfortable one?",
+          "sourceNumber": 19,
+          "sourcePage": 24,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-22-20",
+          "prompt": "Could meaning be found in a universe that has no inherent purpose of its own?",
+          "sourceNumber": 20,
+          "sourcePage": 24,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-23",
+      "number": 23,
+      "title": "Climate & Environment",
+      "image": "/media/photos/world-topic-23.png",
+      "prompts": [
+        {
+          "id": "world-reflect-23-01",
+          "prompt": "How much irreversible damage has already been done to the planet's climate systems?",
+          "sourceNumber": 1,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-02",
+          "prompt": "Could global cooperation realistically solve a problem as vast as climate change?",
+          "sourceNumber": 2,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-03",
+          "prompt": "What tipping points in the climate system pose the greatest risk if crossed?",
+          "sourceNumber": 3,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-04",
+          "prompt": "How much responsibility do individuals bear compared to industries and governments?",
+          "sourceNumber": 4,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-05",
+          "prompt": "Could technology alone solve the climate crisis, or does it require behavioral change too?",
+          "sourceNumber": 5,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-06",
+          "prompt": "What would a truly sustainable global economy actually look like in practice?",
+          "sourceNumber": 6,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-07",
+          "prompt": "Why do some countries bear disproportionate consequences for emissions they didn't cause?",
+          "sourceNumber": 7,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-08",
+          "prompt": "Could geoengineering ever be a safe solution to slow climate change?",
+          "sourceNumber": 8,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-09",
+          "prompt": "What natural systems are most at risk of collapsing under continued warming?",
+          "sourceNumber": 9,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-10",
+          "prompt": "How much can reforestation and rewilding realistically offset carbon emissions?",
+          "sourceNumber": 10,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-11",
+          "prompt": "Why does climate change remain politically divisive despite scientific consensus?",
+          "sourceNumber": 11,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-12",
+          "prompt": "Could rising sea levels permanently reshape where humans are able to live?",
+          "sourceNumber": 12,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-13",
+          "prompt": "What role should future generations' interests play in today's environmental policy?",
+          "sourceNumber": 13,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-14",
+          "prompt": "Could a global carbon pricing system ever be fairly and effectively implemented?",
+          "sourceNumber": 14,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-15",
+          "prompt": "How resilient are global food systems to increasingly extreme weather?",
+          "sourceNumber": 15,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-16",
+          "prompt": "What environmental tipping points are we closest to crossing right now?",
+          "sourceNumber": 16,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-17",
+          "prompt": "Could renewable energy fully meet global demand within the coming decades?",
+          "sourceNumber": 17,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-18",
+          "prompt": "Why does environmental degradation often hit the poorest communities hardest?",
+          "sourceNumber": 18,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-19",
+          "prompt": "What would it take to shift global consumption habits toward sustainability?",
+          "sourceNumber": 19,
+          "sourcePage": 25,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-23-20",
+          "prompt": "Could biodiversity loss ultimately threaten human survival as much as climate change?",
+          "sourceNumber": 20,
+          "sourcePage": 25,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-24",
+      "number": 24,
+      "title": "War & Peace",
+      "image": "/media/photos/world-topic-24.png",
+      "prompts": [
+        {
+          "id": "world-reflect-24-01",
+          "prompt": "Why does war continue to occur despite its devastating, well-documented costs?",
+          "sourceNumber": 1,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-02",
+          "prompt": "What conditions make lasting peace between former enemies possible?",
+          "sourceNumber": 2,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-03",
+          "prompt": "Could humanity ever collectively outgrow armed conflict as a means of resolving disputes?",
+          "sourceNumber": 3,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-04",
+          "prompt": "Why do some conflicts persist for generations while others resolve quickly?",
+          "sourceNumber": 4,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-05",
+          "prompt": "What role does propaganda play in sustaining public support for war?",
+          "sourceNumber": 5,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-06",
+          "prompt": "Could international institutions ever effectively prevent large-scale conflict?",
+          "sourceNumber": 6,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-07",
+          "prompt": "Why does the aftermath of war often shape a region's politics for generations?",
+          "sourceNumber": 7,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-08",
+          "prompt": "What makes reconciliation possible after deep, prolonged violence between groups?",
+          "sourceNumber": 8,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-09",
+          "prompt": "Could economic interdependence between nations meaningfully reduce the risk of war?",
+          "sourceNumber": 9,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-10",
+          "prompt": "Why do civilians so often bear the greatest cost of conflicts they didn't choose?",
+          "sourceNumber": 10,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-11",
+          "prompt": "What psychological effects does war leave on soldiers long after it ends?",
+          "sourceNumber": 11,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-12",
+          "prompt": "Could future conflicts be fought primarily through technology rather than soldiers?",
+          "sourceNumber": 12,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-13",
+          "prompt": "Why does peace often feel more fragile to maintain than war is to start?",
+          "sourceNumber": 13,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-14",
+          "prompt": "What historical peace agreements have proven most durable, and why?",
+          "sourceNumber": 14,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-15",
+          "prompt": "Could disarmament ever be achieved on a truly global scale?",
+          "sourceNumber": 15,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-16",
+          "prompt": "Why do some societies rebuild remarkably quickly after devastating conflict?",
+          "sourceNumber": 16,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-17",
+          "prompt": "What role does memory and memorialization play in preventing future violence?",
+          "sourceNumber": 17,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-18",
+          "prompt": "Could diplomacy alone resolve conflicts rooted in deep historical grievance?",
+          "sourceNumber": 18,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-19",
+          "prompt": "Why does the international community respond so inconsistently to different conflicts?",
+          "sourceNumber": 19,
+          "sourcePage": 26,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-24-20",
+          "prompt": "What would it take for humanity to treat peace as seriously as it prepares for war?",
+          "sourceNumber": 20,
+          "sourcePage": 26,
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "world-topic-25",
+      "number": 25,
+      "title": "Culture & Identity",
+      "image": "/media/photos/world-topic-25.png",
+      "prompts": [
+        {
+          "id": "world-reflect-25-01",
+          "prompt": "What shapes a person's identity more: culture, biology, or individual choice?",
+          "sourceNumber": 1,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-02",
+          "prompt": "Why do cultural traditions persist even after their original purpose has faded?",
+          "sourceNumber": 2,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-03",
+          "prompt": "Could globalization eventually erase meaningful cultural differences between nations?",
+          "sourceNumber": 3,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-04",
+          "prompt": "What role does food play in preserving cultural identity across generations?",
+          "sourceNumber": 4,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-05",
+          "prompt": "Why do people often feel most connected to their culture when living far from home?",
+          "sourceNumber": 5,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-06",
+          "prompt": "Could a person meaningfully belong to more than one culture at once?",
+          "sourceNumber": 6,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-07",
+          "prompt": "What makes cultural appropriation different from cultural appreciation?",
+          "sourceNumber": 7,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-08",
+          "prompt": "Why do subcultures form even within highly unified societies?",
+          "sourceNumber": 8,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-09",
+          "prompt": "Could shared global experiences ever replace the need for distinct cultural identities?",
+          "sourceNumber": 9,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-10",
+          "prompt": "What role does language play in preserving a culture's unique worldview?",
+          "sourceNumber": 10,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-11",
+          "prompt": "Why do cultural values shift so much faster in some societies than others?",
+          "sourceNumber": 11,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-12",
+          "prompt": "Could cultural heritage be preserved without becoming rigid or exclusionary?",
+          "sourceNumber": 12,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-13",
+          "prompt": "What makes traditions feel meaningful rather than merely performative?",
+          "sourceNumber": 13,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-14",
+          "prompt": "Why do diaspora communities often preserve traditions more strictly than those who stayed home?",
+          "sourceNumber": 14,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-15",
+          "prompt": "Could a truly cosmopolitan identity replace the need for a national one?",
+          "sourceNumber": 15,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-16",
+          "prompt": "What role does music play in expressing and preserving cultural identity?",
+          "sourceNumber": 16,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-17",
+          "prompt": "Why do people feel such strong emotional ties to symbols of their culture?",
+          "sourceNumber": 17,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-18",
+          "prompt": "Could increased migration ultimately create entirely new, blended cultures?",
+          "sourceNumber": 18,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-19",
+          "prompt": "What makes some cultural practices endure while others fade within a generation?",
+          "sourceNumber": 19,
+          "sourcePage": 27,
+          "scored": false
+        },
+        {
+          "id": "world-reflect-25-20",
+          "prompt": "Why does cultural identity often become more important during times of change or crisis?",
+          "sourceNumber": 20,
+          "sourcePage": 27,
+          "scored": false
+        }
+      ]
+    }
+  ]
+}

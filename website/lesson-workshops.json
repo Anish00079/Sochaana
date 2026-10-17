@@ -1,0 +1,159 @@
+{
+  "updated": "2026-10-17",
+  "author": "AI assistant",
+  "publisher": "SochaaNaa!",
+  "lessons": {
+    "reading-the-past": {
+      "title": "Build an evidence ladder",
+      "scenario": "Suppose you are writing a caption for a memorial. You have a photograph, a translation of its inscription and a later account of the event it commemorates. These are three different sources, even when they appear to tell the same story. Your task is to write only what each can support.",
+      "steps": [
+        "Start with the photograph. Record visible features, such as writing on stone, without claiming that the photograph establishes the object's age. A recent photograph can show an ancient object; the two dates are different.",
+        "Read the inscription's translation and record who is speaking. A dedication tells you what its commissioner wanted recorded. That is evidence of a claim, but it is not automatically independent confirmation of every event mentioned.",
+        "Compare the later account. Ask whether its writer saw the event, copied an earlier text or repeated a tradition. Two accounts that depend on the same earlier story are not two independent witnesses.",
+        "Draft a caption with a limit: 'This memorial records an association with the place; further evidence is needed to date the earlier event.' State the gap instead of silently filling it."
+      ],
+      "comparison": [
+        { "source": "lumbini", "supports": "The heritage description links the pillar and inscription with the identification of the sacred place.", "limit": "A later commemorative inscription and the earlier event it describes have different dates." },
+        { "source": "valley", "supports": "The valley overview places monuments within a wider architectural and cultural landscape.", "limit": "An overview cannot replace a transcription, translation or excavation report for a precise claim about one object." }
+      ],
+      "exercise": "Write two sentences about a familiar memorial: one observation and one interpretation. Underline the word that makes the second sentence an interpretation, such as 'suggests' or 'probably'. Then name the evidence you would need to strengthen it.",
+      "questions": [
+        { "question": "Two websites repeat the same inscription translation. Do you now have two independent historical witnesses?", "answer": "No. You have two presentations of one underlying source. Find out whether either uses independent evidence before treating their agreement as corroboration." },
+        { "question": "A plaque was installed in 1950 to commemorate an event said to have happened in 1850. Which date does the plaque's installation directly establish?", "answer": "1950, in this invented example. The earlier event may be well supported, but the installation date alone does not prove it. You would examine the plaque's sources and other records for 1850." }
+      ]
+    },
+    "lumbini": {
+      "title": "Separate a place's three timelines",
+      "scenario": "A visitor asks, 'How old is Lumbini?' Before choosing a number, decide whether the question means the event remembered there, a surviving monument, or a sequence of buildings. These timelines overlap, but they answer different questions.",
+      "steps": [
+        "Make three columns: remembered event, commemorative object and building sequence. Put the Buddha's birth tradition in the first column, the Ashokan pillar in the second, and the temple's successive structures in the third.",
+        "Attach evidence to each entry. A date assigned to a pillar should stay with that pillar. Do not transfer it to every structure nearby merely because they share a site.",
+        "Imagine an undisturbed lower floor beneath an upper floor. Their relationship can establish an order of construction without by itself supplying a calendar year. A dated sample also needs its excavation context: where it came from and what it actually dates.",
+        "Rewrite the visitor's question as two answerable questions: 'What identifies this as a sacred place?' and 'What evidence records changes in its buildings?' Explain why no single age answers both."
+      ],
+      "comparison": [
+        { "source": "lumbini", "supports": "The World Heritage entry explains the site's identification through the pillar and its wider archaeological significance.", "limit": "A heritage summary is not a complete excavation record, and its stated chronology should be attributed to that source." },
+        { "source": "excavations", "supports": "The linked UNESCO research announcement is intended as further reading on evidence beneath the temple.", "limit": "A news announcement is a starting point for investigating a discovery, not the full argument or a resolution of every disputed date." }
+      ],
+      "exercise": "Draw a fictional house with an old foundation, a replacement wall and a new roof. Give each part a different date. Write a museum label that preserves all three dates without describing the whole house as entirely new or entirely ancient.",
+      "questions": [
+        { "question": "If a shrine receives a new roof, does that make the whole sacred site the age of the roof?", "answer": "No. The roof dates a particular intervention. Earlier foundations, objects and uses may survive. Identify the component or activity being dated." },
+        { "question": "Does a lower archaeological layer always give an exact year for the event associated with a site?", "answer": "No. In an undisturbed sequence it can help establish relative order. Calendar dating requires additional evidence, and a structure's date is not automatically the date of an associated person's life." }
+      ]
+    },
+    "malla-cities": {
+      "title": "Read a square as a network of activities",
+      "scenario": "Imagine a simple square with a palace edge, a shrine, a water point and a market entrance. This is a teaching sketch, not a reconstruction of a particular Malla square. Use it to test how the same space can serve different people.",
+      "steps": [
+        "Trace three journeys in different colours: someone collecting water, someone visiting the shrine and someone delivering goods. Mark where the paths cross. A building list misses these relationships.",
+        "Add a temporary barrier across one entrance. Ask which journeys become longer and which activities may be interrupted. This illustrates why access matters when interpreting the arrangement of a public space.",
+        "Return to a documented example. Compare the stone Krishna temple in the Nepal Tourism Board's Patan description with the range of materials described in UNESCO's valley overview. Look for evidence before applying one architectural label to every building.",
+        "Separate your diagram's possibilities from historical claims. 'A route could connect these places' is a hypothesis. Proving who used it at a particular time needs records, reliable testimony or other evidence."
+      ],
+      "comparison": [
+        { "source": "patan", "supports": "The local visitor description identifies specific features, including the Krishna temple and water spout.", "limit": "A present-day visitor description does not establish everyone's access or activities in an earlier century." },
+        { "source": "valley", "supports": "The heritage overview helps compare materials and forms across the valley's monument groups.", "limit": "A regional overview does not mean every building has the same date, material or construction history." }
+      ],
+      "exercise": "Choose one feature on your sketch and remove it. Describe two different effects on daily activities. Label the answer as a model, then list a kind of historical evidence that could test it for a real square.",
+      "questions": [
+        { "question": "A photograph shows a stone temple beside a building with carved wood. Must one be outside the local architectural tradition?", "answer": "No. Different materials and forms can coexist in one setting. The contrast is a reason to investigate individual buildings, not to force them into a single recipe." },
+        { "question": "Can your imagined market route prove exactly how traders moved in seventeenth-century Patan?", "answer": "No. The sketch tests a spatial idea. A claim about a particular historical route needs evidence tied to that place and period." }
+      ]
+    },
+    "regional-kingdoms": {
+      "title": "Compare two places without flattening their histories",
+      "scenario": "Create two research cards, one for Sinja and one for Lo Manthang. A useful comparison uses the same questions for both places while allowing the answers to differ. Neither card should treat Kathmandu as the measure of every settlement.",
+      "steps": [
+        "Give each card four fields: setting, evidence of everyday infrastructure, connections beyond the settlement and source type. Leave a field unanswered when your source does not supply the information.",
+        "For Sinja, use the nomination's discussion of excavated water pipes to ask how settlement life was supported. The pipes are evidence of infrastructure; they do not reveal every household's daily experience.",
+        "For Lo Manthang, compare the enclosed settlement with its trade-route setting. A wall and a route do different work: one marks a boundary, while the other connects places. Enclosure does not by itself establish isolation.",
+        "Read the page label and submitting organisation. These are Nepal's Tentative List submissions hosted by UNESCO. Record that status explicitly rather than changing it into a claim of World Heritage inscription."
+      ],
+      "comparison": [
+        { "source": "sinja", "supports": "Nepal's submission describes archaeological remains and a water-supply system at Sinja.", "limit": "A nomination presents a case for significance; it is not a complete account of everyday life or an inscription decision." },
+        { "source": "lo", "supports": "Nepal's submission describes an earthen walled settlement in a trade corridor.", "limit": "Sharing Tentative List status with Sinja does not make their dates, materials or political histories identical." }
+      ],
+      "exercise": "Write a comparison beginning 'Both sources describe settlements, but…'. Include one supported difference and one unanswered question. Avoid ranking the places as more or less advanced using a single monument or material.",
+      "questions": [
+        { "question": "A site has a page on UNESCO's Tentative List. Is that page proof of World Heritage inscription?", "answer": "No. A tentative submission identifies a property for possible consideration. Check the actual listing status and distinguish the submitting state's description from a committee decision." },
+        { "question": "Does finding a water pipe tell us exactly who could use the water?", "answer": "No. It supports the existence of a water system. Access, ownership and maintenance require other evidence; those questions should remain open until it is found." }
+      ]
+    },
+    "festival-city": {
+      "title": "Repair a misleading festival caption",
+      "scenario": "Consider this invented caption: 'Every figure in this Indra Jatra photograph is Indra, and the event always happens on this Gregorian date.' It makes two leaps: from an event's name to every figure's identity, and from one calendar entry to every year.",
+      "steps": [
+        "Separate the fields you need: event, particular ceremony, depicted figure, place and year. If the photographer has not identified a figure, write 'unidentified in this photograph' rather than guessing from the festival name.",
+        "Compare the Nepal Tourism Board's Indra Jatra account, which names several participants and figures. The event provides context, but a reliable caption or other evidence is still needed to identify one image.",
+        "Read a festival notice for its time context. Words such as 'today' and 'this year' belong to the announcement's publication context. Preserve the named lunar occasion and verify a current schedule separately before planning a visit.",
+        "Add a question about work: who prepares the structure, keeps the route usable or passes on performance knowledge? Frame these as research questions unless you have evidence for the particular community and ceremony."
+      ],
+      "comparison": [
+        { "source": "indra", "supports": "The visitor account describes several elements of Indra Jatra, rather than a single figure or scene.", "limit": "The general event description cannot identify every photograph taken during it." },
+        { "source": "machhindranath", "supports": "The notice connects Rato Machhindranath observances with devotion, rain and collective well-being.", "limit": "Its time-specific language should not be copied into a permanent annual schedule. Religious accounts should retain their devotional context." }
+      ],
+      "exercise": "Rewrite the invented caption with placeholders for what is unknown: '[ceremony], photographed at [place] in [year]; figure identified by [source].' Notice how a shorter, qualified caption can be more informative than an elaborate guess.",
+      "questions": [
+        { "question": "Does the name Indra Jatra prove that a depicted Bhairav figure should be labelled Indra?", "answer": "No. The festival includes multiple figures and observances. Identify the figure using evidence specific to the image, not just the name of the event." },
+        { "question": "A notice says a festival begins 'today'. Can you reuse that sentence next year?", "answer": "No. Its meaning depends on the notice's publication date. Check the relevant year's announcement and distinguish lunar timing from a fixed Gregorian date." }
+      ]
+    },
+    "craft-and-art": {
+      "title": "Unpack an object label before telling its story",
+      "scenario": "Use the Met's Tara object record as a reading exercise. Put the title, material, surface treatment, date range and maker in separate boxes. A blank maker box is acceptable: it records the limit of the information rather than inventing an artist.",
+      "steps": [
+        "Begin with the subject. Tara identifies who is represented; it does not name the craftsperson. Keep religious identity separate from authorship.",
+        "Separate the object body from its surface. The catalogue identifies copper alloy and gilding. A golden appearance therefore cannot, by itself, justify a claim that the object is solid gold.",
+        "Preserve the catalogue's range, '12th–early 13th century'. Do not silently replace a range with an exact year. Your shorter label should keep the source's degree of precision.",
+        "Compare a museum object record with a visitor description of Patan's craft heritage. The first concerns one catalogued object; the second provides wider place context. Neither allows you to attribute that object to a specific workshop without evidence."
+      ],
+      "comparison": [
+        { "source": "tara", "supports": "The museum record distinguishes the sculpture's subject, medium, date range and collection number.", "limit": "A collection number identifies the museum record; it is not an ancient maker's signature or a creation date." },
+        { "source": "patan", "supports": "The visitor account describes Patan's varied metal, stone and wood heritage.", "limit": "A city's association with a craft does not establish the workshop history of an individual museum object." }
+      ],
+      "exercise": "Write a two-sentence label. First describe the object using the catalogue's material and date range. Then ask one question that the short record leaves open. Make the boundary between description and inquiry visible.",
+      "questions": [
+        { "question": "Does a gilded surface mean that the sculpture is solid gold?", "answer": "No. Gilding describes a surface treatment. The underlying material must be read separately; this record identifies a copper alloy." },
+        { "question": "If the record names Tara but no artist, can you put Tara in an 'artist' field?", "answer": "No. Tara is the represented subject. Keep the maker unidentified unless a reliable source supplies an attribution." }
+      ]
+    },
+    "mountains-and-rain": {
+      "title": "Test a rain-shadow explanation",
+      "scenario": "Imagine two fictional stations at the same elevation, one facing incoming moist air and one beyond a ridge. Their invented monthly rainfall totals are 240 mm and 80 mm. These numbers are for reasoning practice, not measurements from Nepal.",
+      "steps": [
+        "Describe the comparison before explaining it: one station records three times the other's total in the chosen month. Because the heights are equal, elevation alone cannot explain this difference in the example.",
+        "Draw the incoming airflow and the ridge. A rain-shadow mechanism is a possible explanation for different exposure to moisture. Label it a hypothesis instead of treating your sketch as proof.",
+        "List what would test that hypothesis: station locations, wind direction, the same observation period, instrument quality and records across more seasons. Comparing one summer month with another station's winter month would introduce a new difference.",
+        "Separate two timescales. Plate motion helps explain why the mountain barrier exists; weather processes help explain precipitation during a particular period. A long-term tectonic account cannot supply next week's rainfall forecast."
+      ],
+      "comparison": [
+        { "source": "tectonics", "supports": "The USGS explanation describes the collision responsible for the Himalaya's tectonic setting.", "limit": "Mountain-building history does not predict rainfall at an individual station on a particular day." },
+        { "source": "rain", "supports": "The research record concerns spatial patterns in Nepal's precipitation and provides a route to the underlying paper.", "limit": "A catalogue record is not the full dataset. Check the paper's stations, observation period and methods before applying its results locally." }
+      ],
+      "exercise": "Change the invented data so that the sheltered station is measured in a different month. Explain why that makes your comparison weaker. Then write a fairer comparison that holds the observation period constant.",
+      "questions": [
+        { "question": "In the example, does 240 divided by 80 prove a rain shadow?", "answer": "No. The ratio is three, but arithmetic describes a difference rather than proving its cause. The airflow, setting and comparability of the records still need examination." },
+        { "question": "Can two places at the same elevation have different rainfall?", "answer": "Yes. Exposure to moist air, barriers, seasons and other conditions matter. Equal elevation does not make the locations identical." }
+      ]
+    },
+    "heritage-care": {
+      "title": "Evaluate recovery beyond a repaired facade",
+      "scenario": "Imagine a damaged neighbourhood square with a meeting shelter, a water point and space for a procession. This is an invented planning exercise. Compare two proposals: one repairs only the visible fronts, while the other documents surviving fabric and considers public use, infrastructure and safety together.",
+      "steps": [
+        "Make two inventories: physical elements and activities. Pair each activity with what it needs. A meeting may need usable space and access; a water point needs a functioning supply, not merely a restored appearance.",
+        "Add an evidence column. Photographs can help document former appearance, while records, material investigation and community knowledge answer other questions. No single type of evidence covers every repair decision.",
+        "Read UNESCO's Sankhu project description as a statement of objectives and methods. It includes community involvement and water infrastructure. A project proposal or description is not by itself proof that every planned outcome was completed.",
+        "Set questions for assessing recovery: can people use the place, what fabric survives, what changed and who was consulted? Structural safety decisions require qualified professionals; this classroom comparison is not a building-repair specification."
+      ],
+      "comparison": [
+        { "source": "earthquake", "supports": "The USGS event record identifies the earthquake and provides its physical measurements.", "limit": "An event magnitude is not a survey of damage to every building or a judgement about whether one is safe." },
+        { "source": "sankhu", "supports": "UNESCO's project description connects rehabilitation with community spaces, skills and water infrastructure.", "limit": "Stated aims and expected outcomes need later evidence before being reported as completed results." }
+      ],
+      "exercise": "Give each imaginary proposal one strength, one unresolved question and one way to assess its result. Avoid declaring a winner solely because a photograph looks more finished. Explain whose experience you would need to understand.",
+      "questions": [
+        { "question": "Does one earthquake magnitude mean every building suffered the same damage?", "answer": "No. Magnitude describes the event. Local shaking, ground conditions, construction and other factors affect site-specific damage; a particular building needs its own assessment." },
+        { "question": "A project page lists water-system rehabilitation as an expected outcome. Can you report it as completed?", "answer": "Not from that statement alone. Look for a dated completion report or other evidence of the result, and distinguish an intention from a documented achievement." }
+      ]
+    }
+  }
+}

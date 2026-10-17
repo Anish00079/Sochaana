@@ -1,0 +1,154 @@
+{
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Origins & early evidence",
+      "period": "Ancient to early medieval",
+      "image": "/media/photos/lumbini.jpg",
+      "summary": "Separate archaeological evidence, inscriptions and remembered traditions."
+    },
+    {
+      "id": "medieval",
+      "name": "Kingdoms & trading towns",
+      "period": "Medieval Nepal",
+      "image": "/media/photos/atlas-lo.jpg",
+      "summary": "Explore valley courts, western kingdoms and communities along the trade routes."
+    },
+    {
+      "id": "unification",
+      "name": "Gorkha & unification",
+      "period": "18th–early 19th centuries",
+      "image": "/media/photos/gorkha.jpg",
+      "summary": "Follow the growth of the Shah state, its courts, campaigns and treaties."
+    },
+    {
+      "id": "rana",
+      "name": "Rana rule & diplomacy",
+      "period": "1846–1951 and diplomatic legacies",
+      "image": "/media/photos/singha.jpg",
+      "summary": "Trace hereditary government, social change and Nepal’s connections abroad."
+    },
+    {
+      "id": "modern",
+      "name": "Democracy & the republic",
+      "period": "1951 onward",
+      "image": "/media/photos/wiki-democracy.jpg",
+      "summary": "Place elections, protests, peace and republican change in their historical sequence."
+    },
+    {
+      "id": "cross-era",
+      "name": "Across the centuries",
+      "period": "Themes across periods",
+      "image": "/media/photos/patan-evening.jpg",
+      "summary": "Connect art, public life, historical methods and heritage across different eras."
+    }
+  ],
+  "themes": [
+    "Evidence & archaeology",
+    "Regional kingdoms",
+    "Power & diplomacy",
+    "Democracy & society",
+    "People & ideas",
+    "Art & heritage",
+    "Trade & everyday life"
+  ],
+  "timeline": [
+    {
+      "year": "Third century BCE",
+      "title": "An inscription at Lumbini",
+      "text": "Ashoka’s pillar gives material evidence for an early pilgrimage.",
+      "source": "https://whc.unesco.org/en/list/666/",
+      "chapter": "atlas-evidence",
+      "eraId": "ancient"
+    },
+    {
+      "year": "Fifth century CE",
+      "title": "The valley speaks in stone",
+      "text": "Changu Narayan preserves one of the valley’s early inscriptions.",
+      "source": "https://whc.unesco.org/en/list/121/",
+      "chapter": "history-02",
+      "eraId": "ancient"
+    },
+    {
+      "year": "12th–14th centuries",
+      "title": "A western capital at Sinja",
+      "text": "Palaces, temples and water pipes reveal the Khasa settlement.",
+      "source": "https://whc.unesco.org/en/tentativelists/5263/",
+      "chapter": "atlas-west",
+      "eraId": "medieval"
+    },
+    {
+      "year": "15th century",
+      "title": "A walled city in Mustang",
+      "text": "Lo Manthang develops along a trans-Himalayan trade corridor.",
+      "source": "https://whc.unesco.org/en/tentativelists/5256/",
+      "chapter": "atlas-routes",
+      "eraId": "medieval"
+    },
+    {
+      "year": "18th century",
+      "title": "Nuwakot on the trade route",
+      "text": "A fortified palace connects the valley’s architecture with state expansion.",
+      "source": "https://whc.unesco.org/en/tentativelists/5260/",
+      "chapter": "atlas-forts",
+      "eraId": "unification"
+    },
+    {
+      "year": "1816",
+      "title": "Formal ties with Britain",
+      "text": "The Sugauli settlement provides for diplomatic representation.",
+      "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "unification"
+    },
+    {
+      "year": "1934",
+      "title": "A legation in London",
+      "text": "Nepal establishes its first diplomatic mission overseas.",
+      "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "rana"
+    },
+    {
+      "year": "1955",
+      "title": "Nepal joins the United Nations",
+      "text": "Admission on 14 December is followed by a permanent mission in New York.",
+      "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+      "chapter": "atlas-diplomacy",
+      "eraId": "modern"
+    },
+    {
+      "year": "1979",
+      "title": "The valley joins the World Heritage List",
+      "text": "The valley’s seven monument zones are inscribed as one cultural property.",
+      "source": "https://whc.unesco.org/en/statesparties/np/",
+      "chapter": "atlas-heritage",
+      "eraId": "cross-era"
+    },
+    {
+      "year": "1990",
+      "title": "Multiparty politics restored",
+      "text": "The People’s Movement brings constitutional reform.",
+      "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+      "chapter": "history-10",
+      "eraId": "modern"
+    },
+    {
+      "year": "2006",
+      "title": "An agreement to end the conflict",
+      "text": "The government and CPN (Maoist) sign the Comprehensive Peace Agreement.",
+      "source": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+      "chapter": "atlas-transition",
+      "eraId": "modern"
+    },
+    {
+      "year": "2008",
+      "title": "The Assembly declares a republic",
+      "text": "The elected Constituent Assembly ends the monarchy at its first meeting.",
+      "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+      "chapter": "atlas-transition",
+      "eraId": "modern"
+    }
+  ],
+  "note": "Era groupings are study guides. Some chapters span periods. Early dynastic traditions are distinguished from archaeological evidence in the questions. Dates use CE/BCE, not Bikram Sambat."
+}

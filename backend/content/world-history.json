@@ -1,0 +1,602 @@
+[
+  {
+    "id": "world-apollo-year",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events",
+      "historical-personalities"
+    ],
+    "prompt": "In which year did Apollo 11 land people on the Moon?",
+    "choices": [
+      "1989 AD",
+      "1969 AD",
+      "1959 AD",
+      "1979 AD"
+    ],
+    "correct": 1,
+    "explanation": "Apollo 11 brought astronauts to the lunar surface in 1969 AD.",
+    "lesson": "In which year did Apollo 11 land people on the Moon?\n\nApollo 11 brought astronauts to the lunar surface in 1969 AD.",
+    "source": "https://www.nasa.gov/mission/apollo-11/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/world-apollo.jpg",
+    "alt": "Buzz Aldrin on the Moon during Apollo 11, 1969 AD",
+    "credit": "NASA / Neil Armstrong · Public domain",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Apollo 11 brought astronauts to the lunar surface in 1969 AD.",
+        "title": "Apollo 11",
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/mission/apollo-11/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-apollo-first",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events",
+      "historical-personalities"
+    ],
+    "prompt": "Who first stepped onto the Moon during Apollo 11?",
+    "choices": [
+      "Neil Armstrong",
+      "John Glenn",
+      "Yuri Gagarin",
+      "Michael Collins"
+    ],
+    "correct": 0,
+    "explanation": "Armstrong stepped onto the Moon first; Aldrin followed him.",
+    "lesson": "Who first stepped onto the Moon during Apollo 11?\n\nArmstrong stepped onto the Moon first; Aldrin followed him.",
+    "source": "https://www.nasa.gov/mission/apollo-11/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/world-apollo.jpg",
+    "alt": "Buzz Aldrin on the Moon during Apollo 11, 1969 AD",
+    "credit": "NASA / Neil Armstrong · Public domain",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Armstrong stepped onto the Moon first; Aldrin followed him.",
+        "title": "Apollo 11",
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/mission/apollo-11/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-apollo-pilot",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events",
+      "historical-personalities"
+    ],
+    "prompt": "Who piloted Apollo 11’s command module?",
+    "choices": [
+      "Buzz Aldrin",
+      "Alan Shepard",
+      "Michael Collins",
+      "Yuri Gagarin"
+    ],
+    "correct": 2,
+    "explanation": "Collins flew the command module while Armstrong and Aldrin visited the surface.",
+    "lesson": "Who piloted Apollo 11’s command module?\n\nCollins flew the command module while Armstrong and Aldrin visited the surface.",
+    "source": "https://www.nasa.gov/mission/apollo-11/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/world-apollo.jpg",
+    "alt": "Buzz Aldrin on the Moon during Apollo 11, 1969 AD",
+    "credit": "NASA / Neil Armstrong · Public domain",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Collins flew the command module while Armstrong and Aldrin visited the surface.",
+        "title": "Apollo 11",
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/mission/apollo-11/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-apollo-return",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events",
+      "historical-personalities"
+    ],
+    "prompt": "When did Apollo 11 splash down on Earth?",
+    "choices": [
+      "16 July 1969 AD",
+      "24 August 1969 AD",
+      "24 July 1969 AD",
+      "20 July 1969 AD"
+    ],
+    "correct": 2,
+    "explanation": "The crew returned to Earth on 24 July 1969 AD, eight days after launch.",
+    "lesson": "When did Apollo 11 splash down on Earth?\n\nThe crew returned to Earth on 24 July 1969 AD, eight days after launch.",
+    "source": "https://www.nasa.gov/mission/apollo-11/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": "/media/photos/world-apollo.jpg",
+    "alt": "Buzz Aldrin on the Moon during Apollo 11, 1969 AD",
+    "credit": "NASA / Neil Armstrong · Public domain",
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The crew returned to Earth on 24 July 1969 AD, eight days after launch.",
+        "title": "Apollo 11",
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/mission/apollo-11/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-charter-year",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "medieval-history",
+      "important-events",
+      "kings-empires"
+    ],
+    "prompt": "When was Magna Carta first issued?",
+    "choices": [
+      "1455 AD",
+      "1215 AD",
+      "1688 AD",
+      "1066 AD"
+    ],
+    "correct": 1,
+    "explanation": "Magna Carta emerged from an English political crisis in June 1215 AD.",
+    "lesson": "When was Magna Carta first issued?\n\nMagna Carta emerged from an English political crisis in June 1215 AD.",
+    "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Magna Carta emerged from an English political crisis in June 1215 AD.",
+        "title": "Magna Carta",
+        "publisher": "UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-charter-place",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "medieval-history",
+      "important-events",
+      "kings-empires"
+    ],
+    "prompt": "Where was the first Magna Carta issued?",
+    "choices": [
+      "York",
+      "Runnymede",
+      "Canterbury",
+      "Dover"
+    ],
+    "correct": 1,
+    "explanation": "Runnymede, beside the Thames, was the setting for the original charter.",
+    "lesson": "Where was the first Magna Carta issued?\n\nRunnymede, beside the Thames, was the setting for the original charter.",
+    "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Runnymede, beside the Thames, was the setting for the original charter.",
+        "title": "Magna Carta",
+        "publisher": "UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-charter-principle",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "medieval-history",
+      "important-events",
+      "kings-empires"
+    ],
+    "prompt": "Which principle did Magna Carta help express?",
+    "choices": [
+      "Monarchy was abolished",
+      "Kings could ignore all law",
+      "Royal power was subject to law",
+      "Every adult could vote"
+    ],
+    "correct": 2,
+    "explanation": "The charter placed constraints on royal authority, without creating universal voting rights.",
+    "lesson": "Which principle did Magna Carta help express?\n\nThe charter placed constraints on royal authority, without creating universal voting rights.",
+    "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The charter placed constraints on royal authority, without creating universal voting rights.",
+        "title": "Magna Carta",
+        "publisher": "UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-charter-seal",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "medieval-history",
+      "important-events",
+      "kings-empires"
+    ],
+    "prompt": "How were medieval charters such as Magna Carta authenticated?",
+    "choices": [
+      "With a wax seal",
+      "With a photograph",
+      "With a postage stamp",
+      "With a printed barcode"
+    ],
+    "correct": 0,
+    "explanation": "Wax seals authenticated medieval charters as formal records of an action.",
+    "lesson": "How were medieval charters such as Magna Carta authenticated?\n\nWax seals authenticated medieval charters as formal records of an action.",
+    "source": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Wax seals authenticated medieval charters as formal records of an action.",
+        "title": "Magna Carta",
+        "publisher": "UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-printing-printer",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "art-culture"
+    ],
+    "prompt": "Who produced the Gutenberg Bible?",
+    "choices": [
+      "Galileo Galilei",
+      "James Watt",
+      "Johann Gutenberg",
+      "Isaac Newton"
+    ],
+    "correct": 2,
+    "explanation": "Gutenberg’s workshop produced this landmark of European printing.",
+    "lesson": "Who produced the Gutenberg Bible?\n\nGutenberg’s workshop produced this landmark of European printing.",
+    "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Gutenberg’s workshop produced this landmark of European printing.",
+        "title": "The Gutenberg Bible",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-printing-city",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "art-culture"
+    ],
+    "prompt": "In which city was the Gutenberg Bible printed?",
+    "choices": [
+      "Venice",
+      "Paris",
+      "London",
+      "Mainz"
+    ],
+    "correct": 3,
+    "explanation": "The Bible was printed in Mainz, in present-day Germany.",
+    "lesson": "In which city was the Gutenberg Bible printed?\n\nThe Bible was printed in Mainz, in present-day Germany.",
+    "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Bible was printed in Mainz, in present-day Germany.",
+        "title": "The Gutenberg Bible",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-printing-year",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "art-culture"
+    ],
+    "prompt": "Around which year was the Gutenberg Bible completed?",
+    "choices": [
+      "1755 AD",
+      "1215 AD",
+      "1455 AD",
+      "1605 AD"
+    ],
+    "correct": 2,
+    "explanation": "The Library of Congress dates its probable completion to late 1455 AD.",
+    "lesson": "Around which year was the Gutenberg Bible completed?\n\nThe Library of Congress dates its probable completion to late 1455 AD.",
+    "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Library of Congress dates its probable completion to late 1455 AD.",
+        "title": "The Gutenberg Bible",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-printing-type",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "inventions-discoveries",
+      "art-culture"
+    ],
+    "prompt": "Which technology was used to print the Gutenberg Bible?",
+    "choices": [
+      "Movable metal type",
+      "Laser printing",
+      "Digital typesetting",
+      "Photocopying"
+    ],
+    "correct": 0,
+    "explanation": "Reusable metal letters helped transform European book production; earlier printing existed in Asia.",
+    "lesson": "Which technology was used to print the Gutenberg Bible?\n\nReusable metal letters helped transform European book production; earlier printing existed in Asia.",
+    "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Reusable metal letters helped transform European book production; earlier printing existed in Asia.",
+        "title": "The Gutenberg Bible",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-surrender-date",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "wars-battles",
+      "important-events"
+    ],
+    "prompt": "When was Germany’s Reims surrender signed?",
+    "choices": [
+      "2 September 1945 AD",
+      "7 June 1945 AD",
+      "8 May 1944 AD",
+      "7 May 1945 AD"
+    ],
+    "correct": 3,
+    "explanation": "The Reims document was signed on 7 May 1945 AD.",
+    "lesson": "When was Germany’s Reims surrender signed?\n\nThe Reims document was signed on 7 May 1945 AD.",
+    "source": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Reims document was signed on 7 May 1945 AD.",
+        "title": "Surrender of Germany",
+        "publisher": "US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-surrender-place",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "wars-battles",
+      "important-events"
+    ],
+    "prompt": "In which French city was that surrender signed?",
+    "choices": [
+      "Marseille",
+      "Bordeaux",
+      "Lyon",
+      "Reims"
+    ],
+    "correct": 3,
+    "explanation": "The signing took place at Allied headquarters in Reims.",
+    "lesson": "In which French city was that surrender signed?\n\nThe signing took place at Allied headquarters in Reims.",
+    "source": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The signing took place at Allied headquarters in Reims.",
+        "title": "Surrender of Germany",
+        "publisher": "US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-surrender-signer",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "wars-battles",
+      "important-events"
+    ],
+    "prompt": "Who signed at Reims for the German High Command?",
+    "choices": [
+      "Walter Bedell Smith",
+      "Alfred Jodl",
+      "Charles de Gaulle",
+      "Dwight Eisenhower"
+    ],
+    "correct": 1,
+    "explanation": "Jodl signed for Germany; Allied representatives also attended.",
+    "lesson": "Who signed at Reims for the German High Command?\n\nJodl signed for Germany; Allied representatives also attended.",
+    "source": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Jodl signed for Germany; Allied representatives also attended.",
+        "title": "Surrender of Germany",
+        "publisher": "US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  },
+  {
+    "id": "world-surrender-berlin",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "historyTopics": [
+      "wars-battles",
+      "important-events"
+    ],
+    "prompt": "Which city hosted a further German surrender signing on 8 May 1945 AD?",
+    "choices": [
+      "Prague",
+      "Berlin",
+      "Rome",
+      "Vienna"
+    ],
+    "correct": 1,
+    "explanation": "A further instrument was signed in Berlin after the Reims agreement.",
+    "lesson": "Which city hosted a further German surrender signing on 8 May 1945 AD?\n\nA further instrument was signed in Berlin after the Reims agreement.",
+    "source": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "kind": "history",
+    "difficulty": 1,
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A further instrument was signed in Berlin after the Reims agreement.",
+        "title": "Surrender of Germany",
+        "publisher": "US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Dates use AD. Source reviewed 25 September 2026."
+      }
+    ]
+  }
+]

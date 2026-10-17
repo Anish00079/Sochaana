@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ancient-history",
+    "emoji": "🏛️",
+    "name": "Ancient History",
+    "photo": "lumbini",
+    "description": "Early Nepal: archaeology, inscriptions and origin traditions.",
+    "chapters": [
+      "history-01",
+      "dynasty-gopala",
+      "dynasty-mahispala",
+      "dynasty-kirat",
+      "history-02",
+      "dynasty-thakuri",
+      "trail-early",
+      "discovery-early",
+      "atlas-evidence",
+      "coverage-early-terai",
+      "chronicle-origins"
+    ]
+  },
+  {
+    "id": "medieval-history",
+    "emoji": "⚔️",
+    "name": "Medieval History",
+    "photo": "atlas-lo",
+    "description": "Medieval kingdoms, trading towns and charters.",
+    "chapters": [
+      "dynasty-karnata",
+      "dynasty-khas-malla",
+      "history-03",
+      "dynasty-malla-kathmandu",
+      "dynasty-malla-patan",
+      "dynasty-malla-bhaktapur",
+      "trail-kingdoms",
+      "discovery-malla",
+      "atlas-west",
+      "atlas-routes",
+      "atlas-settlements",
+      "coverage-himalayan",
+      "chronicle-kingdoms"
+    ]
+  },
+  {
+    "id": "world-history",
+    "emoji": "🌍",
+    "name": "World History",
+    "photo": "world-apollo",
+    "description": "An introduction to world events, printing and exploration. AD dates only.",
+    "chapters": []
+  },
+  {
+    "id": "nepal-history",
+    "emoji": "🇳🇵",
+    "name": "Nepal History",
+    "photo": "patan-evening",
+    "description": "Nepal’s own history, from early evidence to the republic.",
+    "chapters": []
+  },
+  {
+    "id": "kings-empires",
+    "emoji": "👑",
+    "name": "Kings & Empires",
+    "photo": "gorkha",
+    "description": "Rulers, dynasties and the growth of kingdoms.",
+    "chapters": [
+      "dynasty-gopala",
+      "dynasty-mahispala",
+      "dynasty-kirat",
+      "dynasty-thakuri",
+      "dynasty-karnata",
+      "dynasty-khas-malla",
+      "history-03",
+      "dynasty-malla-kathmandu",
+      "dynasty-malla-patan",
+      "dynasty-malla-bhaktapur",
+      "discovery-malla",
+      "atlas-west",
+      "coverage-east",
+      "coverage-farwest",
+      "focus-regions",
+      "history-04",
+      "history-07",
+      "dynasty-shah-monarchy"
+    ]
+  },
+  {
+    "id": "historical-places",
+    "emoji": "🗺️",
+    "name": "Historical Places",
+    "photo": "changu",
+    "description": "Read the past through monuments and historic settlements.",
+    "chapters": [
+      "history-22",
+      "history-36",
+      "atlas-settlements",
+      "atlas-heritage",
+      "coverage-early-terai",
+      "coverage-farwest",
+      "coverage-himalayan"
+    ]
+  },
+  {
+    "id": "important-events",
+    "emoji": "📜",
+    "name": "Important Events",
+    "photo": "wiki-democracy",
+    "description": "Political turning points, agreements and landmark achievements.",
+    "chapters": [
+      "history-08",
+      "history-10",
+      "history-11",
+      "history-12",
+      "coverage-peace-federalism"
+    ]
+  },
+  {
+    "id": "historical-personalities",
+    "emoji": "👤",
+    "name": "Historical Personalities",
+    "photo": "wiki-prithvi",
+    "description": "People whose lives shaped history.",
+    "chapters": [
+      "history-19",
+      "history-21",
+      "history-23",
+      "history-41"
+    ]
+  },
+  {
+    "id": "inventions-discoveries",
+    "emoji": "🔬",
+    "name": "Inventions & Discoveries",
+    "photo": "world-apollo",
+    "description": "Printing technology and the first crewed Moon landing.",
+    "chapters": []
+  },
+  {
+    "id": "wars-battles",
+    "emoji": "🪖",
+    "name": "Wars & Battles",
+    "photo": "nuwakot-tower",
+    "description": "Military campaigns, conflict and surrender.",
+    "chapters": [
+      "history-05",
+      "history-27"
+    ]
+  },
+  {
+    "id": "art-culture",
+    "emoji": "🎨",
+    "name": "Art & Culture",
+    "photo": "patan-evening",
+    "description": "Architecture, craftsmanship and the history of books.",
+    "chapters": [
+      "history-22",
+      "trail-kingdoms",
+      "coverage-mithila",
+      "focus-arts"
+    ]
+  }
+]

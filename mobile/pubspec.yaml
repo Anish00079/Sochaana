@@ -1,0 +1,64 @@
+name: nepal_quiz
+description: Learn about Nepal and play quizzes with friends.
+publish_to: none
+version: 0.17.0+30
+environment:
+  sdk: ^3.13.2
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  nepal_quiz_api:
+    path: ../flutter_client
+  flutter_svg: ^2.2.0
+  shared_preferences: ^2.5.3
+  audioplayers: ^6.8.1
+  web: ^1.1.1
+  http: ^1.6.0
+  file_picker: ^10.3.10
+  image_picker: ^1.2.1
+  # Newer implementations require built-in Kotlin, disabled by this app.
+  image_picker_android: 0.8.13+14
+  pdfx: ^2.9.2
+  google_mlkit_text_recognition: ^0.15.0
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+  # This project's Flutter Android template disables AGP built-in Kotlin.
+  # Keep the Java-based implementation until that build configuration migrates.
+  url_launcher_android: 6.3.29
+  supabase_flutter: ^2.17.2
+  nepali_utils: 3.0.8
+  flutter_secure_storage: 10.0.0
+  google_mobile_ads: 9.1.0
+  # 4.12.1+ requires built-in Kotlin, disabled by this project's Android template.
+  webview_flutter_android: 4.12.0
+  firebase_core: ^4.15.0
+  firebase_auth: ^6.7.0
+  cloud_functions: ^6.5.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/audio/
+    - assets/photos/
+    - assets/fonts/OFL.txt
+    - assets/fonts/NotoSans-OFL.txt
+    - assets/fonts/Thai-OFL.txt
+
+  fonts:
+    - family: NotoSansDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSansDevanagari.ttf
+
+    - family: NotoSansThai
+      fonts:
+        - asset: assets/fonts/NotoSansThai.ttf
+
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans.ttf

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "np-chronicle-origins-story",
+    "category": "chronicle-origins",
+    "prompt": "How should the story of Manjushri opening the Kathmandu Valley be presented?",
+    "choices": [
+      "As a royal decree preserved in an inscription",
+      "As a sacred origin tradition",
+      "As a date established by geological measurement",
+      "As a contemporary account by an eyewitness"
+    ],
+    "correct": 1,
+    "explanation": "The tourism board explicitly presents the Manjushri account as a legend. Its cultural meaning is different from archaeological proof.",
+    "source": "https://ntb.gov.np/kathmandu-valley",
+    "lesson": "How should the story of Manjushri opening the Kathmandu Valley be presented?\n\nThe tourism board explicitly presents the Manjushri account as a legend. Its cultural meaning is different from archaeological proof.",
+    "kind": "belief",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The tourism board explicitly presents the Manjushri account as a legend. Its cultural meaning is different from archaeological proof.",
+        "surprise": "The story places the opening at Chobar, connecting a remembered narrative with a real place in the valley.",
+        "title": "Kathmandu Valley: the Manjushri tradition",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/kathmandu-valley",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-origins-layers",
+    "category": "chronicle-origins",
+    "prompt": "What does an older timber shrine beneath later brick structures at Lumbini show?",
+    "choices": [
+      "A later timber repair added above the original brick shrine",
+      "A single construction phase using mixed building materials",
+      "An unrelated building moved onto the site in modern times",
+      "Several phases of activity at the same site"
+    ],
+    "correct": 3,
+    "explanation": "Archaeological layers reveal changes at one location over time. A later building can cover earlier activity without erasing every trace.",
+    "source": "https://www.unesco.org/en/articles/earliest-buddhist-shrines-south-asia-discovered-lumbini-buddhas-birthplace-nepal",
+    "lesson": "What does an older timber shrine beneath later brick structures at Lumbini show?\n\nArchaeological layers reveal changes at one location over time. A later building can cover earlier activity without erasing every trace.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Archaeological layers reveal changes at one location over time. A later building can cover earlier activity without erasing every trace.",
+        "surprise": "Researchers can study soil and postholes as well as impressive monuments; small traces can change a site’s timeline.",
+        "title": "Earlier shrines discovered at Lumbini",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/earliest-buddhist-shrines-south-asia-discovered-lumbini-buddhas-birthplace-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-origins-pillar",
+    "category": "chronicle-origins",
+    "prompt": "Which type of evidence connects Ashoka with an ancient visit to Lumbini?",
+    "choices": [
+      "A coin hoard bearing the ruler's portrait",
+      "A pilgrimage account composed many centuries later",
+      "A royal genealogy copied in a later chronicle",
+      "An inscription on a stone pillar"
+    ],
+    "correct": 3,
+    "explanation": "The surviving pillar inscription is material and written evidence. It helps distinguish a documented visit from later retellings.",
+    "source": "https://whc.unesco.org/en/list/666/",
+    "lesson": "Which type of evidence connects Ashoka with an ancient visit to Lumbini?\n\nThe surviving pillar inscription is material and written evidence. It helps distinguish a documented visit from later retellings.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The surviving pillar inscription is material and written evidence. It helps distinguish a documented visit from later retellings.",
+        "surprise": "Lumbini contains remains of monasteries and stupas from different centuries, not only a single pillar.",
+        "title": "Lumbini",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/666/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-origins-chronology",
+    "category": "chronicle-origins",
+    "prompt": "Why should very precise dates for early Gopala rulers be treated cautiously?",
+    "choices": [
+      "Early dynastic traditions are not a complete dated archive",
+      "Every old story is a census",
+      "All sources use the same calendar",
+      "The valley had no remembered traditions"
+    ],
+    "correct": 0,
+    "explanation": "Traditional king lists are valuable cultural records, but they do not establish a secure date for every reign without supporting evidence.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "Why should very precise dates for early Gopala rulers be treated cautiously?\n\nTraditional king lists are valuable cultural records, but they do not establish a secure date for every reign without supporting evidence.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Traditional king lists are valuable cultural records, but they do not establish a secure date for every reign without supporting evidence.",
+        "surprise": "The name Nepal has been used in changing political and geographical settings; an ancient valley account is not automatically a history of every modern district.",
+        "title": "Nepal: origin traditions and political history",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-origins-changu",
+    "category": "chronicle-origins",
+    "prompt": "What makes Changu Narayan useful when studying early recorded history?",
+    "choices": [
+      "Its excavated record of the Buddha's birthplace",
+      "Its complete surviving archive of Gopala court records",
+      "Its original signed copy of the Sugauli Treaty",
+      "Its inscriptions and surviving heritage"
+    ],
+    "correct": 3,
+    "explanation": "Changu Narayan is part of the Kathmandu Valley heritage property. Written evidence and its setting offer different clues about the past.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "lesson": "What makes Changu Narayan useful when studying early recorded history?\n\nChangu Narayan is part of the Kathmandu Valley heritage property. Written evidence and its setting offer different clues about the past.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Changu Narayan is part of the Kathmandu Valley heritage property. Written evidence and its setting offer different clues about the past.",
+        "surprise": "The Kathmandu Valley World Heritage property comprises seven monument zones, so one inscription belongs to a wider heritage landscape.",
+        "title": "Kathmandu Valley",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-kingdoms-parallel",
+    "category": "chronicle-kingdoms",
+    "prompt": "Which statement helps place Sinja in Nepal’s wider history?",
+    "choices": [
+      "Medieval capitals had no settlements",
+      "All political life was confined to Kathmandu",
+      "Western kingdoms had histories alongside the valley kingdoms",
+      "Sinja was founded after federalism"
+    ],
+    "correct": 2,
+    "explanation": "The Sinja remains document an important western centre. A national history must compare regions rather than use one valley as the whole story.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which statement helps place Sinja in Nepal’s wider history?\n\nThe Sinja remains document an important western centre. A national history must compare regions rather than use one valley as the whole story.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The Sinja remains document an important western centre. A national history must compare regions rather than use one valley as the whole story.",
+        "surprise": "Excavations at Sinja revealed settlement features including water conduits, offering clues about daily life beyond royal names.",
+        "title": "Sinja Valley: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5263/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-kingdoms-cities",
+    "category": "chronicle-kingdoms",
+    "prompt": "Which group belongs together when studying the Malla cities of the Kathmandu Valley?",
+    "choices": [
+      "Kathmandu, Patan and Bhaktapur",
+      "Kathmandu, Patan and Kirtipur",
+      "Patan, Bhaktapur and Panauti",
+      "Kathmandu, Bhaktapur and Banepa"
+    ],
+    "correct": 0,
+    "explanation": "The three royal city centres preserve major palace squares and religious monuments associated with the valley’s urban history.",
+    "source": "https://whc.unesco.org/en/list/121/",
+    "lesson": "Which group belongs together when studying the Malla cities of the Kathmandu Valley?\n\nThe three royal city centres preserve major palace squares and religious monuments associated with the valley’s urban history.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The three royal city centres preserve major palace squares and religious monuments associated with the valley’s urban history.",
+        "surprise": "Palace squares also contain temples and public spaces, so they reveal religious and civic life as well as kingship.",
+        "title": "Kathmandu Valley",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/121/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-kingdoms-mustang",
+    "category": "chronicle-kingdoms",
+    "prompt": "Why does a trade-route map help explain Lo Manthang’s importance?",
+    "choices": [
+      "It dates every house to the same year",
+      "It proves the city was an ocean port",
+      "It connects a walled settlement with movement across the Himalaya",
+      "It replaces all archaeological research"
+    ],
+    "correct": 2,
+    "explanation": "Lo Manthang’s setting near a trans-Himalayan corridor helps explain exchange and settlement. Geography provides context alongside monuments.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "lesson": "Why does a trade-route map help explain Lo Manthang’s importance?\n\nLo Manthang’s setting near a trans-Himalayan corridor helps explain exchange and settlement. Geography provides context alongside monuments.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Lo Manthang’s setting near a trans-Himalayan corridor helps explain exchange and settlement. Geography provides context alongside monuments.",
+        "surprise": "A city wall, palace and monasteries survive together at Lo Manthang, linking defence, authority and religious life.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-kingdoms-craft",
+    "category": "chronicle-kingdoms",
+    "prompt": "What does studying Tansen alongside royal capitals add to history?",
+    "choices": [
+      "A record of every ancient election",
+      "The role of trade, craft and town life",
+      "Proof that only kings shaped society",
+      "A claim that all towns are equally old"
+    ],
+    "correct": 1,
+    "explanation": "Tansen’s heritage description connects its townscape with trade and craftsmanship. Economic and social activities also shape historical change.",
+    "source": "https://whc.unesco.org/en/tentativelists/5262/",
+    "lesson": "What does studying Tansen alongside royal capitals add to history?\n\nTansen’s heritage description connects its townscape with trade and craftsmanship. Economic and social activities also shape historical change.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Tansen’s heritage description connects its townscape with trade and craftsmanship. Economic and social activities also shape historical change.",
+        "surprise": "A town’s street pattern and houses can be historical evidence, even when they are less famous than a palace.",
+        "title": "Tansen: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5262/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-kingdoms-listing",
+    "category": "chronicle-kingdoms",
+    "prompt": "What should a learner avoid concluding from Lo Manthang’s UNESCO Tentative List entry?",
+    "choices": [
+      "That its nomination can be studied",
+      "That the place has cultural significance",
+      "That its history involves settlement",
+      "That tentative listing already means World Heritage inscription"
+    ],
+    "correct": 3,
+    "explanation": "A tentative entry is a proposal submitted by a state. It is different from a final decision to inscribe a property on the World Heritage List.",
+    "source": "https://whc.unesco.org/en/tentativelists/5256/",
+    "lesson": "What should a learner avoid concluding from Lo Manthang’s UNESCO Tentative List entry?\n\nA tentative entry is a proposal submitted by a state. It is different from a final decision to inscribe a property on the World Heritage List.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "A tentative entry is a proposal submitted by a state. It is different from a final decision to inscribe a property on the World Heritage List.",
+        "surprise": "Reading a heritage source means checking its status as well as its description: proposal, evaluation and inscription are different steps.",
+        "title": "Lo Manthang: tentative-list submission",
+        "publisher": "Department of Archaeology / UNESCO",
+        "url": "https://whc.unesco.org/en/tentativelists/5256/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-state-sequence",
+    "category": "chronicle-state",
+    "prompt": "Which came later: Gorkha’s valley conquests or formal Nepal–UK diplomatic relations?",
+    "choices": [
+      "Neither occurred before 2008",
+      "Formal Nepal–UK diplomatic relations",
+      "Both occurred in the same year",
+      "Gorkha’s valley conquests"
+    ],
+    "correct": 1,
+    "explanation": "Formal relations began in 1816, after the eighteenth-century valley conquests. Compare the events as stages rather than a single founding date.",
+    "source": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "lesson": "Which came later: Gorkha’s valley conquests or formal Nepal–UK diplomatic relations?\n\nFormal relations began in 1816, after the eighteenth-century valley conquests. Compare the events as stages rather than a single founding date.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Formal relations began in 1816, after the eighteenth-century valley conquests. Compare the events as stages rather than a single founding date.",
+        "surprise": "Nepal established its first overseas diplomatic mission in London in 1934, much later than the start of formal relations.",
+        "title": "Nepal–United Kingdom relations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-state-sugauli",
+    "category": "chronicle-state",
+    "prompt": "The Sugauli settlement is best studied together with which earlier event?",
+    "choices": [
+      "The Anglo-Nepalese War",
+      "The Nepal–China War of 1792",
+      "The Nepal–Tibet War of 1855–1856",
+      "The Indian Rebellion of 1857"
+    ],
+    "correct": 0,
+    "explanation": "The settlement followed the Anglo-Nepalese War and shaped Nepal’s relations with the British. It belongs to nineteenth-century diplomacy.",
+    "source": "https://www.gov.uk/government/speeches/two-hundred-years-of-nepal-britain-relations-a-way-forward",
+    "lesson": "The Sugauli settlement is best studied together with which earlier event?\n\nThe settlement followed the Anglo-Nepalese War and shaped Nepal’s relations with the British. It belongs to nineteenth-century diplomacy.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The settlement followed the Anglo-Nepalese War and shaped Nepal’s relations with the British. It belongs to nineteenth-century diplomacy.",
+        "surprise": "A treaty’s signing and ratification can have different dates. This is why a careful timeline names the exact event.",
+        "title": "Two hundred years of Nepal–Britain relations",
+        "publisher": "British Embassy Kathmandu",
+        "url": "https://www.gov.uk/government/speeches/two-hundred-years-of-nepal-britain-relations-a-way-forward",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-state-rana",
+    "category": "chronicle-state",
+    "prompt": "During Rana rule, which distinction is essential?",
+    "choices": [
+      "Rana prime ministers served under a parliament chosen by universal voting",
+      "Shah kings remained, while Rana prime ministers controlled government",
+      "Shah kings directly selected a new elected prime minister each year",
+      "Rana kings held the throne while Shah ministers ran the government"
+    ],
+    "correct": 1,
+    "explanation": "Hereditary Rana premiership and the Shah monarchy were different institutions. Holding the royal title did not mean controlling government.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "During Rana rule, which distinction is essential?\n\nHereditary Rana premiership and the Shah monarchy were different institutions. Holding the royal title did not mean controlling government.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Hereditary Rana premiership and the Shah monarchy were different institutions. Holding the royal title did not mean controlling government.",
+        "surprise": "Following the title “king” alone can miss who actually exercised power; institutional history asks who made decisions.",
+        "title": "Nepal: origin traditions and political history",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-state-recognition",
+    "category": "chronicle-state",
+    "prompt": "What did the 1923 Nepal–Britain treaty recognise in writing?",
+    "choices": [
+      "Nepal's permanent neutrality in international conflicts",
+      "Nepal's recovery of all territory lost under the Sugauli Treaty",
+      "Nepal's membership in the League of Nations",
+      "Nepal’s independence"
+    ],
+    "correct": 3,
+    "explanation": "The treaty explicitly recognised Nepal’s independence. It was a diplomatic milestone, not the creation of the later republic or federal system.",
+    "source": "https://www.gov.uk/government/speeches/two-hundred-years-of-nepal-britain-relations-a-way-forward",
+    "lesson": "What did the 1923 Nepal–Britain treaty recognise in writing?\n\nThe treaty explicitly recognised Nepal’s independence. It was a diplomatic milestone, not the creation of the later republic or federal system.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The treaty explicitly recognised Nepal’s independence. It was a diplomatic milestone, not the creation of the later republic or federal system.",
+        "surprise": "Nepal and Britain’s formal relationship predates the 1923 treaty: relations had already begun in 1816.",
+        "title": "Two hundred years of Nepal–Britain relations",
+        "publisher": "British Embassy Kathmandu",
+        "url": "https://www.gov.uk/government/speeches/two-hundred-years-of-nepal-britain-relations-a-way-forward",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-state-institutions",
+    "category": "chronicle-state",
+    "prompt": "What does Tri-Chandra’s establishment in 1918 help show about the Rana period?",
+    "choices": [
+      "Educational institutions developed within a restrictive political system",
+      "Every person already had equal access to higher education",
+      "Nepal had already become a republic",
+      "Tribhuvan University existed before the college"
+    ],
+    "correct": 0,
+    "explanation": "Institutional beginnings and equal public access are different questions. A college’s founding does not prove that everyone could attend.",
+    "source": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+    "lesson": "What does Tri-Chandra’s establishment in 1918 help show about the Rana period?\n\nInstitutional beginnings and equal public access are different questions. A college’s founding does not prove that everyone could attend.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Institutional beginnings and equal public access are different questions. A college’s founding does not prove that everyone could attend.",
+        "surprise": "Tri-Chandra College predates Tribhuvan University, founded in 1959; a college and a university are different institutional milestones.",
+        "title": "History of higher education",
+        "publisher": "Tribhuvan University Alumni Association",
+        "url": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-democracy-parliament",
+    "category": "chronicle-democracy",
+    "prompt": "Which example shows parliamentary oversight beginning with the 1959 elected House?",
+    "choices": [
+      "Direct election of the chief justice by parliament",
+      "Provision for a Public Accounts Committee",
+      "Parliamentary appointment of every provincial governor",
+      "An elected upper house controlling royal succession"
+    ],
+    "correct": 1,
+    "explanation": "The House’s official account traces the Public Accounts Committee to 1959. Oversight concerns how public resources and decisions are examined.",
+    "source": "https://hr.parliament.gov.np/en/committees/Public-Accounts-Committee",
+    "lesson": "Which example shows parliamentary oversight beginning with the 1959 elected House?\n\nThe House’s official account traces the Public Accounts Committee to 1959. Oversight concerns how public resources and decisions are examined.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The House’s official account traces the Public Accounts Committee to 1959. Oversight concerns how public resources and decisions are examined.",
+        "surprise": "Parliamentary history includes committees and scrutiny of spending, not only elections and prime ministers.",
+        "title": "History of the Public Accounts Committee",
+        "publisher": "House of Representatives, Nepal",
+        "url": "https://hr.parliament.gov.np/en/committees/Public-Accounts-Committee",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-democracy-takeover",
+    "category": "chronicle-democracy",
+    "prompt": "What distinguishes the change in 1960 from the election of 1959?",
+    "choices": [
+      "The king transferred executive authority to the elected cabinet",
+      "The prime minister dissolved parliament and called an early election",
+      "The king dismissed the elected government and parliament",
+      "Parliament replaced the prime minister through a no-confidence vote"
+    ],
+    "correct": 2,
+    "explanation": "The royal takeover ended the elected parliamentary government. The partyless Panchayat system belongs to the period that followed.",
+    "source": "https://na.parliament.gov.np/np/parliament-history",
+    "lesson": "What distinguishes the change in 1960 from the election of 1959?\n\nThe royal takeover ended the elected parliamentary government. The partyless Panchayat system belongs to the period that followed.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The royal takeover ended the elected parliamentary government. The partyless Panchayat system belongs to the period that followed.",
+        "surprise": "The Nepali parliament’s historical account uses Bikram Sambat dates; comparing it with an English timeline requires checking the calendar.",
+        "title": "Parliamentary history",
+        "publisher": "National Assembly, Nepal",
+        "url": "https://na.parliament.gov.np/np/parliament-history",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-democracy-movement",
+    "category": "chronicle-democracy",
+    "prompt": "Which statement correctly separates the 1990 and 2008 changes?",
+    "choices": [
+      "1990 restored multiparty constitutional monarchy and 2008 declared a republic",
+      "1990 declared a republic and 2008 restored constitutional monarchy",
+      "1990 introduced the Panchayat system and 2008 restored multiparty monarchy",
+      "1990 ended Rana rule and 2008 introduced the Panchayat system"
+    ],
+    "correct": 0,
+    "explanation": "Multiparty constitutional monarchy and a republic are different political arrangements. The movements and institutions should not be merged into one date.",
+    "source": "https://na.parliament.gov.np/np/parliament-history",
+    "lesson": "Which statement correctly separates the 1990 and 2008 changes?\n\nMultiparty constitutional monarchy and a republic are different political arrangements. The movements and institutions should not be merged into one date.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Multiparty constitutional monarchy and a republic are different political arrangements. The movements and institutions should not be merged into one date.",
+        "surprise": "The 1990 constitutional arrangement included two parliamentary houses; changes in institutions can accompany changes in political rights.",
+        "title": "Parliamentary history",
+        "publisher": "National Assembly, Nepal",
+        "url": "https://na.parliament.gov.np/np/parliament-history",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-democracy-un",
+    "category": "chronicle-democracy",
+    "prompt": "Which event places Nepal in a wider international story during the 1950s?",
+    "choices": [
+      "Admission to the United Nations in 1955",
+      "The 1923 friendship treaty",
+      "The 2008 republic declaration",
+      "The 2015 constitution"
+    ],
+    "correct": 0,
+    "explanation": "Nepal joined the United Nations on 14 December 1955. Diplomatic developments belong alongside domestic political changes in a timeline.",
+    "source": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "lesson": "Which event places Nepal in a wider international story during the 1950s?\n\nNepal joined the United Nations on 14 December 1955. Diplomatic developments belong alongside domestic political changes in a timeline.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Nepal joined the United Nations on 14 December 1955. Diplomatic developments belong alongside domestic political changes in a timeline.",
+        "surprise": "Nepal established its permanent mission to the UN in New York in 1956, after admission the previous year.",
+        "title": "Nepal and the United Nations",
+        "publisher": "Ministry of Foreign Affairs, Nepal",
+        "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-democracy-peace-sequence",
+    "category": "chronicle-democracy",
+    "prompt": "Which sequence correctly places the 2006 peace agreement?",
+    "choices": [
+      "Later constitutional transformation, peace agreement, armed conflict",
+      "Armed conflict, peace agreement, later constitutional transformation",
+      "Peace agreement, armed conflict, later constitutional transformation",
+      "Armed conflict, later constitutional transformation, peace agreement"
+    ],
+    "correct": 1,
+    "explanation": "The November 2006 agreement followed the conflict. A peace agreement and the later writing of a new constitution are connected but distinct steps.",
+    "source": "https://press.un.org/en/2006/sc8883.doc.htm",
+    "lesson": "Which sequence correctly places the 2006 peace agreement?\n\nThe November 2006 agreement followed the conflict. A peace agreement and the later writing of a new constitution are connected but distinct steps.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The November 2006 agreement followed the conflict. A peace agreement and the later writing of a new constitution are connected but distinct steps.",
+        "surprise": "A peace agreement is a starting framework for a process; signing it does not instantly settle every question of justice or representation.",
+        "title": "Security Council welcomes the 2006 peace agreement",
+        "publisher": "United Nations",
+        "url": "https://press.un.org/en/2006/sc8883.doc.htm",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-republic-assembly-role",
+    "category": "chronicle-republic",
+    "prompt": "Why does the Constituent Assembly belong in both constitutional and political history?",
+    "choices": [
+      "It was a hereditary palace council",
+      "It operated only as a bank",
+      "It existed only in the Licchavi era",
+      "It represented an elected body shaping the future state"
+    ],
+    "correct": 3,
+    "explanation": "The elected Assembly declared a republic in 2008 and was central to constitution making. These roles connect representation with state transformation.",
+    "source": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "lesson": "Why does the Constituent Assembly belong in both constitutional and political history?\n\nThe elected Assembly declared a republic in 2008 and was central to constitution making. These roles connect representation with state transformation.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The elected Assembly declared a republic in 2008 and was central to constitution making. These roles connect representation with state transformation.",
+        "surprise": "Declaring a republic and completing a constitution are separate milestones; Nepal’s new constitution followed in 2015.",
+        "title": "Nepal statement at the General Assembly, 2008",
+        "publisher": "United Nations",
+        "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-republic-three-levels",
+    "category": "chronicle-republic",
+    "prompt": "Which example reflects the federal structure set out in 2015?",
+    "choices": [
+      "Provincial governments holding all powers with no local governments",
+      "Federal and district governments with provinces as advisory regions",
+      "Local governments reporting directly to a hereditary central cabinet",
+      "Local, provincial and federal governments with assigned powers"
+    ],
+    "correct": 3,
+    "explanation": "The constitution distributes government across three levels. Provinces are parts of one federal state, not separate sovereign countries.",
+    "source": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "lesson": "Which example reflects the federal structure set out in 2015?\n\nThe constitution distributes government across three levels. Provinces are parts of one federal state, not separate sovereign countries.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The constitution distributes government across three levels. Provinces are parts of one federal state, not separate sovereign countries.",
+        "surprise": "Reading a constitution involves its schedules as well as its articles: schedules set out lists of government powers.",
+        "title": "Constitution of Nepal: text",
+        "publisher": "Comparative Constitutions Project",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-republic-elections",
+    "category": "chronicle-republic",
+    "prompt": "What made the 2017 elections significant after the 2015 Constitution?",
+    "choices": [
+      "They ended the Licchavi dynasty",
+      "They first introduced the Rana premiership",
+      "They founded the East India Company",
+      "They helped implement the new federal structure"
+    ],
+    "correct": 3,
+    "explanation": "The UN described the elections as an important step in implementing the federal structure. A legal framework needs institutions and elected representatives.",
+    "source": "https://www.un.org/sg/en/content/sg/statements/2017-12-08/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+    "lesson": "What made the 2017 elections significant after the 2015 Constitution?\n\nThe UN described the elections as an important step in implementing the federal structure. A legal framework needs institutions and elected representatives.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The UN described the elections as an important step in implementing the federal structure. A legal framework needs institutions and elected representatives.",
+        "surprise": "Constitution-making and elections answer different questions: the first sets rules, while elections choose representatives under them.",
+        "title": "Statement on the 2017 elections",
+        "publisher": "United Nations Secretary-General",
+        "url": "https://www.un.org/sg/en/content/sg/statements/2017-12-08/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-republic-women",
+    "category": "chronicle-republic",
+    "prompt": "Which milestone is associated with Bidya Devi Bhandari in 2015?",
+    "choices": [
+      "Becoming Nepal's first woman prime minister",
+      "Becoming Nepal's first woman chief justice",
+      "Becoming Nepal’s first woman president",
+      "Becoming Nepal's first woman speaker of parliament"
+    ],
+    "correct": 2,
+    "explanation": "Bhandari became the second president of the republic and the first woman to hold the office. Presidency and premiership are different positions.",
+    "source": "https://president.gov.np/history-background/",
+    "lesson": "Which milestone is associated with Bidya Devi Bhandari in 2015?\n\nBhandari became the second president of the republic and the first woman to hold the office. Presidency and premiership are different positions.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Bhandari became the second president of the republic and the first woman to hold the office. Presidency and premiership are different positions.",
+        "surprise": "The presidency began with the republic in 2008; it is a much newer institution than Nepal’s earlier monarchy.",
+        "title": "History and background of the presidency",
+        "publisher": "Office of the President, Nepal",
+        "url": "https://president.gov.np/history-background/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-republic-recovery",
+    "category": "chronicle-republic",
+    "prompt": "Why does a history of the 2015 earthquake continue into later years?",
+    "choices": [
+      "Rebuilding and conservation are continuing processes",
+      "Old monuments never require repairs",
+      "Only the disaster date has historical meaning",
+      "All recovery ended on the day of the earthquake"
+    ],
+    "correct": 0,
+    "explanation": "UNESCO reported continuing conservation coordination in 2026. Recovery includes communities, skills and decisions made long after the initial disaster.",
+    "source": "https://www.unesco.org/en/articles/kathmandu-valley-heritage-preservation-gains-ground",
+    "lesson": "Why does a history of the 2015 earthquake continue into later years?\n\nUNESCO reported continuing conservation coordination in 2026. Recovery includes communities, skills and decisions made long after the initial disaster.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "UNESCO reported continuing conservation coordination in 2026. Recovery includes communities, skills and decisions made long after the initial disaster.",
+        "surprise": "A restored monument preserves heritage through new work, so its visible materials may have several different dates.",
+        "title": "Kathmandu Valley heritage preservation gains ground",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/articles/kathmandu-valley-heritage-preservation-gains-ground",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-today-president",
+    "category": "chronicle-today",
+    "prompt": "Who took office as Nepal’s president on 13 March 2023?",
+    "choices": [
+      "Ramchandra Paudel",
+      "Bidya Devi Bhandari",
+      "Ram Baran Yadav",
+      "Sushila Karki"
+    ],
+    "correct": 0,
+    "explanation": "The president’s official biography records the start of Paudel’s presidency on 13 March 2023. A dated question remains clear when offices later change.",
+    "source": "https://president.gov.np/personal-details-of-right-honuarable-president-mr-ramchandra-paudel/",
+    "lesson": "Who took office as Nepal’s president on 13 March 2023?\n\nThe president’s official biography records the start of Paudel’s presidency on 13 March 2023. A dated question remains clear when offices later change.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The president’s official biography records the start of Paudel’s presidency on 13 March 2023. A dated question remains clear when offices later change.",
+        "surprise": "A biography can record several public roles across one person’s life; an office and the date it was held must be read together.",
+        "title": "Ramchandra Paudel: official biography",
+        "publisher": "Office of the President, Nepal",
+        "url": "https://president.gov.np/personal-details-of-right-honuarable-president-mr-ramchandra-paudel/",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-today-interim",
+    "category": "chronicle-today",
+    "prompt": "Who delivered Nepal’s Constitution Day address as interim prime minister on 19 September 2025?",
+    "choices": [
+      "Pushpa Kamal Dahal",
+      "Sher Bahadur Deuba",
+      "K.P. Sharma Oli",
+      "Sushila Karki"
+    ],
+    "correct": 3,
+    "explanation": "The address published by UNDP is attributed to Prime Minister Sushila Karki and discusses preparations for the March 2026 House election.",
+    "source": "https://www.undp.org/nepal/speeches/address-right-honourable-prime-minister-mrs-sushila-karki-occasion-constitution-day-and-national-day-bs-2082-19-september-2025",
+    "lesson": "Who delivered Nepal’s Constitution Day address as interim prime minister on 19 September 2025?\n\nThe address published by UNDP is attributed to Prime Minister Sushila Karki and discusses preparations for the March 2026 House election.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The address published by UNDP is attributed to Prime Minister Sushila Karki and discusses preparations for the March 2026 House election.",
+        "surprise": "The same address labels 19 September 2025 as Constitution Day 2082 BS, showing two calendars describing one occasion.",
+        "title": "Constitution Day address, 19 September 2025",
+        "publisher": "Prime Minister of Nepal / UNDP",
+        "url": "https://www.undp.org/nepal/speeches/address-right-honourable-prime-minister-mrs-sushila-karki-occasion-constitution-day-and-national-day-bs-2082-19-september-2025",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-today-poll",
+    "category": "chronicle-today",
+    "prompt": "According to UNDP’s final report, when was Nepal’s 2026 House of Representatives election held?",
+    "choices": [
+      "4 March 2026",
+      "5 March 2026",
+      "6 March 2026",
+      "3 March 2026"
+    ],
+    "correct": 1,
+    "explanation": "The report records polling on 5 March 2026. The election date should be distinguished from the later date a prime minister took office.",
+    "source": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+    "lesson": "According to UNDP’s final report, when was Nepal’s 2026 House of Representatives election held?\n\nThe report records polling on 5 March 2026. The election date should be distinguished from the later date a prime minister took office.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The report records polling on 5 March 2026. The election date should be distinguished from the later date a prime minister took office.",
+        "surprise": "The 275-member House combines 165 constituency seats with 110 proportional-representation seats.",
+        "title": "Online platforms in the 2026 House election: final report",
+        "publisher": "UNDP",
+        "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-today-premier",
+    "category": "chronicle-today",
+    "prompt": "Whose assumption of Nepal’s premiership was officially congratulated on 27 March 2026?",
+    "choices": [
+      "Sher Bahadur Deuba",
+      "K.P. Sharma Oli",
+      "Balendra Shah",
+      "Pushpa Kamal Dahal"
+    ],
+    "correct": 2,
+    "explanation": "Japan’s foreign ministry published congratulations on Balendra Shah’s assumption of office on 27 March 2026, providing a dated diplomatic record.",
+    "source": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+    "lesson": "Whose assumption of Nepal’s premiership was officially congratulated on 27 March 2026?\n\nJapan’s foreign ministry published congratulations on Balendra Shah’s assumption of office on 27 March 2026, providing a dated diplomatic record.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "Japan’s foreign ministry published congratulations on Balendra Shah’s assumption of office on 27 March 2026, providing a dated diplomatic record.",
+        "surprise": "Diplomatic congratulations are also primary sources: they can help establish when a change of government was recognised.",
+        "title": "Congratulations on Balendra Shah taking office, 27 March 2026",
+        "publisher": "Ministry of Foreign Affairs, Japan",
+        "url": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  },
+  {
+    "id": "np-chronicle-today-scheduled",
+    "category": "chronicle-today",
+    "prompt": "As reviewed on 22 September 2026, how should Nepal’s LDC graduation on 24 November 2026 be described?",
+    "choices": [
+      "A scheduled future milestone",
+      "A past graduation being marked by an anniversary",
+      "A scheduled milestone that had been formally cancelled",
+      "A graduation already completed before the review date"
+    ],
+    "correct": 0,
+    "explanation": "The UN portal lists graduation as scheduled for 24 November 2026. That date is after this content’s review date, so it is not recorded as completed.",
+    "source": "https://www.un.org/ldcportal/node/819",
+    "lesson": "As reviewed on 22 September 2026, how should Nepal’s LDC graduation on 24 November 2026 be described?\n\nThe UN portal lists graduation as scheduled for 24 November 2026. That date is after this content’s review date, so it is not recorded as completed.",
+    "kind": "history",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "facts": [
+      {
+        "text": "The UN portal lists graduation as scheduled for 24 November 2026. That date is after this content’s review date, so it is not recorded as completed.",
+        "surprise": "A good timeline can contain plans, but it labels them clearly so that a target date is not mistaken for an accomplished event.",
+        "title": "Nepal graduation status",
+        "publisher": "United Nations LDC Portal",
+        "url": "https://www.un.org/ldcportal/node/819",
+        "attribution": "SochaaNaa! original learning notes",
+        "sourceNote": "Reviewed 22 September 2026. Dates are CE unless marked BCE or BS. Recent events are dated snapshots, not live updates."
+      }
+    ]
+  }
+]

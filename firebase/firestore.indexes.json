@@ -1,0 +1,11 @@
+{
+  "indexes": [
+    { "collectionGroup": "entries", "queryScope": "COLLECTION", "fields": [{ "fieldPath": "province", "order": "ASCENDING" }, { "fieldPath": "xp", "order": "DESCENDING" }] },
+    { "collectionGroup": "leaderboard", "queryScope": "COLLECTION", "fields": [{ "fieldPath": "province", "order": "ASCENDING" }, { "fieldPath": "score", "order": "DESCENDING" }] }
+  ],
+  "fieldOverrides": [
+    { "collectionGroup": "quizSessions", "fieldPath": "deleteAfter", "ttl": true, "indexes": [] },
+    { "collectionGroup": "quizSessions", "fieldPath": "questions", "indexes": [] },
+    { "collectionGroup": "quizSessions", "fieldPath": "answers", "indexes": [] }
+  ]
+}

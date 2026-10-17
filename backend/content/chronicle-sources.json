@@ -1,0 +1,338 @@
+{
+  "tilaurakot": {
+    "title": "Tilaurakot conservation and nomination planning",
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/document/185683",
+    "checked": "2026-09-22"
+  },
+  "tilaurakot2025": {
+    "title": "Decision 47 COM 8B.19, 2025",
+    "publisher": "UNESCO World Heritage Committee",
+    "url": "https://whc.unesco.org/en/decisions/8953",
+    "checked": "2026-09-22"
+  },
+  "ramagrama": {
+    "title": "Archaeological explorations at Ramagrama",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/articles/new-archaeological-explorations-ramagrama-begin",
+    "checked": "2026-09-22"
+  },
+  "lumbini": {
+    "title": "Lumbini",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/666/",
+    "checked": "2026-09-22"
+  },
+  "janakpur": {
+    "title": "Janakpur",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/janakpur",
+    "checked": "2026-09-22"
+  },
+  "janaki": {
+    "title": "Ram Janaki Temple: tentative-list submission",
+    "publisher": "Department of Archaeology / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5261/",
+    "checked": "2026-09-22"
+  },
+  "mithila": {
+    "title": "Mithila Art",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/mithila-art",
+    "checked": "2026-09-22"
+  },
+  "vivah": {
+    "title": "Janakpur and Vivah Panchami",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/en/janakpur-and-vivah-panchami",
+    "checked": "2026-09-22"
+  },
+  "dharan": {
+    "title": "Dharan: municipal introduction",
+    "publisher": "Dharan Submetropolitan City",
+    "url": "https://www.dharan.gov.np/ne/node?page_id=4996&qt-qtabs=1",
+    "checked": "2026-09-22"
+  },
+  "dharan-markets": {
+    "title": "Dharan filming destination: historical background",
+    "publisher": "Film Development Board, Nepal",
+    "url": "https://www.film.gov.np/destination/36",
+    "checked": "2026-09-22"
+  },
+  "dadeldhura": {
+    "title": "Dadeldhura district introduction",
+    "publisher": "District Administration Office, Dadeldhura",
+    "url": "https://daodadeldhura.moha.gov.np/index.php/page/district-information",
+    "checked": "2026-09-22"
+  },
+  "ajaymeru": {
+    "title": "Ajayameru rural municipality introduction",
+    "publisher": "Ajayameru Rural Municipality",
+    "url": "https://ajayamerumun.gov.np/node/48",
+    "checked": "2026-09-22"
+  },
+  "doti": {
+    "title": "Shaileshwari, Doti",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/shaileshwari--doti-",
+    "checked": "2026-09-22"
+  },
+  "lo": {
+    "title": "Lo Manthang: tentative-list submission",
+    "publisher": "Department of Archaeology / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5256/",
+    "checked": "2026-09-22"
+  },
+  "sinja": {
+    "title": "Sinja Valley: tentative-list submission",
+    "publisher": "Department of Archaeology / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5263/",
+    "checked": "2026-09-22"
+  },
+  "tansen": {
+    "title": "Tansen: tentative-list submission",
+    "publisher": "Department of Archaeology / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5262/",
+    "checked": "2026-09-22"
+  },
+  "kamaiya": {
+    "title": "Fifty years of ILO in Nepal",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-kathmandu/documents/publication/wcms_539492.pdf",
+    "checked": "2026-09-22"
+  },
+  "bonded": {
+    "title": "Hope and better prospects for a former bonded labourer",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/resource/article/hope-and-better-prospects-former-bonded-labourer-nepal",
+    "checked": "2026-09-22"
+  },
+  "liberation": {
+    "title": "Bridge Project Phase II in Nepal",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/resource/news/ilo-launches-phase-ii-bridge-project-continue-its-support-addressing-forced",
+    "checked": "2026-09-22"
+  },
+  "tu": {
+    "title": "About Tribhuvan University",
+    "publisher": "Tribhuvan University",
+    "url": "https://tu.edu.np/pages/about-us-2",
+    "checked": "2026-09-22"
+  },
+  "college": {
+    "title": "History of higher education",
+    "publisher": "Tribhuvan University Alumni Association",
+    "url": "https://portal.tu.edu.np/publications/242/TUAANMagazineFinal3.42mb_2024_06_18_07_46_49.pdf",
+    "checked": "2026-09-22"
+  },
+  "press": {
+    "title": "Gorkhapatra anniversary: founding records",
+    "publisher": "Gorkhapatra Corporation",
+    "url": "https://gorkhapatraonline.com/index.php/categories/gorkhapatra-123-anniversary",
+    "checked": "2026-09-22"
+  },
+  "press-archive": {
+    "title": "Historic issues of Gorkhapatra",
+    "publisher": "Gorkhapatra Corporation",
+    "url": "https://www.gorkhapatraonline.com/categories/gorkhapatra-history",
+    "checked": "2026-09-22"
+  },
+  "bank": {
+    "title": "Nepal Bank in brief",
+    "publisher": "Nepal Bank Limited",
+    "url": "https://www.nepalbank.com.np/introduction/nbl-in-brief",
+    "checked": "2026-09-22"
+  },
+  "bank-history": {
+    "title": "Founding history of Nepal Bank",
+    "publisher": "Nepal Bank Limited",
+    "url": "https://www.nepalbank.com.np/history",
+    "checked": "2026-09-22"
+  },
+  "nrb": {
+    "title": "About Nepal Rastra Bank",
+    "publisher": "Nepal Rastra Bank",
+    "url": "https://www.nrb.org.np/about/",
+    "checked": "2026-09-22"
+  },
+  "constitution": {
+    "title": "Constitution of Nepal, 2015",
+    "publisher": "Nepal Law Commission",
+    "url": "https://lawcommission.gov.np/content/13437/",
+    "checked": "2026-09-22"
+  },
+  "constitution-text": {
+    "title": "Constitution of Nepal: text",
+    "publisher": "Comparative Constitutions Project",
+    "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+    "checked": "2026-09-22"
+  },
+  "indigenous": {
+    "title": "Nepal ratifies Convention 169",
+    "publisher": "International Labour Organization",
+    "url": "https://www.ilo.org/resource/news/nepal-ratifies-ilo-convention-indigenous-and-tribal-peoples-rights",
+    "checked": "2026-09-22"
+  },
+  "local-women": {
+    "title": "Nepal: women in local government",
+    "publisher": "UN Women",
+    "url": "https://localgov.unwomen.org/country/NPL",
+    "checked": "2026-09-22"
+  },
+  "badi": {
+    "title": "Laxmi Badi and local leadership",
+    "publisher": "UN Women",
+    "url": "https://www.unwomen.org/en/news/stories/2021/3/what-leadership-looks-like-laxmi-badi",
+    "checked": "2026-09-22"
+  },
+  "aviation": {
+    "title": "Aviation history in brief",
+    "publisher": "Civil Aviation Authority of Nepal",
+    "url": "https://caanepal.gov.np/storage/app/uploads/public/5c9/a1b/b87/5c9a1bb87104e976759641.pdf",
+    "checked": "2026-09-22"
+  },
+  "airline": {
+    "title": "Corporate history",
+    "publisher": "Nepal Airlines Corporation",
+    "url": "https://www.nepalairlines.com.np/corporate-overview",
+    "checked": "2026-09-22"
+  },
+  "caan": {
+    "title": "About CAAN",
+    "publisher": "Civil Aviation Authority of Nepal",
+    "url": "https://caanepal.gov.np/about/about-us",
+    "checked": "2026-09-22"
+  },
+  "peace": {
+    "title": "Security Council welcomes the 2006 peace agreement",
+    "publisher": "United Nations",
+    "url": "https://press.un.org/en/2006/sc8883.doc.htm",
+    "checked": "2026-09-22"
+  },
+  "unmin": {
+    "title": "Security Council Resolution 1740 (2007)",
+    "publisher": "United Nations Security Council",
+    "url": "https://digitallibrary.un.org/record/593436?ln=en",
+    "checked": "2026-09-22"
+  },
+  "republic": {
+    "title": "Nepal statement at the General Assembly, 2008",
+    "publisher": "United Nations",
+    "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "checked": "2026-09-22"
+  },
+  "origins": {
+    "title": "Nepal: origin traditions and political history",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "checked": "2026-09-22"
+  },
+  "valley": {
+    "title": "Kathmandu Valley",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/121/",
+    "checked": "2026-09-22"
+  },
+  "lake-tradition": {
+    "title": "Kathmandu Valley: the Manjushri tradition",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/kathmandu-valley",
+    "checked": "2026-09-22"
+  },
+  "early-shrine": {
+    "title": "Earlier shrines discovered at Lumbini",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/articles/earliest-buddhist-shrines-south-asia-discovered-lumbini-buddhas-birthplace-nepal",
+    "checked": "2026-09-22"
+  },
+  "uk": {
+    "title": "Nepal–United Kingdom relations",
+    "publisher": "Ministry of Foreign Affairs, Nepal",
+    "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "checked": "2026-09-22"
+  },
+  "treaty": {
+    "title": "Two hundred years of Nepal–Britain relations",
+    "publisher": "British Embassy Kathmandu",
+    "url": "https://www.gov.uk/government/speeches/two-hundred-years-of-nepal-britain-relations-a-way-forward",
+    "checked": "2026-09-22"
+  },
+  "parliament": {
+    "title": "Parliamentary history",
+    "publisher": "National Assembly, Nepal",
+    "url": "https://na.parliament.gov.np/np/parliament-history",
+    "checked": "2026-09-22"
+  },
+  "accounts": {
+    "title": "History of the Public Accounts Committee",
+    "publisher": "House of Representatives, Nepal",
+    "url": "https://hr.parliament.gov.np/en/committees/Public-Accounts-Committee",
+    "checked": "2026-09-22"
+  },
+  "un-entry": {
+    "title": "Nepal and the United Nations",
+    "publisher": "Ministry of Foreign Affairs, Nepal",
+    "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "checked": "2026-09-22"
+  },
+  "presidency": {
+    "title": "History and background of the presidency",
+    "publisher": "Office of the President, Nepal",
+    "url": "https://president.gov.np/history-background/",
+    "checked": "2026-09-22"
+  },
+  "vote-2022": {
+    "title": "Observation of the 2022 federal and provincial elections",
+    "publisher": "Asian Network for Free Elections",
+    "url": "https://anfrel.org/anfrel-interim-statement-2022-nepalese-federal-and-provincial-elections/",
+    "checked": "2026-09-22"
+  },
+  "president-2023": {
+    "title": "Ramchandra Paudel: official biography",
+    "publisher": "Office of the President, Nepal",
+    "url": "https://president.gov.np/personal-details-of-right-honuarable-president-mr-ramchandra-paudel/",
+    "checked": "2026-09-22"
+  },
+  "federal-vote": {
+    "title": "Statement on the 2017 elections",
+    "publisher": "United Nations Secretary-General",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2017-12-08/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+    "checked": "2026-09-22"
+  },
+  "karki-2025": {
+    "title": "Constitution Day address, 19 September 2025",
+    "publisher": "Prime Minister of Nepal / UNDP",
+    "url": "https://www.undp.org/nepal/speeches/address-right-honourable-prime-minister-mrs-sushila-karki-occasion-constitution-day-and-national-day-bs-2082-19-september-2025",
+    "checked": "2026-09-22"
+  },
+  "election-2026": {
+    "title": "Online platforms in the 2026 House election: final report",
+    "publisher": "UNDP",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-05/final-consolidated-report-2026.04.08bb.pdf",
+    "checked": "2026-09-22"
+  },
+  "shah-2026": {
+    "title": "Congratulations on Balendra Shah taking office, 27 March 2026",
+    "publisher": "Ministry of Foreign Affairs, Japan",
+    "url": "https://www.mofa.go.jp/s_sa/sw/np/pageite_000001_00003.html",
+    "checked": "2026-09-22"
+  },
+  "floods-2026": {
+    "title": "Nepal flood response appeal, 4 September 2026",
+    "publisher": "United Nations in Nepal",
+    "url": "https://nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal",
+    "checked": "2026-09-22"
+  },
+  "ldc": {
+    "title": "Nepal graduation status",
+    "publisher": "United Nations LDC Portal",
+    "url": "https://www.un.org/ldcportal/node/819",
+    "checked": "2026-09-22"
+  },
+  "heritage-2026": {
+    "title": "Kathmandu Valley heritage preservation gains ground",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/articles/kathmandu-valley-heritage-preservation-gains-ground",
+    "checked": "2026-09-22"
+  }
+}

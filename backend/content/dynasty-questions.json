@@ -1,0 +1,2530 @@
+[
+  {
+    "id": "np-extra-8ad094657137",
+    "category": "dynasty-gopala",
+    "prompt": "According to the Gopalaraj Vamsavali, how many Gopala rulers are listed?",
+    "choices": [
+      "Twelve",
+      "Three",
+      "Eight",
+      "Twenty-two"
+    ],
+    "correct": 2,
+    "explanation": "The chronicle lists eight Gopala rulers; this is a traditional genealogy.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "According to the Gopalaraj Vamsavali, how many Gopala rulers are listed?\n\nThe chronicle lists eight Gopala rulers; this is a traditional genealogy.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-7ea752ace4bc",
+    "category": "dynasty-gopala",
+    "prompt": "Which medieval chronicle preserves the traditional Gopala genealogy?",
+    "choices": [
+      "Muna Madan",
+      "Divya Upadesh",
+      "Muluki Ain",
+      "Gopalaraj Vamsavali"
+    ],
+    "correct": 3,
+    "explanation": "The Gopalaraj Vamsavali records the early dynastic traditions.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "Which medieval chronicle preserves the traditional Gopala genealogy?\n\nThe Gopalaraj Vamsavali records the early dynastic traditions.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-632d6f269938",
+    "category": "dynasty-gopala",
+    "prompt": "In which century was the Gopalaraj Vamsavali compiled?",
+    "choices": [
+      "Fourteenth century",
+      "Fifth century",
+      "Eighteenth century",
+      "Twentieth century"
+    ],
+    "correct": 0,
+    "explanation": "The customs history dates this chronicle to the fourteenth century.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "In which century was the Gopalaraj Vamsavali compiled?\n\nThe customs history dates this chronicle to the fourteenth century.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-baf1e7374258",
+    "category": "dynasty-gopala",
+    "prompt": "What occupation is reflected in the traditional name Gopala?",
+    "choices": [
+      "Metal casting",
+      "Cowherding",
+      "Soldiering",
+      "Pottery"
+    ],
+    "correct": 1,
+    "explanation": "The supplied question bank describes the Gopalas as cowherds.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "What occupation is reflected in the traditional name Gopala?\n\nThe supplied question bank describes the Gopalas as cowherds.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-eeab480e8c0e",
+    "category": "dynasty-gopala",
+    "prompt": "Which pair appears earliest in the traditional dynastic sequence?",
+    "choices": [
+      "Rana then Licchavi",
+      "Malla then Shah",
+      "Shah then Rana",
+      "Gopala then Mahispala"
+    ],
+    "correct": 3,
+    "explanation": "The chronicles place Gopala before Mahispala.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which pair appears earliest in the traditional dynastic sequence?\n\nThe chronicles place Gopala before Mahispala.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-bd37cfaae934",
+    "category": "dynasty-gopala",
+    "prompt": "Does the traditional Gopala period come before or after the Licchavi period?",
+    "choices": [
+      "Before",
+      "Both names mean the same dynasty",
+      "After",
+      "Both began together"
+    ],
+    "correct": 0,
+    "explanation": "The traditional sequence places the Gopalas earlier than the Licchavis.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Does the traditional Gopala period come before or after the Licchavi period?\n\nThe traditional sequence places the Gopalas earlier than the Licchavis.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-f2e243ba3cd5",
+    "category": "dynasty-mahispala",
+    "prompt": "How many Mahispala rulers does the Gopalaraj Vamsavali list?",
+    "choices": [
+      "Twenty-four",
+      "Eight",
+      "Fifteen",
+      "Three"
+    ],
+    "correct": 3,
+    "explanation": "The chronicle lists three rulers in the Mahispala line.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "How many Mahispala rulers does the Gopalaraj Vamsavali list?\n\nThe chronicle lists three rulers in the Mahispala line.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-0d32194aacec",
+    "category": "dynasty-mahispala",
+    "prompt": "Which ruling group followed the Mahispalas in the traditional sequence?",
+    "choices": [
+      "Shah",
+      "Malla",
+      "Rana",
+      "Kirat"
+    ],
+    "correct": 3,
+    "explanation": "The traditional genealogy places Kirat rule after Mahispala rule.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "Which ruling group followed the Mahispalas in the traditional sequence?\n\nThe traditional genealogy places Kirat rule after Mahispala rule.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-b71cc44b17a2",
+    "category": "dynasty-mahispala",
+    "prompt": "Are Mahispala reign lengths best treated as modern census records or traditional chronicles?",
+    "choices": [
+      "Modern census records",
+      "Traditional chronicles",
+      "Parliamentary records",
+      "Newspaper reports"
+    ],
+    "correct": 1,
+    "explanation": "The early sequence is transmitted through chronicles, with discrepancies between accounts.",
+    "source": "https://giwmscdntwo.gov.np/media/pdf_upload/History%20of%20Nepal%20Customs%20English%20Final%20printed_2020-03-11-20-40-18_jdjs7lz.pdf (early history, printed p. 10)",
+    "lesson": "Are Mahispala reign lengths best treated as modern census records or traditional chronicles?\n\nThe early sequence is transmitted through chronicles, with discrepancies between accounts.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-e7fb6a54fd3f",
+    "category": "dynasty-mahispala",
+    "prompt": "Which alternative name accompanies Mahispala in the supplied answer key?",
+    "choices": [
+      "Abhira",
+      "Shakya",
+      "Karnata",
+      "Shamsher"
+    ],
+    "correct": 0,
+    "explanation": "The key identifies Mahispala with the Abhira dynasty.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which alternative name accompanies Mahispala in the supplied answer key?\n\nThe key identifies Mahispala with the Abhira dynasty.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-3fc846ee1a3b",
+    "category": "dynasty-mahispala",
+    "prompt": "Which dynasty lies between Gopala and Kirat in the traditional sequence?",
+    "choices": [
+      "Malla",
+      "Mahispala",
+      "Licchavi",
+      "Shah"
+    ],
+    "correct": 1,
+    "explanation": "Mahispala occupies the middle position in this traditional sequence.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which dynasty lies between Gopala and Kirat in the traditional sequence?\n\nMahispala occupies the middle position in this traditional sequence.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-b916910e834a",
+    "category": "dynasty-mahispala",
+    "prompt": "Which dynasty is traditionally placed earlier: Mahispala or Licchavi?",
+    "choices": [
+      "They are identical names",
+      "Both began in 1846",
+      "Mahispala",
+      "Licchavi"
+    ],
+    "correct": 2,
+    "explanation": "The Mahispala tradition precedes the Licchavi period.",
+    "source": "History of Nepal Question Bank, Q1, p. 3; answer key p. 17; History of Nepal Question Bank, Q2, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which dynasty is traditionally placed earlier: Mahispala or Licchavi?\n\nThe Mahispala tradition precedes the Licchavi period.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-3ac62e42998a",
+    "category": "dynasty-kirat",
+    "prompt": "Which epic mentions the traditional Kirat king Yalumber?",
+    "choices": [
+      "Muna Madan",
+      "Mahabharata",
+      "Divya Upadesh",
+      "Ramayana"
+    ],
+    "correct": 1,
+    "explanation": "Nepal Tourism Board links Yalumber with the Mahabharata tradition.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "Which epic mentions the traditional Kirat king Yalumber?\n\nNepal Tourism Board links Yalumber with the Mahabharata tradition.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-4bffd1b23719",
+    "category": "dynasty-kirat",
+    "prompt": "In traditional accounts, the Kirat rulers governed which valley?",
+    "choices": [
+      "Kathmandu Valley",
+      "Dang Valley",
+      "Surkhet Valley",
+      "Pokhara Valley"
+    ],
+    "correct": 0,
+    "explanation": "The tradition concerns early rule in Kathmandu Valley.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "In traditional accounts, the Kirat rulers governed which valley?\n\nThe tradition concerns early rule in Kathmandu Valley.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-93f281426acb",
+    "category": "dynasty-kirat",
+    "prompt": "Which early dynasties are associated with Matatirtha in NTB's account?",
+    "choices": [
+      "Gopala and Mahispala",
+      "Shah and Rana",
+      "Karnata and Rana",
+      "Malla and Shah"
+    ],
+    "correct": 0,
+    "explanation": "NTB places their traditional capital at Matatirtha.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "Which early dynasties are associated with Matatirtha in NTB's account?\n\nNTB places their traditional capital at Matatirtha.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-ea42fb8d0667",
+    "category": "dynasty-kirat",
+    "prompt": "Yalamber is remembered in the tradition of which dynasty?",
+    "choices": [
+      "Shah",
+      "Malla",
+      "Kirat",
+      "Rana"
+    ],
+    "correct": 2,
+    "explanation": "The question bank identifies Yalamber as the traditional first Kirat king.",
+    "source": "History of Nepal Question Bank, Q3, p. 3; answer key p. 17; History of Nepal Question Bank, Q4, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Yalamber is remembered in the tradition of which dynasty?\n\nThe question bank identifies Yalamber as the traditional first Kirat king.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-f1f13c396270",
+    "category": "dynasty-kirat",
+    "prompt": "Which present-day communities are especially linked with Kirat heritage in the question bank?",
+    "choices": [
+      "Rai and Limbu",
+      "Tharu and Rajbanshi",
+      "Newar and Thakali",
+      "Gurung and Sherpa"
+    ],
+    "correct": 0,
+    "explanation": "The supplied question bank names Rai and Limbu; Kirat heritage is broader than a single community.",
+    "source": "History of Nepal Question Bank, Q3, p. 3; answer key p. 17; History of Nepal Question Bank, Q4, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which present-day communities are especially linked with Kirat heritage in the question bank?\n\nThe supplied question bank names Rai and Limbu; Kirat heritage is broader than a single community.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-10acdb90eb72",
+    "category": "dynasty-kirat",
+    "prompt": "Which change of rule follows the Kirat period in the traditional chronology?",
+    "choices": [
+      "Rise of the Licchavis",
+      "Declaration of the republic",
+      "Start of Panchayat",
+      "Rise of the Ranas"
+    ],
+    "correct": 0,
+    "explanation": "The traditional sequence places Licchavi rule after Kirat rule.",
+    "source": "History of Nepal Question Bank, Q3, p. 3; answer key p. 17; History of Nepal Question Bank, Q4, p. 3; answer key p. 17; History of Nepal Question Bank, Q22, p. 3; answer key p. 17",
+    "lesson": "Which change of rule follows the Kirat period in the traditional chronology?\n\nThe traditional sequence places Licchavi rule after Kirat rule.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-5533cd81f598",
+    "category": "dynasty-thakuri",
+    "prompt": "In NTB's traditional account, Amshuvarma is associated with which royal line?",
+    "choices": [
+      "Thakuri",
+      "Shah",
+      "Karnata",
+      "Rana"
+    ],
+    "correct": 0,
+    "explanation": "NTB uses the Thakuri label; Amshuvarma's dynastic classification varies between historians.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "In NTB's traditional account, Amshuvarma is associated with which royal line?\n\nNTB uses the Thakuri label; Amshuvarma's dynastic classification varies between historians.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-358a3ea60aa4",
+    "category": "dynasty-thakuri",
+    "prompt": "In the traditional Bhrikuti story, the royal marriage linked Nepal with which neighbour?",
+    "choices": [
+      "Japan",
+      "Bhutan",
+      "Tibet",
+      "Sri Lanka"
+    ],
+    "correct": 2,
+    "explanation": "The tradition describes a marriage connecting Nepal and Tibet.",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "lesson": "In the traditional Bhrikuti story, the royal marriage linked Nepal with which neighbour?\n\nThe tradition describes a marriage connecting Nepal and Tibet.",
+    "kind": "belief"
+  },
+  {
+    "id": "np-extra-7bb1b2999c70",
+    "category": "dynasty-thakuri",
+    "prompt": "Which palace name belongs with Amshuverma in the early-medieval question bank?",
+    "choices": [
+      "Narayanhiti",
+      "Kailashkut Bhawan",
+      "Singha Durbar",
+      "Rani Mahal"
+    ],
+    "correct": 1,
+    "explanation": "Kailashkut Bhawan is associated with Amshuverma in the supplied source.",
+    "source": "History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q38, p. 4; answer key p. 17; History of Nepal Question Bank, Q39, p. 4; answer key p. 17; History of Nepal Question Bank, Q40, p. 4; answer key p. 17; History of Nepal Question Bank, Q41, p. 4; answer key p. 17",
+    "lesson": "Which palace name belongs with Amshuverma in the early-medieval question bank?\n\nKailashkut Bhawan is associated with Amshuverma in the supplied source.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e9dfc3941a75",
+    "category": "dynasty-thakuri",
+    "prompt": "Which calendar era began in 879 CE during early-medieval Nepal?",
+    "choices": [
+      "Nepal Sambat",
+      "Saka era",
+      "Gregorian era",
+      "Hijri era"
+    ],
+    "correct": 0,
+    "explanation": "Nepal Sambat began in 879 CE; this does not establish a particular king as its founder.",
+    "source": "History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q38, p. 4; answer key p. 17; History of Nepal Question Bank, Q39, p. 4; answer key p. 17; History of Nepal Question Bank, Q40, p. 4; answer key p. 17; History of Nepal Question Bank, Q41, p. 4; answer key p. 17",
+    "lesson": "Which calendar era began in 879 CE during early-medieval Nepal?\n\nNepal Sambat began in 879 CE; this does not establish a particular king as its founder.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-38ea0f9f2599",
+    "category": "dynasty-thakuri",
+    "prompt": "Was Sankhadhar Sakhwa remembered as a merchant or a Rana prime minister?",
+    "choices": [
+      "Rana prime minister",
+      "Merchant",
+      "British Resident",
+      "Qing general"
+    ],
+    "correct": 1,
+    "explanation": "The question bank describes Sankhadhar Sakhwa as a merchant.",
+    "source": "History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q38, p. 4; answer key p. 17; History of Nepal Question Bank, Q39, p. 4; answer key p. 17; History of Nepal Question Bank, Q40, p. 4; answer key p. 17; History of Nepal Question Bank, Q41, p. 4; answer key p. 17",
+    "lesson": "Was Sankhadhar Sakhwa remembered as a merchant or a Rana prime minister?\n\nThe question bank describes Sankhadhar Sakhwa as a merchant.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9f30194589f4",
+    "category": "dynasty-thakuri",
+    "prompt": "Which Newar observance accompanies the Nepal Sambat New Year?",
+    "choices": [
+      "Maghe Sankranti",
+      "Janai Purnima",
+      "Ghode Jatra",
+      "Mha Puja"
+    ],
+    "correct": 3,
+    "explanation": "The supplied bank connects Mha Puja with the Nepal Sambat New Year.",
+    "source": "History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q38, p. 4; answer key p. 17; History of Nepal Question Bank, Q39, p. 4; answer key p. 17; History of Nepal Question Bank, Q40, p. 4; answer key p. 17; History of Nepal Question Bank, Q41, p. 4; answer key p. 17",
+    "lesson": "Which Newar observance accompanies the Nepal Sambat New Year?\n\nThe supplied bank connects Mha Puja with the Nepal Sambat New Year.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-38193946cf9c",
+    "category": "dynasty-karnata",
+    "prompt": "Nanyadeva's kingdom is associated with which fortified centre?",
+    "choices": [
+      "Lo Manthang",
+      "Simraungadh",
+      "Nuwakot",
+      "Gorkha"
+    ],
+    "correct": 1,
+    "explanation": "Nanyadeva founded the Karnata kingdom at Simraungadh in 1097 CE.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "Nanyadeva's kingdom is associated with which fortified centre?\n\nNanyadeva founded the Karnata kingdom at Simraungadh in 1097 CE.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-23ab2bbd8aa9",
+    "category": "dynasty-karnata",
+    "prompt": "Which dynasty connects Nanyadeva and Harisimhadeva?",
+    "choices": [
+      "Licchavi",
+      "Rana",
+      "Shah",
+      "Karnata"
+    ],
+    "correct": 3,
+    "explanation": "Both rulers belong to the Karnata history of Simraungadh.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "Which dynasty connects Nanyadeva and Harisimhadeva?\n\nBoth rulers belong to the Karnata history of Simraungadh.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-19d7bcab41fc",
+    "category": "dynasty-karnata",
+    "prompt": "The Karnata centre of Simraungadh lay in which present-day district?",
+    "choices": [
+      "Kaski",
+      "Jumla",
+      "Mustang",
+      "Bara"
+    ],
+    "correct": 3,
+    "explanation": "Simraungadh is in Bara district in Nepal's southern plains.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "The Karnata centre of Simraungadh lay in which present-day district?\n\nSimraungadh is in Bara district in Nepal's southern plains.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-a3858382a036",
+    "category": "dynasty-karnata",
+    "prompt": "Which event came earlier in Karnata history?",
+    "choices": [
+      "Both occurred in 1768",
+      "Nanyadeva's foundation of the kingdom",
+      "Harisimhadeva's flight preceded its foundation",
+      "The fall of Simraungadh in 1324"
+    ],
+    "correct": 1,
+    "explanation": "The kingdom's 1097 foundation preceded its 1324 fall.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "Which event came earlier in Karnata history?\n\nThe kingdom's 1097 foundation preceded its 1324 fall.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0d278f3387f2",
+    "category": "dynasty-karnata",
+    "prompt": "Harisimhadeva fled following an invasion associated with which ruler?",
+    "choices": [
+      "Ghiyasuddin Tughlaq",
+      "Ranjit Singh",
+      "Kublai Khan",
+      "Ashoka"
+    ],
+    "correct": 0,
+    "explanation": "The supplied bank associates the 1324 invasion with Ghiyasuddin Tughlaq.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "Harisimhadeva fled following an invasion associated with which ruler?\n\nThe supplied bank associates the 1324 invasion with Ghiyasuddin Tughlaq.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d65877f63a54",
+    "category": "dynasty-karnata",
+    "prompt": "Which century saw the fall of Simraungadh to Tughlaq's forces?",
+    "choices": [
+      "Fourteenth",
+      "Seventeenth",
+      "Nineteenth",
+      "Eleventh"
+    ],
+    "correct": 0,
+    "explanation": "The year 1324 falls in the fourteenth century.",
+    "source": "History of Nepal Question Bank, Q42, p. 4; answer key p. 17; History of Nepal Question Bank, Q43, p. 4; answer key p. 17; History of Nepal Question Bank, Q44, p. 4; answer key p. 17; History of Nepal Question Bank, Q45, p. 4; answer key p. 17; History of Nepal Question Bank, Q46, p. 4; answer key p. 17",
+    "lesson": "Which century saw the fall of Simraungadh to Tughlaq's forces?\n\nThe year 1324 falls in the fourteenth century.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9ebf34a3338a",
+    "category": "dynasty-khas-malla",
+    "prompt": "Sinja's excavated earthen pipes provide evidence of what?",
+    "choices": [
+      "A water-supply system",
+      "Printing presses",
+      "Gunpowder factories",
+      "Railways"
+    ],
+    "correct": 0,
+    "explanation": "The pipes show how the settlement distributed water.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Sinja's excavated earthen pipes provide evidence of what?\n\nThe pipes show how the settlement distributed water.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-6ef9b269a53c",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which river is mentioned beside Sinja's caves and inscriptions?",
+    "choices": [
+      "Rapti",
+      "Hima",
+      "Bagmati",
+      "Mechi"
+    ],
+    "correct": 1,
+    "explanation": "The heritage description places the caves across the Hima River.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which river is mentioned beside Sinja's caves and inscriptions?\n\nThe heritage description places the caves across the Hima River.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-bca127d22038",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which language's origins are closely associated with Sinja?",
+    "choices": [
+      "Persian",
+      "Nepali",
+      "Tamil",
+      "Japanese"
+    ],
+    "correct": 1,
+    "explanation": "Sinja is associated with the historical development of Nepali.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which language's origins are closely associated with Sinja?\n\nSinja is associated with the historical development of Nepali.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b975dede3a42",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which institutions jointly investigated Sinja's archaeology?",
+    "choices": [
+      "NASA and ISRO",
+      "The UN Security Council and SAARC",
+      "Department of Archaeology and Cambridge University",
+      "Nepal Bank and Radio Nepal"
+    ],
+    "correct": 2,
+    "explanation": "Nepal's archaeological department worked with Cambridge researchers.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which institutions jointly investigated Sinja's archaeology?\n\nNepal's archaeological department worked with Cambridge researchers.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-6dd22c1b1c37",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which temples are named among Sinja's excavated remains?",
+    "choices": [
+      "Janaki Mandir and Krishna Mandir",
+      "Taleju and Nyatapola",
+      "Kanak Sundari and Tripura Sundari",
+      "Pashupati and Dakshinkali"
+    ],
+    "correct": 2,
+    "explanation": "The tentative-list account names these two temple remains.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which temples are named among Sinja's excavated remains?\n\nThe tentative-list account names these two temple remains.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-78c20f6f44eb",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which later political grouping followed the Khasa kingdom's fragmentation?",
+    "choices": [
+      "Rana premiership",
+      "Three Malla cities only",
+      "Baise kingdoms",
+      "Federal provinces"
+    ],
+    "correct": 2,
+    "explanation": "The western kingdom fragmented into the Baise states.",
+    "source": "https://whc.unesco.org/en/tentativelists/5263/",
+    "lesson": "Which later political grouping followed the Khasa kingdom's fragmentation?\n\nThe western kingdom fragmented into the Baise states.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-da1a7350d214",
+    "category": "dynasty-khas-malla",
+    "prompt": "Ripu Malla's Lumbini inscription is evidence of a visit by a ruler from which kingdom?",
+    "choices": [
+      "Rana",
+      "Karnata",
+      "Shah",
+      "Khas Malla"
+    ],
+    "correct": 3,
+    "explanation": "Ripu Malla belonged to the western Khas Malla kingdom.",
+    "source": "History of Nepal Question Bank, Q54, p. 4; answer key p. 17; History of Nepal Question Bank, Q55, p. 4; answer key p. 17; History of Nepal Question Bank, Q56, p. 4; answer key p. 17; History of Nepal Question Bank, Q57, p. 4; answer key p. 17; History of Nepal Question Bank, Q58, p. 4; answer key p. 17",
+    "lesson": "Ripu Malla's Lumbini inscription is evidence of a visit by a ruler from which kingdom?\n\nRipu Malla belonged to the western Khas Malla kingdom.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-263ed10bc431",
+    "category": "dynasty-khas-malla",
+    "prompt": "Which number distinguishes Chaubise from Baise states?",
+    "choices": [
+      "Both mean 55",
+      "Chaubise means 22; Baise means 24",
+      "Both mean seven",
+      "Chaubise means 24; Baise means 22"
+    ],
+    "correct": 3,
+    "explanation": "The two names distinguish the traditional groups of 24 and 22 principalities.",
+    "source": "History of Nepal Question Bank, Q54, p. 4; answer key p. 17; History of Nepal Question Bank, Q55, p. 4; answer key p. 17; History of Nepal Question Bank, Q56, p. 4; answer key p. 17; History of Nepal Question Bank, Q57, p. 4; answer key p. 17; History of Nepal Question Bank, Q58, p. 4; answer key p. 17",
+    "lesson": "Which number distinguishes Chaubise from Baise states?\n\nThe two names distinguish the traditional groups of 24 and 22 principalities.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0eed6096b189",
+    "category": "history-02",
+    "prompt": "Changu Narayan is principally dedicated to which deity?",
+    "choices": [
+      "Kartikeya",
+      "Ganesh",
+      "Vishnu",
+      "Indra"
+    ],
+    "correct": 2,
+    "explanation": "Narayan is a name of Vishnu.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "Changu Narayan is principally dedicated to which deity?\n\nNarayan is a name of Vishnu.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-f02f9270d359",
+    "category": "history-02",
+    "prompt": "Which figure stands before Changu Narayan as Vishnu's carrier?",
+    "choices": [
+      "A peacock",
+      "Airavata",
+      "Garuda",
+      "Nandi"
+    ],
+    "correct": 2,
+    "explanation": "Garuda is Vishnu's vehicle in Hindu iconography.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "Which figure stands before Changu Narayan as Vishnu's carrier?\n\nGaruda is Vishnu's vehicle in Hindu iconography.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e1276b778882",
+    "category": "history-02",
+    "prompt": "How many main roof tiers does Changu Narayan's pagoda have?",
+    "choices": [
+      "Seven",
+      "Nine",
+      "Five",
+      "Two"
+    ],
+    "correct": 3,
+    "explanation": "The present temple has a two-tiered pagoda form.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "How many main roof tiers does Changu Narayan's pagoda have?\n\nThe present temple has a two-tiered pagoda form.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d85474e20cfb",
+    "category": "history-02",
+    "prompt": "What damaged the old Changu Narayan temple before its 1702 rebuilding?",
+    "choices": [
+      "Fire",
+      "A railway project",
+      "A cyclone at sea",
+      "A volcanic eruption"
+    ],
+    "correct": 0,
+    "explanation": "The temple was rebuilt after a fire.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "What damaged the old Changu Narayan temple before its 1702 rebuilding?\n\nThe temple was rebuilt after a fire.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-38ad75f99afe",
+    "category": "history-02",
+    "prompt": "The Licchavi-period Garuda at Changu Narayan is notable for which feature?",
+    "choices": [
+      "A horse's body",
+      "No human features",
+      "A humanlike body with wings",
+      "Four elephant heads"
+    ],
+    "correct": 2,
+    "explanation": "This Garuda combines human and bird characteristics.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "The Licchavi-period Garuda at Changu Narayan is notable for which feature?\n\nThis Garuda combines human and bird characteristics.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-463fd5fde2b3",
+    "category": "history-02",
+    "prompt": "What are the carved crests above Changu Narayan's doorways called?",
+    "choices": [
+      "Toranas",
+      "Ghats",
+      "Chautaras",
+      "Chaityas"
+    ],
+    "correct": 0,
+    "explanation": "Toranas decorate the temple's entrances.",
+    "source": "https://ntb.gov.np/changu-narayan-temple",
+    "lesson": "What are the carved crests above Changu Narayan's doorways called?\n\nToranas decorate the temple's entrances.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-36a69df6df53",
+    "category": "history-02",
+    "prompt": "Manadeva's Changu Narayan inscription belongs to which century?",
+    "choices": [
+      "Nineteenth century CE",
+      "Twelfth century CE",
+      "Fifth century CE",
+      "First century BCE"
+    ],
+    "correct": 2,
+    "explanation": "Its 464 CE date places it in the fifth century.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "Manadeva's Changu Narayan inscription belongs to which century?\n\nIts 464 CE date places it in the fifth century.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-aec8113cfae5",
+    "category": "history-02",
+    "prompt": "Which kind of object is the Mananka?",
+    "choices": [
+      "A treaty",
+      "A coin",
+      "A calendar",
+      "A palace"
+    ],
+    "correct": 1,
+    "explanation": "Mananka is the coin associated with Manadeva.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "Which kind of object is the Mananka?\n\nMananka is the coin associated with Manadeva.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-ef9900452cdb",
+    "category": "history-02",
+    "prompt": "Which ruler is paired correctly with the 733 CE Pashupatinath inscription?",
+    "choices": [
+      "Pratap Malla",
+      "Jung Bahadur",
+      "Jayadeva II",
+      "Pratap Singh Shah"
+    ],
+    "correct": 2,
+    "explanation": "The source attributes the inscription to Jayadeva II.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "Which ruler is paired correctly with the 733 CE Pashupatinath inscription?\n\nThe source attributes the inscription to Jayadeva II.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-1a9c5e7177ff",
+    "category": "history-02",
+    "prompt": "Which ruler's inscription came earlier: Manadeva's or Jayadeva II's?",
+    "choices": [
+      "Both were issued in 1846",
+      "Jayadeva II's",
+      "Manadeva's",
+      "Neither issued an inscription"
+    ],
+    "correct": 2,
+    "explanation": "Manadeva's 464 CE inscription precedes Jayadeva II's 733 CE inscription.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "Which ruler's inscription came earlier: Manadeva's or Jayadeva II's?\n\nManadeva's 464 CE inscription precedes Jayadeva II's 733 CE inscription.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-83dc60583dd1",
+    "category": "history-02",
+    "prompt": "Which site connects Licchavi royal history with a dated stone record?",
+    "choices": [
+      "Narayanhiti's modern palace",
+      "Rani Mahal",
+      "Singha Durbar",
+      "Changu Narayan"
+    ],
+    "correct": 3,
+    "explanation": "The Changu Narayan pillar preserves Manadeva's dated inscription.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "Which site connects Licchavi royal history with a dated stone record?\n\nThe Changu Narayan pillar preserves Manadeva's dated inscription.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8d86042f70af",
+    "category": "history-02",
+    "prompt": "What is a dated royal inscription especially useful for?",
+    "choices": [
+      "Anchoring historical chronology",
+      "Counting modern voters",
+      "Measuring earthquake magnitude",
+      "Predicting tomorrow's weather"
+    ],
+    "correct": 0,
+    "explanation": "The dates in inscriptions help place rulers and events in time.",
+    "source": "History of Nepal Question Bank, Q24, p. 3; answer key p. 17; History of Nepal Question Bank, Q25, p. 3; answer key p. 17; History of Nepal Question Bank, Q26, p. 3; answer key p. 17; History of Nepal Question Bank, Q27, p. 3; answer key p. 17; History of Nepal Question Bank, Q28, p. 3; answer key p. 17; History of Nepal Question Bank, Q29, p. 3; answer key p. 17; History of Nepal Question Bank, Q31, p. 3; answer key p. 17; History of Nepal Question Bank, Q36, p. 4; answer key p. 17; History of Nepal Question Bank, Q37, p. 4; answer key p. 17",
+    "lesson": "What is a dated royal inscription especially useful for?\n\nThe dates in inscriptions help place rulers and events in time.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8df07fb77215",
+    "category": "history-03",
+    "prompt": "Which Malla ruler is especially associated with social reorganisation?",
+    "choices": [
+      "Drabya Shah",
+      "Jayasthiti Malla",
+      "K.P. Sharma Oli",
+      "Chandra Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "The question bank links Jayasthiti Malla with social reorganisation.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which Malla ruler is especially associated with social reorganisation?\n\nThe question bank links Jayasthiti Malla with social reorganisation.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-2120f971352a",
+    "category": "history-03",
+    "prompt": "Which ruler expanded Nepal Mandala during a reign beginning in 1428?",
+    "choices": [
+      "Bhimsen Thapa",
+      "Dev Shamsher",
+      "Yaksha Malla",
+      "Tribhuvan"
+    ],
+    "correct": 2,
+    "explanation": "Yaksha Malla's reign is given as 1428–1482.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which ruler expanded Nepal Mandala during a reign beginning in 1428?\n\nYaksha Malla's reign is given as 1428–1482.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5096a144bb32",
+    "category": "history-03",
+    "prompt": "Which pair names the same Malla city?",
+    "choices": [
+      "Kantipur and Kathmandu",
+      "Bhaktapur and Biratnagar",
+      "Gorkha and Janakpur",
+      "Patan and Pokhara"
+    ],
+    "correct": 0,
+    "explanation": "Kantipur is the historical name for Kathmandu.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which pair names the same Malla city?\n\nKantipur is the historical name for Kathmandu.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5da363ad23c5",
+    "category": "history-03",
+    "prompt": "Which pair names Patan correctly?",
+    "choices": [
+      "Patan and Bara",
+      "Patan and Jumla",
+      "Patan and Gorkha",
+      "Patan and Lalitpur"
+    ],
+    "correct": 3,
+    "explanation": "Patan is also called Lalitpur.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which pair names Patan correctly?\n\nPatan is also called Lalitpur.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d3822b2b0416",
+    "category": "history-03",
+    "prompt": "Which city was also called Bhadgaon?",
+    "choices": [
+      "Dharan",
+      "Bhaktapur",
+      "Gorkha",
+      "Tansen"
+    ],
+    "correct": 1,
+    "explanation": "Bhadgaon is another name for Bhaktapur.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which city was also called Bhadgaon?\n\nBhadgaon is another name for Bhaktapur.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-11dae3fd5d44",
+    "category": "history-03",
+    "prompt": "Which ruler belongs with Patan's Malla court?",
+    "choices": [
+      "Bhupatindra Malla",
+      "Ranajit Malla",
+      "Pratap Malla",
+      "Siddhi Narasimha Malla"
+    ],
+    "correct": 3,
+    "explanation": "Siddhi Narasimha Malla ruled Patan; the others are associated with Kathmandu or Bhaktapur.",
+    "source": "History of Nepal Question Bank, Q59, p. 4; answer key p. 17; History of Nepal Question Bank, Q60, p. 4; answer key p. 17; History of Nepal Question Bank, Q61, p. 4; answer key p. 17; History of Nepal Question Bank, Q62, p. 4; answer key p. 17; History of Nepal Question Bank, Q63, p. 4; answer key p. 17; History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q68, p. 4; answer key p. 17; History of Nepal Question Bank, Q70, p. 5; answer key p. 17",
+    "lesson": "Which ruler belongs with Patan's Malla court?\n\nSiddhi Narasimha Malla ruled Patan; the others are associated with Kathmandu or Bhaktapur.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9079ee2fb37c",
+    "category": "history-03",
+    "prompt": "The three Malla cities are located in which valley?",
+    "choices": [
+      "Dang Valley",
+      "Sinja Valley",
+      "Pokhara Valley",
+      "Kathmandu Valley"
+    ],
+    "correct": 3,
+    "explanation": "Kathmandu, Patan and Bhaktapur form the historic valley-city group.",
+    "source": "https://ntb.gov.np/kathmandu-valley",
+    "lesson": "The three Malla cities are located in which valley?\n\nKathmandu, Patan and Bhaktapur form the historic valley-city group.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-2156fed1ca97",
+    "category": "history-03",
+    "prompt": "Which activity is strongly reflected in the Malla cities' surviving palaces?",
+    "choices": [
+      "Railway manufacturing",
+      "Ocean shipbuilding",
+      "Oil drilling",
+      "Architectural patronage"
+    ],
+    "correct": 3,
+    "explanation": "Royal patronage supported elaborate palaces and temples.",
+    "source": "https://ntb.gov.np/kathmandu-valley",
+    "lesson": "Which activity is strongly reflected in the Malla cities' surviving palaces?\n\nRoyal patronage supported elaborate palaces and temples.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-4f1f4e92ed05",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which Kathmandu courtyard was used for royal coronations?",
+    "choices": [
+      "Nasal Chowk",
+      "Sundari Chowk in Patan",
+      "Lumbini's Sacred Garden",
+      "Taumadhi Square"
+    ],
+    "correct": 0,
+    "explanation": "Nasal Chowk served as a royal ceremonial courtyard.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Which Kathmandu courtyard was used for royal coronations?\n\nNasal Chowk served as a royal ceremonial courtyard.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-4286ace1328c",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which goddess's living representative resides at Kathmandu's Kumari Ghar?",
+    "choices": [
+      "Annapurna's lion",
+      "Saraswati's swan",
+      "Kumari",
+      "Ganga"
+    ],
+    "correct": 2,
+    "explanation": "Kumari Ghar houses Kathmandu's Living Goddess, Kumari.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Which goddess's living representative resides at Kathmandu's Kumari Ghar?\n\nKumari Ghar houses Kathmandu's Living Goddess, Kumari.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-347620020518",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Kathmandu's Taleju temple opens to the general public during which festival?",
+    "choices": [
+      "Holi",
+      "Dashain",
+      "Maghe Sankranti",
+      "Chhath"
+    ],
+    "correct": 1,
+    "explanation": "Public access is associated with Dashain.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Kathmandu's Taleju temple opens to the general public during which festival?\n\nPublic access is associated with Dashain.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-6097e65a539b",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which form of Vishnu is represented by Pratap Malla's Narsingha image?",
+    "choices": [
+      "Fish",
+      "Boar",
+      "Tortoise",
+      "Man-lion"
+    ],
+    "correct": 3,
+    "explanation": "Narsingha combines human and lion forms.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Which form of Vishnu is represented by Pratap Malla's Narsingha image?\n\nNarsingha combines human and lion forms.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-228885b79874",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which Kathmandu structure is associated with a displayed Malla throne?",
+    "choices": [
+      "Shisha Baithak",
+      "Rani Mahal",
+      "Gorkha Museum",
+      "Dharahara"
+    ],
+    "correct": 0,
+    "explanation": "The NTB description places the Malla throne in Shisha Baithak.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Which Kathmandu structure is associated with a displayed Malla throne?\n\nThe NTB description places the Malla throne in Shisha Baithak.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-fdfa9f3f0b6a",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which deity is represented by Swet Bhairav?",
+    "choices": [
+      "A form of Shiva",
+      "A form of Agni",
+      "A form of Varuna",
+      "A form of Brahma"
+    ],
+    "correct": 0,
+    "explanation": "Bhairav is a form of Shiva in Hindu tradition.",
+    "source": "https://ntb.gov.np/kathmandu-durbar-square",
+    "lesson": "Which deity is represented by Swet Bhairav?\n\nBhairav is a form of Shiva in Hindu tradition.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-850e7c9fbdc0",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which Malla king is linked with both poetry and Rani Pokhari?",
+    "choices": [
+      "Bhupatindra Malla",
+      "Ranajit Malla",
+      "Pratap Malla",
+      "Siddhi Narasimha Malla"
+    ],
+    "correct": 2,
+    "explanation": "Pratap Malla is remembered as a poet-king and Rani Pokhari's builder.",
+    "source": "History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q65, p. 4; answer key p. 17; History of Nepal Question Bank, Q66, p. 4; answer key p. 17; History of Nepal Question Bank, Q67, p. 4; answer key p. 17; History of Nepal Question Bank, Q72, p. 5; answer key p. 17; History of Nepal Question Bank, Q74, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18",
+    "lesson": "Which Malla king is linked with both poetry and Rani Pokhari?\n\nPratap Malla is remembered as a poet-king and Rani Pokhari's builder.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0c454f90fa16",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Rani Pokhari's memorial is associated with the death of whose son?",
+    "choices": [
+      "Jung Bahadur's",
+      "Pratap Malla's",
+      "Nanyadeva's",
+      "Manadeva's"
+    ],
+    "correct": 1,
+    "explanation": "The supplied bank identifies Pratap Malla's son Chakravartendra.",
+    "source": "History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q65, p. 4; answer key p. 17; History of Nepal Question Bank, Q66, p. 4; answer key p. 17; History of Nepal Question Bank, Q67, p. 4; answer key p. 17; History of Nepal Question Bank, Q72, p. 5; answer key p. 17; History of Nepal Question Bank, Q74, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18",
+    "lesson": "Rani Pokhari's memorial is associated with the death of whose son?\n\nThe supplied bank identifies Pratap Malla's son Chakravartendra.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-24549c115476",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Which Malla kingdom fell during Indra Jatra in 1768?",
+    "choices": [
+      "Bhaktapur",
+      "Lo",
+      "Simraungadh",
+      "Kantipur"
+    ],
+    "correct": 3,
+    "explanation": "Gorkhali forces entered Kantipur during Indra Jatra.",
+    "source": "History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q65, p. 4; answer key p. 17; History of Nepal Question Bank, Q66, p. 4; answer key p. 17; History of Nepal Question Bank, Q67, p. 4; answer key p. 17; History of Nepal Question Bank, Q72, p. 5; answer key p. 17; History of Nepal Question Bank, Q74, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18",
+    "lesson": "Which Malla kingdom fell during Indra Jatra in 1768?\n\nGorkhali forces entered Kantipur during Indra Jatra.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-f34e0d911498",
+    "category": "dynasty-malla-kathmandu",
+    "prompt": "Who was the Kathmandu Malla ruler at the end of its independence?",
+    "choices": [
+      "Ranajit Malla",
+      "Yaksha Malla",
+      "Bhupatindra Malla",
+      "Jaya Prakash Malla"
+    ],
+    "correct": 3,
+    "explanation": "Jaya Prakash Malla was the last Malla king of Kathmandu.",
+    "source": "History of Nepal Question Bank, Q64, p. 4; answer key p. 17; History of Nepal Question Bank, Q65, p. 4; answer key p. 17; History of Nepal Question Bank, Q66, p. 4; answer key p. 17; History of Nepal Question Bank, Q67, p. 4; answer key p. 17; History of Nepal Question Bank, Q72, p. 5; answer key p. 17; History of Nepal Question Bank, Q74, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18",
+    "lesson": "Who was the Kathmandu Malla ruler at the end of its independence?\n\nJaya Prakash Malla was the last Malla king of Kathmandu.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e3607f5d73f6",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which material forms Patan's Krishna Mandir?",
+    "choices": [
+      "Bamboo alone",
+      "Mud bricks alone",
+      "Stone",
+      "Glass"
+    ],
+    "correct": 2,
+    "explanation": "Krishna Mandir is built of stone.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "Which material forms Patan's Krishna Mandir?\n\nKrishna Mandir is built of stone.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-a43a3740afc6",
+    "category": "dynasty-malla-patan",
+    "prompt": "How many gilded spires does Patan's Krishna temple have?",
+    "choices": [
+      "5",
+      "55",
+      "21",
+      "9"
+    ],
+    "correct": 2,
+    "explanation": "NTB describes 21 gilded spires.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "How many gilded spires does Patan's Krishna temple have?\n\nNTB describes 21 gilded spires.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-075eaf0cdc05",
+    "category": "dynasty-malla-patan",
+    "prompt": "What is Tusha Hiti in Patan's Sundari Chowk?",
+    "choices": [
+      "A calendar",
+      "A battle flag",
+      "A royal coin",
+      "A sunken bath"
+    ],
+    "correct": 3,
+    "explanation": "Tusha Hiti is a richly decorated sunken bath.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "What is Tusha Hiti in Patan's Sundari Chowk?\n\nTusha Hiti is a richly decorated sunken bath.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-ee34f8f5aa95",
+    "category": "dynasty-malla-patan",
+    "prompt": "Mahabouddha in Patan is especially associated with which material?",
+    "choices": [
+      "Marble only",
+      "Terracotta",
+      "Steel",
+      "Glass"
+    ],
+    "correct": 1,
+    "explanation": "Terracotta reliefs are a defining feature of Mahabouddha.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "Mahabouddha in Patan is especially associated with which material?\n\nTerracotta reliefs are a defining feature of Mahabouddha.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b9cd71cbe75d",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which Patan monastery is also known as Uku Bahal?",
+    "choices": [
+      "Rudra Varna Mahavihar",
+      "Namobuddha",
+      "Swayambhu",
+      "Boudhanath"
+    ],
+    "correct": 0,
+    "explanation": "Uku Bahal is another name for Rudra Varna Mahavihar.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "Which Patan monastery is also known as Uku Bahal?\n\nUku Bahal is another name for Rudra Varna Mahavihar.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-1b3caac1fb4e",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which Patan temple is a five-storey pagoda dedicated to Shiva?",
+    "choices": [
+      "Krishna Mandir",
+      "Kumbheshwar",
+      "Mahabouddha",
+      "Jagat Narayan"
+    ],
+    "correct": 1,
+    "explanation": "Kumbheshwar is Patan's five-storey Shiva temple.",
+    "source": "https://ntb.gov.np/patan",
+    "lesson": "Which Patan temple is a five-storey pagoda dedicated to Shiva?\n\nKumbheshwar is Patan's five-storey Shiva temple.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-624e36c2525d",
+    "category": "dynasty-malla-patan",
+    "prompt": "Patan Museum occupies part of which kind of historic building?",
+    "choices": [
+      "A Malla palace",
+      "A Rana army barracks",
+      "A railway station",
+      "A modern airport"
+    ],
+    "correct": 0,
+    "explanation": "The museum is housed within the former royal palace.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "Patan Museum occupies part of which kind of historic building?\n\nThe museum is housed within the former royal palace.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8dc2a716d17e",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which courtyard contains Patan Museum?",
+    "choices": [
+      "Nasal Chowk",
+      "Taumadhi Square",
+      "Hanuman Dhoka's outer square",
+      "Keshav Narayan Chowk"
+    ],
+    "correct": 3,
+    "explanation": "The museum occupies Keshav Narayan Chowk.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "Which courtyard contains Patan Museum?\n\nThe museum occupies Keshav Narayan Chowk.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-6fc662b2b172",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which country partnered with Nepal in the Patan Museum restoration?",
+    "choices": [
+      "Egypt",
+      "Canada",
+      "Brazil",
+      "Austria"
+    ],
+    "correct": 3,
+    "explanation": "Austrian and Nepali cooperation supported the restoration.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "Which country partnered with Nepal in the Patan Museum restoration?\n\nAustrian and Nepali cooperation supported the restoration.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0ee88b533982",
+    "category": "dynasty-malla-patan",
+    "prompt": "In which year did Patan Museum open?",
+    "choices": [
+      "1998",
+      "1997",
+      "1999",
+      "1996"
+    ],
+    "correct": 1,
+    "explanation": "The restored museum opened in 1997.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "In which year did Patan Museum open?\n\nThe restored museum opened in 1997.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-3ee9c8d8e784",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which scholar wrote interpretive commentary for Patan Museum's exhibits?",
+    "choices": [
+      "Jane Austen",
+      "Florence Nightingale",
+      "Mary Slusser",
+      "Marie Curie"
+    ],
+    "correct": 2,
+    "explanation": "Mary Slusser helped explain the collection's cultural context.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "Which scholar wrote interpretive commentary for Patan Museum's exhibits?\n\nMary Slusser helped explain the collection's cultural context.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b6ac64ffe136",
+    "category": "dynasty-malla-patan",
+    "prompt": "Which craft is especially represented in Patan Museum?",
+    "choices": [
+      "Oil refining",
+      "Metal sculpture",
+      "Ocean navigation",
+      "Modern car design"
+    ],
+    "correct": 1,
+    "explanation": "Cast bronzes and worked copper are central to the collection.",
+    "source": "https://ntb.gov.np/patan-museum",
+    "lesson": "Which craft is especially represented in Patan Museum?\n\nCast bronzes and worked copper are central to the collection.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b1634db534a1",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "What does the name Nyatapola refer to?",
+    "choices": [
+      "Seven provinces",
+      "Fifty-five windows",
+      "Five storeys",
+      "Three courtyards"
+    ],
+    "correct": 2,
+    "explanation": "Nyatapola's name refers to its five levels.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "What does the name Nyatapola refer to?\n\nNyatapola's name refers to its five levels.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b1a4cfad6165",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which king's statue stands on a tall pillar in Bhaktapur Durbar Square?",
+    "choices": [
+      "Prithvi Narayan Shah",
+      "Ashoka",
+      "Bhupatindra Malla",
+      "Mahendra"
+    ],
+    "correct": 2,
+    "explanation": "Bhupatindra Malla is commemorated on the pillar.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "Which king's statue stands on a tall pillar in Bhaktapur Durbar Square?\n\nBhupatindra Malla is commemorated on the pillar.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d9f940f07f7a",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which Bhaktapur temple exemplifies Shikhara-style stone architecture?",
+    "choices": [
+      "Batsala Devi",
+      "Nyatapola",
+      "Dattatreya",
+      "Bhairavnath"
+    ],
+    "correct": 0,
+    "explanation": "Batsala Devi is a stone Shikhara-style temple.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "Which Bhaktapur temple exemplifies Shikhara-style stone architecture?\n\nBatsala Devi is a stone Shikhara-style temple.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-62f33b462aa1",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "What is another name for Bhaktapur's famous bronze bell?",
+    "choices": [
+      "Liberty Bell",
+      "Big Ben",
+      "Bell of Barking Dogs",
+      "Bell of Peace at Hiroshima"
+    ],
+    "correct": 2,
+    "explanation": "NTB records the local name Bell of Barking Dogs.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "What is another name for Bhaktapur's famous bronze bell?\n\nNTB records the local name Bell of Barking Dogs.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9420746c4a88",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "What did the bell erected by Ranjit Malla announce?",
+    "choices": [
+      "Train departures",
+      "School examinations",
+      "The beginning and end of curfew",
+      "Monsoon forecasts"
+    ],
+    "correct": 2,
+    "explanation": "The bell signalled daily curfew times.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "What did the bell erected by Ranjit Malla announce?\n\nThe bell signalled daily curfew times.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-ccc0c8f3e26e",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which three deities are combined in Dattatreya's form?",
+    "choices": [
+      "Ganesh, Kartikeya and Hanuman",
+      "Indra, Agni and Varuna",
+      "Lakshmi, Durga and Saraswati",
+      "Brahma, Vishnu and Shiva"
+    ],
+    "correct": 3,
+    "explanation": "Dattatreya combines the three Hindu deities.",
+    "source": "https://ntb.gov.np/bhaktapur",
+    "lesson": "Which three deities are combined in Dattatreya's form?\n\nDattatreya combines the three Hindu deities.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-cf862bb29559",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which Malla city continued independently after Kantipur fell in 1768?",
+    "choices": [
+      "Nepalgunj",
+      "Bhaktapur",
+      "Biratnagar",
+      "Dharan"
+    ],
+    "correct": 1,
+    "explanation": "Bhaktapur fell in 1769, after Kantipur.",
+    "source": "History of Nepal Question Bank, Q70, p. 5; answer key p. 17; History of Nepal Question Bank, Q71, p. 5; answer key p. 17; History of Nepal Question Bank, Q73, p. 5; answer key p. 17; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q101, p. 5; answer key p. 18; History of Nepal Question Bank, Q456, p. 15; answer key p. 23; History of Nepal Question Bank, Q457, p. 15; answer key p. 23",
+    "lesson": "Which Malla city continued independently after Kantipur fell in 1768?\n\nBhaktapur fell in 1769, after Kantipur.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-a0c7668fe6df",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which ruler belongs with the building of Nyatapola?",
+    "choices": [
+      "Manadeva",
+      "Chandra Shamsher",
+      "Bhupatindra Malla",
+      "Tribhuvan"
+    ],
+    "correct": 2,
+    "explanation": "Nyatapola is associated with Bhupatindra Malla.",
+    "source": "History of Nepal Question Bank, Q70, p. 5; answer key p. 17; History of Nepal Question Bank, Q71, p. 5; answer key p. 17; History of Nepal Question Bank, Q73, p. 5; answer key p. 17; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q101, p. 5; answer key p. 18; History of Nepal Question Bank, Q456, p. 15; answer key p. 23; History of Nepal Question Bank, Q457, p. 15; answer key p. 23",
+    "lesson": "Which ruler belongs with the building of Nyatapola?\n\nNyatapola is associated with Bhupatindra Malla.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-7cef2ec06f41",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which Bhaktapur landmark gives a palace its familiar numerical name?",
+    "choices": [
+      "Its 7 domes",
+      "Its 104 towers",
+      "Its 55 windows",
+      "Its 24 gates"
+    ],
+    "correct": 2,
+    "explanation": "The palace is famous for its fifty-five windows.",
+    "source": "History of Nepal Question Bank, Q70, p. 5; answer key p. 17; History of Nepal Question Bank, Q71, p. 5; answer key p. 17; History of Nepal Question Bank, Q73, p. 5; answer key p. 17; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q101, p. 5; answer key p. 18; History of Nepal Question Bank, Q456, p. 15; answer key p. 23; History of Nepal Question Bank, Q457, p. 15; answer key p. 23",
+    "lesson": "Which Bhaktapur landmark gives a palace its familiar numerical name?\n\nThe palace is famous for its fifty-five windows.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-7cb8fc68b86c",
+    "category": "dynasty-malla-bhaktapur",
+    "prompt": "Which kingdom's final Malla king was Ranajit Malla?",
+    "choices": [
+      "Bhaktapur",
+      "Simraungadh",
+      "Lo",
+      "Gorkha"
+    ],
+    "correct": 0,
+    "explanation": "Ranajit Malla was Bhaktapur's last Malla ruler.",
+    "source": "History of Nepal Question Bank, Q70, p. 5; answer key p. 17; History of Nepal Question Bank, Q71, p. 5; answer key p. 17; History of Nepal Question Bank, Q73, p. 5; answer key p. 17; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q101, p. 5; answer key p. 18; History of Nepal Question Bank, Q456, p. 15; answer key p. 23; History of Nepal Question Bank, Q457, p. 15; answer key p. 23",
+    "lesson": "Which kingdom's final Malla king was Ranajit Malla?\n\nRanajit Malla was Bhaktapur's last Malla ruler.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-bc7fc7cfc309",
+    "category": "history-04",
+    "prompt": "The Shah ancestral seat of Gorkha lies in which province?",
+    "choices": [
+      "Sudurpashchim",
+      "Gandaki",
+      "Koshi",
+      "Madhesh"
+    ],
+    "correct": 1,
+    "explanation": "Gorkha district belongs to Gandaki Province.",
+    "source": "https://ntb.gov.np/gorkha",
+    "lesson": "The Shah ancestral seat of Gorkha lies in which province?\n\nGorkha district belongs to Gandaki Province.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-cc2245eae740",
+    "category": "history-04",
+    "prompt": "Which major pilgrimage temple is located in Gorkha district?",
+    "choices": [
+      "Janaki Mandir",
+      "Manakamana",
+      "Changu Narayan",
+      "Nyatapola"
+    ],
+    "correct": 1,
+    "explanation": "Manakamana is a major Gorkha pilgrimage site.",
+    "source": "https://ntb.gov.np/gorkha",
+    "lesson": "Which major pilgrimage temple is located in Gorkha district?\n\nManakamana is a major Gorkha pilgrimage site.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-1a5c392f6d2e",
+    "category": "history-04",
+    "prompt": "Gorkha Durbar occupies what kind of setting?",
+    "choices": [
+      "A desert dune",
+      "A lake bed",
+      "A hilltop",
+      "A coastal island"
+    ],
+    "correct": 2,
+    "explanation": "Its elevated setting is a characteristic of the palace complex.",
+    "source": "https://ntb.gov.np/gorkha",
+    "lesson": "Gorkha Durbar occupies what kind of setting?\n\nIts elevated setting is a characteristic of the palace complex.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-c6b96ca89986",
+    "category": "history-04",
+    "prompt": "Which mountain is a prominent part of Gorkha's landscape?",
+    "choices": [
+      "Manaslu",
+      "Kilimanjaro",
+      "Elbrus",
+      "Fuji"
+    ],
+    "correct": 0,
+    "explanation": "Manaslu is one of Gorkha's major Himalayan peaks.",
+    "source": "https://ntb.gov.np/gorkha",
+    "lesson": "Which mountain is a prominent part of Gorkha's landscape?\n\nManaslu is one of Gorkha's major Himalayan peaks.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9b38f15dad8e",
+    "category": "history-04",
+    "prompt": "Which sacred cave belongs to Gorkha's palace complex?",
+    "choices": [
+      "Ajanta Cave 1",
+      "Gorakhnath's cave",
+      "Elephanta Cave",
+      "Milarepa's cave at Nyalam"
+    ],
+    "correct": 1,
+    "explanation": "Gorakhnath's cave forms part of the Gorkha complex.",
+    "source": "https://whc.unesco.org/en/tentativelists/842/",
+    "lesson": "Which sacred cave belongs to Gorkha's palace complex?\n\nGorakhnath's cave forms part of the Gorkha complex.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0d6429e9b713",
+    "category": "history-04",
+    "prompt": "Which goddess's temple stands within Gorkha's historic complex?",
+    "choices": [
+      "Kalika",
+      "Sita",
+      "Saraswati alone",
+      "Ganga"
+    ],
+    "correct": 0,
+    "explanation": "The complex includes the Kalika temple.",
+    "source": "https://whc.unesco.org/en/tentativelists/842/",
+    "lesson": "Which goddess's temple stands within Gorkha's historic complex?\n\nThe complex includes the Kalika temple.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9a2454f16ada",
+    "category": "history-04",
+    "prompt": "Which dynasty founded the Gorkha kingdom in 1559?",
+    "choices": [
+      "Rana",
+      "Karnata",
+      "Licchavi",
+      "Shah"
+    ],
+    "correct": 3,
+    "explanation": "Drabya Shah founded the Gorkha kingdom.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which dynasty founded the Gorkha kingdom in 1559?\n\nDrabya Shah founded the Gorkha kingdom.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d1e143071371",
+    "category": "history-04",
+    "prompt": "Which ruler was Prithvi Narayan Shah's father?",
+    "choices": [
+      "Girvan Yuddha Shah",
+      "Narabhupal Shah",
+      "Pratap Singh Shah",
+      "Rana Bahadur Shah"
+    ],
+    "correct": 1,
+    "explanation": "Narabhupal Shah was his father.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which ruler was Prithvi Narayan Shah's father?\n\nNarabhupal Shah was his father.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-63af2d027195",
+    "category": "history-04",
+    "prompt": "Which milestone came first in Prithvi Narayan Shah's career?",
+    "choices": [
+      "Capturing Nuwakot",
+      "Taking Bhaktapur",
+      "Becoming King of Gorkha",
+      "Taking Kantipur"
+    ],
+    "correct": 2,
+    "explanation": "He became king in 1743, before the conquests listed.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which milestone came first in Prithvi Narayan Shah's career?\n\nHe became king in 1743, before the conquests listed.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5dbdfbcab605",
+    "category": "history-04",
+    "prompt": "How many years separate the 1743 accession and the 1744 capture of Nuwakot?",
+    "choices": [
+      "Ten",
+      "Fifty",
+      "Twenty-five",
+      "One"
+    ],
+    "correct": 3,
+    "explanation": "The two milestones occurred one year apart.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "How many years separate the 1743 accession and the 1744 capture of Nuwakot?\n\nThe two milestones occurred one year apart.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-46e301d31a03",
+    "category": "history-04",
+    "prompt": "Which battle occurred one year before the capture of Kantipur in 1768?",
+    "choices": [
+      "Sindhuli",
+      "Deuthal",
+      "Malaun",
+      "Nalapani"
+    ],
+    "correct": 0,
+    "explanation": "The Battle of Sindhuli occurred in 1767.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which battle occurred one year before the capture of Kantipur in 1768?\n\nThe Battle of Sindhuli occurred in 1767.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5fc3cdab204a",
+    "category": "history-04",
+    "prompt": "Which city became the Shah capital after Gorkha?",
+    "choices": [
+      "Janakpur",
+      "Pokhara",
+      "Tansen",
+      "Kathmandu"
+    ],
+    "correct": 3,
+    "explanation": "Prithvi Narayan Shah moved his capital to Kathmandu.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which city became the Shah capital after Gorkha?\n\nPrithvi Narayan Shah moved his capital to Kathmandu.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-2fa1876eeb82",
+    "category": "history-04",
+    "prompt": "What kind of work is Divya Upadesh?",
+    "choices": [
+      "A collection of teachings and advice",
+      "A modern constitution",
+      "A novel by Devkota",
+      "A railway timetable"
+    ],
+    "correct": 0,
+    "explanation": "Divya Upadesh records teachings attributed to Prithvi Narayan Shah.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "What kind of work is Divya Upadesh?\n\nDivya Upadesh records teachings attributed to Prithvi Narayan Shah.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-4dade5fe7f51",
+    "category": "history-04",
+    "prompt": "Which Shah king ruled between Prithvi Narayan Shah and Rana Bahadur Shah?",
+    "choices": [
+      "Birendra",
+      "Pratap Singh Shah",
+      "Mahendra",
+      "Tribhuvan"
+    ],
+    "correct": 1,
+    "explanation": "Pratap Singh Shah succeeded his father in 1775.",
+    "source": "History of Nepal Question Bank, Q77, p. 5; answer key p. 18; History of Nepal Question Bank, Q78, p. 5; answer key p. 18; History of Nepal Question Bank, Q80, p. 5; answer key p. 18; History of Nepal Question Bank, Q81, p. 5; answer key p. 18; History of Nepal Question Bank, Q82, p. 5; answer key p. 18; History of Nepal Question Bank, Q83, p. 5; answer key p. 18; History of Nepal Question Bank, Q84, p. 5; answer key p. 18; History of Nepal Question Bank, Q85, p. 5; answer key p. 18; History of Nepal Question Bank, Q88, p. 5; answer key p. 18; History of Nepal Question Bank, Q89, p. 5; answer key p. 18; History of Nepal Question Bank, Q90, p. 5; answer key p. 18; History of Nepal Question Bank, Q91, p. 5; answer key p. 18; History of Nepal Question Bank, Q92, p. 5; answer key p. 18; History of Nepal Question Bank, Q93, p. 5; answer key p. 18; History of Nepal Question Bank, Q94, p. 5; answer key p. 18; History of Nepal Question Bank, Q95, p. 5; answer key p. 18; History of Nepal Question Bank, Q96, p. 5; answer key p. 18; History of Nepal Question Bank, Q97, p. 5; answer key p. 18; History of Nepal Question Bank, Q98, p. 5; answer key p. 18; History of Nepal Question Bank, Q100, p. 5; answer key p. 18",
+    "lesson": "Which Shah king ruled between Prithvi Narayan Shah and Rana Bahadur Shah?\n\nPratap Singh Shah succeeded his father in 1775.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0b67c7a6a077",
+    "category": "history-05",
+    "prompt": "Nuwakot Palace lay on a trade route connecting Kathmandu Valley with where?",
+    "choices": [
+      "Tibet",
+      "Java",
+      "Sri Lanka",
+      "Arabia"
+    ],
+    "correct": 0,
+    "explanation": "Nuwakot occupied a strategic position on the Tibet trade route.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260",
+    "lesson": "Nuwakot Palace lay on a trade route connecting Kathmandu Valley with where?\n\nNuwakot occupied a strategic position on the Tibet trade route.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0a0492a0bd41",
+    "category": "history-05",
+    "prompt": "Which architectural tradition influenced Nuwakot Palace?",
+    "choices": [
+      "Gothic cathedral design",
+      "Japanese castle design",
+      "Roman amphitheatres",
+      "Malla-style architecture"
+    ],
+    "correct": 3,
+    "explanation": "Its design combines Malla architecture with fort-like features.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260",
+    "lesson": "Which architectural tradition influenced Nuwakot Palace?\n\nIts design combines Malla architecture with fort-like features.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-79a8c088f7bf",
+    "category": "history-05",
+    "prompt": "Which temple is prominent in the Nuwakot Palace complex?",
+    "choices": [
+      "Nyatapola",
+      "Bhairab Temple",
+      "Mahabouddha",
+      "Janaki Mandir"
+    ],
+    "correct": 1,
+    "explanation": "The heritage description specifically names the Bhairab Temple.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260",
+    "lesson": "Which temple is prominent in the Nuwakot Palace complex?\n\nThe heritage description specifically names the Bhairab Temple.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0b3ff04c7436",
+    "category": "history-05",
+    "prompt": "In which century was the Nuwakot palace complex built?",
+    "choices": [
+      "Eighteenth",
+      "Fifth",
+      "Tenth",
+      "Twentieth"
+    ],
+    "correct": 0,
+    "explanation": "The tentative-list description dates the complex to the eighteenth century.",
+    "source": "https://whc.unesco.org/en/tentativelists/5260",
+    "lesson": "In which century was the Nuwakot palace complex built?\n\nThe tentative-list description dates the complex to the eighteenth century.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-916f4272060a",
+    "category": "history-05",
+    "prompt": "Which commander is paired correctly with Nalapani?",
+    "choices": [
+      "Sankhadhar Sakhwa",
+      "Araniko",
+      "Balbhadra Kunwar",
+      "Ripu Malla"
+    ],
+    "correct": 2,
+    "explanation": "Balbhadra Kunwar commanded the defence of Nalapani.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "Which commander is paired correctly with Nalapani?\n\nBalbhadra Kunwar commanded the defence of Nalapani.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e4a699cc9940",
+    "category": "history-05",
+    "prompt": "Which commander surrendered at Malaun in 1815?",
+    "choices": [
+      "Nanyadeva",
+      "Manadeva",
+      "Pratap Malla",
+      "Amar Singh Thapa"
+    ],
+    "correct": 3,
+    "explanation": "Amar Singh Thapa surrendered at Malaun after the western campaign.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "Which commander surrendered at Malaun in 1815?\n\nAmar Singh Thapa surrendered at Malaun after the western campaign.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-ca2bd5a652bf",
+    "category": "history-05",
+    "prompt": "Was the Sugauli Treaty signed before or after it was ratified?",
+    "choices": [
+      "It was never signed",
+      "Both happened in 1860",
+      "After",
+      "Before"
+    ],
+    "correct": 3,
+    "explanation": "It was signed in December 1815 and ratified in March 1816.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "Was the Sugauli Treaty signed before or after it was ratified?\n\nIt was signed in December 1815 and ratified in March 1816.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-7aa4bf4b0bd6",
+    "category": "history-05",
+    "prompt": "Which event ended the Anglo-Nepal War diplomatically?",
+    "choices": [
+      "The 2015 Constitution",
+      "The Delhi Compromise",
+      "The Treaty of Sugauli",
+      "The 12-point understanding"
+    ],
+    "correct": 2,
+    "explanation": "Sugauli established the post-war settlement.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "Which event ended the Anglo-Nepal War diplomatically?\n\nSugauli established the post-war settlement.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e53a315c766b",
+    "category": "history-05",
+    "prompt": "What does the historical name Naya Muluk refer to here?",
+    "choices": [
+      "A Licchavi palace",
+      "All seven modern provinces",
+      "Four Terai districts returned in 1860",
+      "The three Malla cities"
+    ],
+    "correct": 2,
+    "explanation": "Banke, Bardiya, Kailali and Kanchanpur were returned in 1860.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "What does the historical name Naya Muluk refer to here?\n\nBanke, Bardiya, Kailali and Kanchanpur were returned in 1860.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-00d9b3fd7abf",
+    "category": "history-05",
+    "prompt": "Which event belongs to the Anglo-Nepal War rather than the unification campaign?",
+    "choices": [
+      "The fall of Bhaktapur",
+      "The fall of Kantipur",
+      "The defence of Nalapani",
+      "The capture of Nuwakot in 1744"
+    ],
+    "correct": 2,
+    "explanation": "Nalapani was fought in 1814 during the Anglo-Nepal War.",
+    "source": "History of Nepal Question Bank, Q107, p. 6; answer key p. 18; History of Nepal Question Bank, Q108, p. 6; answer key p. 18; History of Nepal Question Bank, Q118, p. 6; answer key p. 18; History of Nepal Question Bank, Q119, p. 6; answer key p. 18; History of Nepal Question Bank, Q120, p. 6; answer key p. 18; History of Nepal Question Bank, Q121, p. 6; answer key p. 18; History of Nepal Question Bank, Q122, p. 6; answer key p. 18; History of Nepal Question Bank, Q123, p. 6; answer key p. 18; History of Nepal Question Bank, Q124, p. 6; answer key p. 18; History of Nepal Question Bank, Q125, p. 6; answer key p. 18; History of Nepal Question Bank, Q126, p. 6; answer key p. 18; History of Nepal Question Bank, Q130, p. 6; answer key p. 18; History of Nepal Question Bank, Q131, p. 6; answer key p. 18",
+    "lesson": "Which event belongs to the Anglo-Nepal War rather than the unification campaign?\n\nNalapani was fought in 1814 during the Anglo-Nepal War.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-336dcb8081ac",
+    "category": "history-06",
+    "prompt": "Nepal's National Museum at Chhauni occupies a building associated with whom?",
+    "choices": [
+      "Bhanubhakta Acharya",
+      "Ripu Malla",
+      "Araniko",
+      "Bhimsen Thapa"
+    ],
+    "correct": 3,
+    "explanation": "The building was once Bhimsen Thapa's residence.",
+    "source": "https://ntb.gov.np/national-museum-of-nepal",
+    "lesson": "Nepal's National Museum at Chhauni occupies a building associated with whom?\n\nThe building was once Bhimsen Thapa's residence.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-e500caa6b7bd",
+    "category": "history-06",
+    "prompt": "Which Kathmandu neighbourhood is home to the National Museum?",
+    "choices": [
+      "Thamel",
+      "Chhauni",
+      "Lazimpat",
+      "Baneshwor"
+    ],
+    "correct": 1,
+    "explanation": "The National Museum is located in Chhauni near Swayambhu.",
+    "source": "https://ntb.gov.np/national-museum-of-nepal",
+    "lesson": "Which Kathmandu neighbourhood is home to the National Museum?\n\nThe National Museum is located in Chhauni near Swayambhu.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-f29e229c2f2d",
+    "category": "history-06",
+    "prompt": "Which French ruler gifted a sword displayed in Nepal's National Museum?",
+    "choices": [
+      "Napoleon III",
+      "Louis XIV",
+      "Henry IV",
+      "Charlemagne"
+    ],
+    "correct": 0,
+    "explanation": "NTB identifies a sword gifted by Napoleon III.",
+    "source": "https://ntb.gov.np/national-museum-of-nepal",
+    "lesson": "Which French ruler gifted a sword displayed in Nepal's National Museum?\n\nNTB identifies a sword gifted by Napoleon III.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-47f22d4fbd64",
+    "category": "history-06",
+    "prompt": "Which unusual weapon is highlighted in the museum's collection?",
+    "choices": [
+      "A Tibetan leather cannon",
+      "A Viking helicopter",
+      "A Roman submarine",
+      "A laser rifle from 1800"
+    ],
+    "correct": 0,
+    "explanation": "The collection includes a Tibetan leather cannon.",
+    "source": "https://ntb.gov.np/national-museum-of-nepal",
+    "lesson": "Which unusual weapon is highlighted in the museum's collection?\n\nThe collection includes a Tibetan leather cannon.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0ff16400f163",
+    "category": "history-06",
+    "prompt": "What was Bhimsen Thapa's governing title in the early nineteenth century?",
+    "choices": [
+      "President",
+      "Mukhtiyar",
+      "British Resident",
+      "Shree Teen Maharaja"
+    ],
+    "correct": 1,
+    "explanation": "Mukhtiyar was the chief ministerial office associated with Bhimsen Thapa.",
+    "source": "History of Nepal Question Bank, Q136, p. 6; answer key p. 18; History of Nepal Question Bank, Q137, p. 6; answer key p. 18; History of Nepal Question Bank, Q140, p. 7; answer key p. 18; History of Nepal Question Bank, Q141, p. 7; answer key p. 18; History of Nepal Question Bank, Q142, p. 7; answer key p. 18; History of Nepal Question Bank, Q143, p. 7; answer key p. 18; History of Nepal Question Bank, Q144, p. 7; answer key p. 18; History of Nepal Question Bank, Q145, p. 7; answer key p. 18; History of Nepal Question Bank, Q146, p. 7; answer key p. 18; History of Nepal Question Bank, Q147, p. 7; answer key p. 18; History of Nepal Question Bank, Q148, p. 7; answer key p. 18; History of Nepal Question Bank, Q150, p. 7; answer key p. 18; History of Nepal Question Bank, Q151, p. 7; answer key p. 18; History of Nepal Question Bank, Q152, p. 7; answer key p. 18",
+    "lesson": "What was Bhimsen Thapa's governing title in the early nineteenth century?\n\nMukhtiyar was the chief ministerial office associated with Bhimsen Thapa.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5f2ee5afd2ce",
+    "category": "history-06",
+    "prompt": "Which prime minister was Bhimsen Thapa's nephew?",
+    "choices": [
+      "Mathabar Singh Thapa",
+      "B.P. Koirala",
+      "Dev Shamsher",
+      "Ranodip Singh"
+    ],
+    "correct": 0,
+    "explanation": "Mathabar Singh Thapa was his nephew.",
+    "source": "History of Nepal Question Bank, Q136, p. 6; answer key p. 18; History of Nepal Question Bank, Q137, p. 6; answer key p. 18; History of Nepal Question Bank, Q140, p. 7; answer key p. 18; History of Nepal Question Bank, Q141, p. 7; answer key p. 18; History of Nepal Question Bank, Q142, p. 7; answer key p. 18; History of Nepal Question Bank, Q143, p. 7; answer key p. 18; History of Nepal Question Bank, Q144, p. 7; answer key p. 18; History of Nepal Question Bank, Q145, p. 7; answer key p. 18; History of Nepal Question Bank, Q146, p. 7; answer key p. 18; History of Nepal Question Bank, Q147, p. 7; answer key p. 18; History of Nepal Question Bank, Q148, p. 7; answer key p. 18; History of Nepal Question Bank, Q150, p. 7; answer key p. 18; History of Nepal Question Bank, Q151, p. 7; answer key p. 18; History of Nepal Question Bank, Q152, p. 7; answer key p. 18",
+    "lesson": "Which prime minister was Bhimsen Thapa's nephew?\n\nMathabar Singh Thapa was his nephew.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-47f9ab6a7e2f",
+    "category": "history-06",
+    "prompt": "Which event immediately preceded Jung Bahadur's rise in 1846?",
+    "choices": [
+      "First general election",
+      "The 1980 referendum",
+      "Kot Massacre",
+      "Nepal's UN admission"
+    ],
+    "correct": 2,
+    "explanation": "The Kot Massacre marked Jung Bahadur's rise to power.",
+    "source": "History of Nepal Question Bank, Q136, p. 6; answer key p. 18; History of Nepal Question Bank, Q137, p. 6; answer key p. 18; History of Nepal Question Bank, Q140, p. 7; answer key p. 18; History of Nepal Question Bank, Q141, p. 7; answer key p. 18; History of Nepal Question Bank, Q142, p. 7; answer key p. 18; History of Nepal Question Bank, Q143, p. 7; answer key p. 18; History of Nepal Question Bank, Q144, p. 7; answer key p. 18; History of Nepal Question Bank, Q145, p. 7; answer key p. 18; History of Nepal Question Bank, Q146, p. 7; answer key p. 18; History of Nepal Question Bank, Q147, p. 7; answer key p. 18; History of Nepal Question Bank, Q148, p. 7; answer key p. 18; History of Nepal Question Bank, Q150, p. 7; answer key p. 18; History of Nepal Question Bank, Q151, p. 7; answer key p. 18; History of Nepal Question Bank, Q152, p. 7; answer key p. 18",
+    "lesson": "Which event immediately preceded Jung Bahadur's rise in 1846?\n\nThe Kot Massacre marked Jung Bahadur's rise to power.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-43b6ab55c058",
+    "category": "history-06",
+    "prompt": "Gagan Singh Bhandari's murder helped trigger which event?",
+    "choices": [
+      "Sugauli ratification",
+      "Unification of Bhaktapur",
+      "Kot Massacre",
+      "Sindhuli battle"
+    ],
+    "correct": 2,
+    "explanation": "His murder precipitated the court crisis known as Kot Parva.",
+    "source": "History of Nepal Question Bank, Q136, p. 6; answer key p. 18; History of Nepal Question Bank, Q137, p. 6; answer key p. 18; History of Nepal Question Bank, Q140, p. 7; answer key p. 18; History of Nepal Question Bank, Q141, p. 7; answer key p. 18; History of Nepal Question Bank, Q142, p. 7; answer key p. 18; History of Nepal Question Bank, Q143, p. 7; answer key p. 18; History of Nepal Question Bank, Q144, p. 7; answer key p. 18; History of Nepal Question Bank, Q145, p. 7; answer key p. 18; History of Nepal Question Bank, Q146, p. 7; answer key p. 18; History of Nepal Question Bank, Q147, p. 7; answer key p. 18; History of Nepal Question Bank, Q148, p. 7; answer key p. 18; History of Nepal Question Bank, Q150, p. 7; answer key p. 18; History of Nepal Question Bank, Q151, p. 7; answer key p. 18; History of Nepal Question Bank, Q152, p. 7; answer key p. 18",
+    "lesson": "Gagan Singh Bhandari's murder helped trigger which event?\n\nHis murder precipitated the court crisis known as Kot Parva.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-580f52490170",
+    "category": "history-07",
+    "prompt": "Which Rana created Kathmandu's Garden of Dreams?",
+    "choices": [
+      "Mohan Shumsher",
+      "Ranodip Singh",
+      "Kaiser Shumsher Rana",
+      "Bam Bahadur"
+    ],
+    "correct": 2,
+    "explanation": "Kaiser Shumsher created the garden in the early 1920s.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "Which Rana created Kathmandu's Garden of Dreams?\n\nKaiser Shumsher created the garden in the early 1920s.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b718515ad8c0",
+    "category": "history-07",
+    "prompt": "What did the Garden of Dreams' original six pavilions represent?",
+    "choices": [
+      "Six planets",
+      "Six rivers of Europe",
+      "Six provinces",
+      "Nepal's six seasons"
+    ],
+    "correct": 3,
+    "explanation": "Each pavilion represented one of the six seasons.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "What did the Garden of Dreams' original six pavilions represent?\n\nEach pavilion represented one of the six seasons.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-eeb46f2a559a",
+    "category": "history-07",
+    "prompt": "Who designed the Garden of Dreams?",
+    "choices": [
+      "Kishore Narshingh",
+      "Benjamin Polk",
+      "Araniko",
+      "Manadeva"
+    ],
+    "correct": 0,
+    "explanation": "Architect Kishore Narshingh supervised the garden's design.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "Who designed the Garden of Dreams?\n\nArchitect Kishore Narshingh supervised the garden's design.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-2f00ace3395a",
+    "category": "history-07",
+    "prompt": "Which palace did the garden's architect also design in 1907?",
+    "choices": [
+      "The Licchavi Managriha",
+      "Kailashkut Bhawan",
+      "Singha Durbar",
+      "Hanuman Dhoka's ancient core"
+    ],
+    "correct": 2,
+    "explanation": "Kishore Narshingh also designed Singha Durbar.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "Which palace did the garden's architect also design in 1907?\n\nKishore Narshingh also designed Singha Durbar.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d89fc1685c7f",
+    "category": "history-07",
+    "prompt": "Which country financed the Garden of Dreams restoration?",
+    "choices": [
+      "Mexico",
+      "Argentina",
+      "Austria",
+      "Kenya"
+    ],
+    "correct": 2,
+    "explanation": "Austrian support financed the restoration project.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "Which country financed the Garden of Dreams restoration?\n\nAustrian support financed the restoration project.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b729d287dc95",
+    "category": "history-07",
+    "prompt": "Which organisation implemented that restoration?",
+    "choices": [
+      "ASEAN",
+      "NASA",
+      "Eco Himal",
+      "FIFA"
+    ],
+    "correct": 2,
+    "explanation": "Eco Himal implemented the garden's restoration.",
+    "source": "https://gardenofdreams.org.np/about/",
+    "lesson": "Which organisation implemented that restoration?\n\nEco Himal implemented the garden's restoration.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b26346b75341",
+    "category": "history-07",
+    "prompt": "Rani Mahal stands beside which river?",
+    "choices": [
+      "Mechi",
+      "Bagmati",
+      "Kali Gandaki",
+      "Hima"
+    ],
+    "correct": 2,
+    "explanation": "Rani Mahal overlooks the Kali Gandaki.",
+    "source": "https://ntb.gov.np/tansen--palpa",
+    "lesson": "Rani Mahal stands beside which river?\n\nRani Mahal overlooks the Kali Gandaki.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-11bacd1e6b91",
+    "category": "history-07",
+    "prompt": "Which district is associated with Rani Mahal and Tansen?",
+    "choices": [
+      "Palpa",
+      "Bara",
+      "Mustang",
+      "Jumla"
+    ],
+    "correct": 0,
+    "explanation": "Tansen is Palpa's historic hill town.",
+    "source": "https://ntb.gov.np/tansen--palpa",
+    "lesson": "Which district is associated with Rani Mahal and Tansen?\n\nTansen is Palpa's historic hill town.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-1efc01ca9d71",
+    "category": "history-07",
+    "prompt": "During Rana rule, which office became hereditary within the Rana family?",
+    "choices": [
+      "UN representative",
+      "Prime minister",
+      "Chief election commissioner",
+      "Elected president"
+    ],
+    "correct": 1,
+    "explanation": "The Rana family controlled the hereditary premiership.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "During Rana rule, which office became hereditary within the Rana family?\n\nThe Rana family controlled the hereditary premiership.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-2386be9a3df4",
+    "category": "history-07",
+    "prompt": "Which dynasty's kings remained on the throne during Rana premiership?",
+    "choices": [
+      "Khas Malla",
+      "Shah",
+      "Licchavi",
+      "Karnata"
+    ],
+    "correct": 1,
+    "explanation": "Rana prime ministers dominated government while Shah kings remained monarchs.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which dynasty's kings remained on the throne during Rana premiership?\n\nRana prime ministers dominated government while Shah kings remained monarchs.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-38c2695efbad",
+    "category": "history-07",
+    "prompt": "Which Rana is paired correctly with the 1854 Muluki Ain?",
+    "choices": [
+      "Mohan Shamsher",
+      "Jung Bahadur",
+      "Juddha Shamsher",
+      "Bir Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "Jung Bahadur promulgated the 1854 legal code.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana is paired correctly with the 1854 Muluki Ain?\n\nJung Bahadur promulgated the 1854 legal code.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b0298d7002cd",
+    "category": "history-07",
+    "prompt": "Which British queen received Jung Bahadur during his 1850 visit?",
+    "choices": [
+      "Elizabeth I",
+      "Anne",
+      "Victoria",
+      "Mary I"
+    ],
+    "correct": 2,
+    "explanation": "Queen Victoria received him during his European visit.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which British queen received Jung Bahadur during his 1850 visit?\n\nQueen Victoria received him during his European visit.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-6978b4538ca9",
+    "category": "history-07",
+    "prompt": "Who was the first Shamsher Rana to become prime minister?",
+    "choices": [
+      "Chandra Shamsher",
+      "Bir Shamsher",
+      "Juddha Shamsher",
+      "Mohan Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "Bir Shamsher took power in 1885.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Who was the first Shamsher Rana to become prime minister?\n\nBir Shamsher took power in 1885.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-b454868135cf",
+    "category": "history-07",
+    "prompt": "Which Rana's brief administration is associated with launching Gorkhapatra?",
+    "choices": [
+      "Mohan Shamsher",
+      "Dev Shamsher",
+      "Ranodip Singh",
+      "Bam Bahadur"
+    ],
+    "correct": 1,
+    "explanation": "Dev Shamsher's brief 1901 rule included the newspaper's launch.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana's brief administration is associated with launching Gorkhapatra?\n\nDev Shamsher's brief 1901 rule included the newspaper's launch.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-84e5a3f00fa5",
+    "category": "history-07",
+    "prompt": "Which reform came first under Chandra Shamsher?",
+    "choices": [
+      "Abolition of slavery",
+      "Abolition of sati",
+      "Neither reform occurred",
+      "Both occurred in 1951"
+    ],
+    "correct": 1,
+    "explanation": "Sati was abolished in 1920 and slavery in 1924.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which reform came first under Chandra Shamsher?\n\nSati was abolished in 1920 and slavery in 1924.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-849361e2c62e",
+    "category": "history-07",
+    "prompt": "Which Rana was in office when Tri-Chandra College was established?",
+    "choices": [
+      "Mohan Shamsher",
+      "Jung Bahadur",
+      "Padma Shamsher",
+      "Chandra Shamsher"
+    ],
+    "correct": 3,
+    "explanation": "The college was founded in 1918 during Chandra Shamsher's rule.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana was in office when Tri-Chandra College was established?\n\nThe college was founded in 1918 during Chandra Shamsher's rule.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8b985d77ef6c",
+    "category": "history-07",
+    "prompt": "Which Rana's tenure included the 1934 earthquake?",
+    "choices": [
+      "Dev Shamsher",
+      "Juddha Shamsher",
+      "Bir Shamsher",
+      "Bam Bahadur"
+    ],
+    "correct": 1,
+    "explanation": "Juddha Shamsher governed from 1932 to 1945.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana's tenure included the 1934 earthquake?\n\nJuddha Shamsher governed from 1932 to 1945.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-9b47bb8c4d61",
+    "category": "history-07",
+    "prompt": "Which Rana issued Nepal's first written constitution?",
+    "choices": [
+      "Jung Bahadur",
+      "Chandra Shamsher",
+      "Padma Shamsher",
+      "Bir Shamsher"
+    ],
+    "correct": 2,
+    "explanation": "Padma Shamsher promulgated the 1948 Government of Nepal Act.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana issued Nepal's first written constitution?\n\nPadma Shamsher promulgated the 1948 Government of Nepal Act.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8e7697633fe0",
+    "category": "history-07",
+    "prompt": "Which Rana prime minister was in office at the regime's end?",
+    "choices": [
+      "Bhim Shamsher",
+      "Mohan Shamsher",
+      "Ranodip Singh",
+      "Dev Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "Mohan Shamsher was the last Rana prime minister.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which Rana prime minister was in office at the regime's end?\n\nMohan Shamsher was the last Rana prime minister.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-90db0f7c8bfe",
+    "category": "history-07",
+    "prompt": "Which institution opened first during Rana rule?",
+    "choices": [
+      "Tri-Chandra College",
+      "Bir Hospital",
+      "Durbar School",
+      "Nepal Bank Limited"
+    ],
+    "correct": 2,
+    "explanation": "Durbar School opened in 1853, before the other institutions listed.",
+    "source": "History of Nepal Question Bank, Q154, p. 7; answer key p. 19; History of Nepal Question Bank, Q155, p. 7; answer key p. 19; History of Nepal Question Bank, Q156, p. 7; answer key p. 19; History of Nepal Question Bank, Q157, p. 7; answer key p. 19; History of Nepal Question Bank, Q158, p. 7; answer key p. 19; History of Nepal Question Bank, Q159, p. 7; answer key p. 19; History of Nepal Question Bank, Q160, p. 7; answer key p. 19; History of Nepal Question Bank, Q166, p. 7; answer key p. 19; History of Nepal Question Bank, Q167, p. 7; answer key p. 19; History of Nepal Question Bank, Q168, p. 7; answer key p. 19; History of Nepal Question Bank, Q169, p. 7; answer key p. 19; History of Nepal Question Bank, Q170, p. 7; answer key p. 19; History of Nepal Question Bank, Q172, p. 7; answer key p. 19; History of Nepal Question Bank, Q173, p. 7; answer key p. 19; History of Nepal Question Bank, Q174, p. 7; answer key p. 19; History of Nepal Question Bank, Q175, p. 7; answer key p. 19; History of Nepal Question Bank, Q176, p. 7; answer key p. 19; History of Nepal Question Bank, Q177, p. 7; answer key p. 19; History of Nepal Question Bank, Q178, p. 8; answer key p. 19; History of Nepal Question Bank, Q179, p. 8; answer key p. 19; History of Nepal Question Bank, Q180, p. 8; answer key p. 19; History of Nepal Question Bank, Q181, p. 8; answer key p. 19; History of Nepal Question Bank, Q186, p. 8; answer key p. 19; History of Nepal Question Bank, Q187, p. 8; answer key p. 19; History of Nepal Question Bank, Q188, p. 8; answer key p. 19; History of Nepal Question Bank, Q189, p. 8; answer key p. 19; History of Nepal Question Bank, Q191, p. 8; answer key p. 19; History of Nepal Question Bank, Q193, p. 8; answer key p. 19; History of Nepal Question Bank, Q196, p. 8; answer key p. 19",
+    "lesson": "Which institution opened first during Rana rule?\n\nDurbar School opened in 1853, before the other institutions listed.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5700f96e1cdf",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which dynasty used Narayanhiti as its royal residence?",
+    "choices": [
+      "Khas Malla",
+      "Shah",
+      "Licchavi",
+      "Karnata"
+    ],
+    "correct": 1,
+    "explanation": "Narayanhiti housed Nepal's Shah royal family.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "Which dynasty used Narayanhiti as its royal residence?\n\nNarayanhiti housed Nepal's Shah royal family.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-ddc89bab1349",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which architect designed the modern Narayanhiti main palace?",
+    "choices": [
+      "Araniko",
+      "Kishore Narshingh",
+      "Benjamin Polk",
+      "Gustave Eiffel"
+    ],
+    "correct": 2,
+    "explanation": "Benjamin Polk designed the modern palace.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "Which architect designed the modern Narayanhiti main palace?\n\nBenjamin Polk designed the modern palace.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-336ad9c7e3d0",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "In which year was the modern Narayanhiti palace completed?",
+    "choices": [
+      "1971",
+      "1970",
+      "1969",
+      "1972"
+    ],
+    "correct": 2,
+    "explanation": "The modern building was completed in 1969.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "In which year was the modern Narayanhiti palace completed?\n\nThe modern building was completed in 1969.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-84e53eeedec0",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "What is the name of Narayanhiti's main entrance gate?",
+    "choices": [
+      "Lion Gate of Bhaktapur",
+      "Chobhar Gate",
+      "Golden Gate of Bhaktapur",
+      "Gaurishankar"
+    ],
+    "correct": 3,
+    "explanation": "The palace's entrance is called Gaurishankar Gate.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "What is the name of Narayanhiti's main entrance gate?\n\nThe palace's entrance is called Gaurishankar Gate.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-196403cc2add",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which residence in the Narayanhiti complex is associated with King Birendra?",
+    "choices": [
+      "Kailashkut Bhawan",
+      "Keshav Narayan Chowk",
+      "Shree Sadan",
+      "Rani Mahal"
+    ],
+    "correct": 2,
+    "explanation": "Shree Sadan was Birendra's private residence.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "Which residence in the Narayanhiti complex is associated with King Birendra?\n\nShree Sadan was Birendra's private residence.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-0bd676a7ad9b",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Narayanhiti's main rooms are named after what?",
+    "choices": [
+      "Nepalese districts",
+      "European rivers",
+      "Ocean currents",
+      "Planets"
+    ],
+    "correct": 0,
+    "explanation": "The palace rooms bear district names.",
+    "source": "https://ntb.gov.np/en/narayanhiti-palace-museum",
+    "lesson": "Narayanhiti's main rooms are named after what?\n\nThe palace rooms bear district names.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-8c3f123a45e1",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which Shah king is commemorated by the Tribhuvan Museum?",
+    "choices": [
+      "Rana Bahadur Shah",
+      "Pratap Singh Shah",
+      "Tribhuvan",
+      "Girvan Yuddha Shah"
+    ],
+    "correct": 2,
+    "explanation": "The museum presents Tribhuvan's life and belongings.",
+    "source": "https://ntb.gov.np/hanuman-dhoka-museum",
+    "lesson": "Which Shah king is commemorated by the Tribhuvan Museum?\n\nThe museum presents Tribhuvan's life and belongings.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-1ec3364174b1",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "What does dhoka mean in the name Hanuman Dhoka?",
+    "choices": [
+      "Coin",
+      "Gate",
+      "Crown",
+      "River"
+    ],
+    "correct": 1,
+    "explanation": "The name refers to the gate associated with Hanuman's statue.",
+    "source": "https://ntb.gov.np/hanuman-dhoka-museum",
+    "lesson": "What does dhoka mean in the name Hanuman Dhoka?\n\nThe name refers to the gate associated with Hanuman's statue.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-4841bd742668",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which Malla king is associated with the Hanuman statue at the palace entrance?",
+    "choices": [
+      "Ranajit Malla",
+      "Siddhi Narasimha Malla",
+      "Yaksha Malla",
+      "Pratap Malla"
+    ],
+    "correct": 3,
+    "explanation": "NTB places the entrance statue in Pratap Malla's reign.",
+    "source": "https://ntb.gov.np/hanuman-dhoka-museum",
+    "lesson": "Which Malla king is associated with the Hanuman statue at the palace entrance?\n\nNTB places the entrance statue in Pratap Malla's reign.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-bddc94c82a74",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which personal objects help illustrate Tribhuvan's life in the museum?",
+    "choices": [
+      "His astronaut suit",
+      "His bicycle and photographic equipment",
+      "His medieval ship",
+      "His steam locomotive"
+    ],
+    "correct": 1,
+    "explanation": "The collection includes everyday royal possessions as well as ceremonial items.",
+    "source": "https://ntb.gov.np/hanuman-dhoka-museum",
+    "lesson": "Which personal objects help illustrate Tribhuvan's life in the museum?\n\nThe collection includes everyday royal possessions as well as ceremonial items.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-5b2fcfd4c36d",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which Shah king introduced the party-less Panchayat system?",
+    "choices": [
+      "Mahendra",
+      "Girvan Yuddha Shah",
+      "Tribhuvan",
+      "Prithvi Narayan Shah"
+    ],
+    "correct": 0,
+    "explanation": "Mahendra introduced the Panchayat system after his 1960 coup.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which Shah king introduced the party-less Panchayat system?\n\nMahendra introduced the Panchayat system after his 1960 coup.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-861e63f7359a",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which Shah king succeeded Mahendra?",
+    "choices": [
+      "Rajendra",
+      "Tribhuvan",
+      "Birendra",
+      "Rana Bahadur Shah"
+    ],
+    "correct": 2,
+    "explanation": "Birendra succeeded Mahendra in 1972.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which Shah king succeeded Mahendra?\n\nBirendra succeeded Mahendra in 1972.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-d5f29fc7238c",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which king made the Zone of Peace proposal at his coronation?",
+    "choices": [
+      "Birendra",
+      "Prithvi Bir Bikram Shah",
+      "Surendra",
+      "Pratap Singh Shah"
+    ],
+    "correct": 0,
+    "explanation": "Birendra proposed Nepal as a Zone of Peace in 1975.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which king made the Zone of Peace proposal at his coronation?\n\nBirendra proposed Nepal as a Zone of Peace in 1975.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-3c2bd540dc57",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which institution voted to end the Shah monarchy in 2008?",
+    "choices": [
+      "League of Nations",
+      "Rana family council",
+      "Constituent Assembly",
+      "British Parliament"
+    ],
+    "correct": 2,
+    "explanation": "The Constituent Assembly abolished the monarchy on 28 May 2008.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which institution voted to end the Shah monarchy in 2008?\n\nThe Constituent Assembly abolished the monarchy on 28 May 2008.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-3612e79e0679",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which king's reign immediately followed Rajendra's?",
+    "choices": [
+      "Mahendra",
+      "Tribhuvan",
+      "Surendra",
+      "Birendra"
+    ],
+    "correct": 2,
+    "explanation": "Surendra's reign began in 1847 after Rajendra's.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which king's reign immediately followed Rajendra's?\n\nSurendra's reign began in 1847 after Rajendra's.",
+    "kind": "history"
+  },
+  {
+    "id": "np-extra-209230aa5e62",
+    "category": "dynasty-shah-monarchy",
+    "prompt": "Which Shah monarch's reign began in 1911?",
+    "choices": [
+      "Mahendra",
+      "Tribhuvan",
+      "Gyanendra",
+      "Birendra"
+    ],
+    "correct": 1,
+    "explanation": "Tribhuvan ascended the throne in 1911.",
+    "source": "History of Nepal Question Bank, Q207, p. 8; answer key p. 19; History of Nepal Question Bank, Q221, p. 9; answer key p. 19; History of Nepal Question Bank, Q229, p. 9; answer key p. 19; History of Nepal Question Bank, Q230, p. 9; answer key p. 19; History of Nepal Question Bank, Q231, p. 9; answer key p. 19; History of Nepal Question Bank, Q232, p. 9; answer key p. 19; History of Nepal Question Bank, Q263, p. 10; answer key p. 20; History of Nepal Question Bank, Q264, p. 10; answer key p. 20; History of Nepal Question Bank, Q265, p. 10; answer key p. 20; History of Nepal Question Bank, Q280, p. 10; answer key p. 20; History of Nepal Question Bank, Q408, p. 14; answer key p. 22; History of Nepal Question Bank, Q409, p. 14; answer key p. 22; History of Nepal Question Bank, Q410, p. 14; answer key p. 22; History of Nepal Question Bank, Q411, p. 14; answer key p. 22; History of Nepal Question Bank, Q412, p. 14; answer key p. 22; History of Nepal Question Bank, Q413, p. 14; answer key p. 22; History of Nepal Question Bank, Q414, p. 14; answer key p. 22; History of Nepal Question Bank, Q415, p. 14; answer key p. 22; History of Nepal Question Bank, Q416, p. 14; answer key p. 22",
+    "lesson": "Which Shah monarch's reign began in 1911?\n\nTribhuvan ascended the throne in 1911.",
+    "kind": "history"
+  }
+]

@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "reading-history-definition",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What does history primarily study as an academic discipline?",
+    "choices": [
+      "Only predictions of future events",
+      "The human past using evidence",
+      "Fictional worlds without historical evidence",
+      "Only the physical laws of nature"
+    ],
+    "correct": 1,
+    "explanation": "History investigates the human past by examining evidence. Historians build explanations of what happened, why it happened, and the circumstances surrounding events.",
+    "interestingFact": "Historical narratives can change when new evidence appears, even though the past events themselves do not change.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think about the relationship between past human activity and surviving evidence.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What does history primarily study as an academic discipline?\n\nHistory investigates the human past by examining evidence. Historians build explanations of what happened, why it happened, and the circumstances surrounding events.\n\nHistorical narratives can change when new evidence appears, even though the past events themselves do not change.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Historical narratives can change when new evidence appears, even though the past events themselves do not change.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-primary-source",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "Which is a primary source for studying a soldier’s experiences during a war?",
+    "choices": [
+      "The soldier’s diary written during the war",
+      "A recent encyclopedia summary of the war",
+      "A textbook published long after the war",
+      "A modern film review about the war"
+    ],
+    "correct": 0,
+    "explanation": "A diary written by the soldier during the war is evidence created in the period being studied. It can record first-hand experiences, although its claims still need evaluation.",
+    "interestingFact": "Primary sources can include photographs, letters, official records, recordings and physical objects, as well as written diaries.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Look for evidence created by a participant during the period itself.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "Which is a primary source for studying a soldier’s experiences during a war?\n\nA diary written by the soldier during the war is evidence created in the period being studied. It can record first-hand experiences, although its claims still need evaluation.\n\nPrimary sources can include photographs, letters, official records, recordings and physical objects, as well as written diaries.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Primary sources can include photographs, letters, official records, recordings and physical objects, as well as written diaries.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-secondary-source",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "Which example is a secondary source about a past event?",
+    "choices": [
+      "An original photograph of the event",
+      "An eyewitness letter written during the event",
+      "A later historian’s analysis of documents about the event",
+      "An official record created at the time"
+    ],
+    "correct": 2,
+    "explanation": "A later historical analysis interprets evidence from other sources. This makes it a secondary source for the event it discusses.",
+    "interestingFact": "The same historical text can become a primary source when the research question concerns its author’s views.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Look for an interpretation built from other evidence.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "Which example is a secondary source about a past event?\n\nA later historical analysis interprets evidence from other sources. This makes it a secondary source for the event it discusses.\n\nThe same historical text can become a primary source when the research question concerns its author’s views.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The same historical text can become a primary source when the research question concerns its author’s views.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-external-criticism",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What does external source criticism mainly examine?",
+    "choices": [
+      "A source’s authenticity and origin",
+      "Only whether its conclusions are popular",
+      "Whether every sentence agrees with the reader",
+      "Only how entertaining its story is"
+    ],
+    "correct": 0,
+    "explanation": "External criticism checks where a source came from, when it was made and who produced it. It can help distinguish an original document from a copy or forgery.",
+    "interestingFact": "Checking whether a document has been altered is part of evaluating its authenticity.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think about the source as an object before judging the claims inside it.",
+    "difficulty": 2,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What does external source criticism mainly examine?\n\nExternal criticism checks where a source came from, when it was made and who produced it. It can help distinguish an original document from a copy or forgery.\n\nChecking whether a document has been altered is part of evaluating its authenticity.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Checking whether a document has been altered is part of evaluating its authenticity.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-internal-criticism",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What does internal source criticism mainly evaluate?",
+    "choices": [
+      "Only the price paid for the document",
+      "Only the number of pages",
+      "The meaning and reliability of a source’s content",
+      "Only the weight of the paper"
+    ],
+    "correct": 2,
+    "explanation": "Internal criticism examines what a source says and how trustworthy those claims are. Historians consider the author’s knowledge, purpose, biases and possible omissions.",
+    "interestingFact": "Understanding unfamiliar terms or translating a text may be necessary before evaluating its claims.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Focus on what the source says and whether those claims deserve trust.",
+    "difficulty": 2,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What does internal source criticism mainly evaluate?\n\nInternal criticism examines what a source says and how trustworthy those claims are. Historians consider the author’s knowledge, purpose, biases and possible omissions.\n\nUnderstanding unfamiliar terms or translating a text may be necessary before evaluating its claims.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Understanding unfamiliar terms or translating a text may be necessary before evaluating its claims.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-cross-checking",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "Why do historians compare a claim with other credible sources?",
+    "choices": [
+      "To guarantee that every account is identical",
+      "To assess its reliability and identify gaps or disagreement",
+      "To replace all evidence with majority opinion",
+      "To avoid examining the original source"
+    ],
+    "correct": 1,
+    "explanation": "Comparing sources can reveal agreement, contradiction and missing information. Historians still need to evaluate the quality and context of each source.",
+    "interestingFact": "An author’s intentions and prejudices can affect which details appear in an account.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Consider what several independent perspectives can reveal.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "Why do historians compare a claim with other credible sources?\n\nComparing sources can reveal agreement, contradiction and missing information. Historians still need to evaluate the quality and context of each source.\n\nAn author’s intentions and prejudices can affect which details appear in an account.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "An author’s intentions and prejudices can affect which details appear in an account.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-historical-synthesis",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What is historical synthesis?",
+    "choices": [
+      "Treating every surviving statement as equally reliable",
+      "Listing dates without considering their relationships",
+      "Ignoring events that have more than one explanation",
+      "Connecting evidence into an interpretation of the past"
+    ],
+    "correct": 3,
+    "explanation": "Historical synthesis brings pieces of evidence together into a broader account. It explains connections, causes and consequences instead of leaving facts isolated.",
+    "interestingFact": "Historians can agree on individual facts while debating how those facts fit into a larger explanation.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think about turning separate findings into a connected account.",
+    "difficulty": 2,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What is historical synthesis?\n\nHistorical synthesis brings pieces of evidence together into a broader account. It explains connections, causes and consequences instead of leaving facts isolated.\n\nHistorians can agree on individual facts while debating how those facts fit into a larger explanation.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Historians can agree on individual facts while debating how those facts fit into a larger explanation.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-historiography",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What does historiography study?",
+    "choices": [
+      "Only the chemistry of volcanic rocks",
+      "How to predict the exact dates of future wars",
+      "How historical research and writing develop",
+      "Only the movement of planets"
+    ],
+    "correct": 2,
+    "explanation": "Historiography studies historians’ methods, interpretations and changing approaches. It examines how accounts of the past are produced and how the discipline develops.",
+    "interestingFact": "Comparing historical schools of thought can reveal differences in their assumptions, sources and research priorities.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "The question is about studying the work of historians themselves.",
+    "difficulty": 2,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What does historiography study?\n\nHistoriography studies historians’ methods, interpretations and changing approaches. It examines how accounts of the past are produced and how the discipline develops.\n\nComparing historical schools of thought can reveal differences in their assumptions, sources and research priorities.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Comparing historical schools of thought can reveal differences in their assumptions, sources and research priorities.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-archaeology",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [
+      "historical-places"
+    ],
+    "prompt": "How does archaeology contribute to historical research?",
+    "choices": [
+      "By replacing physical evidence with legends alone",
+      "By studying only present-day opinion polls",
+      "By requiring every society to have written records",
+      "By studying artefacts and other material remains"
+    ],
+    "correct": 3,
+    "explanation": "Archaeology examines objects, buildings and other material traces of human activity. These can reveal aspects of past societies that were never written down.",
+    "interestingFact": "Material evidence can help researchers study people whose experiences are poorly represented in surviving written records.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think of the evidence recovered through excavation.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "How does archaeology contribute to historical research?\n\nArchaeology examines objects, buildings and other material traces of human activity. These can reveal aspects of past societies that were never written down.\n\nMaterial evidence can help researchers study people whose experiences are poorly represented in surviving written records.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Material evidence can help researchers study people whose experiences are poorly represented in surviving written records.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-archives",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What is an important role of archives in historical research?",
+    "choices": [
+      "Discarding records as soon as they become old",
+      "Preserving original records and making them accessible",
+      "Keeping only fictional accounts of past events",
+      "Rewriting every old document to fit current opinions"
+    ],
+    "correct": 1,
+    "explanation": "Archives preserve original records and organize them so researchers can find and examine evidence. Historians also use libraries, museums and digital collections.",
+    "interestingFact": "Digital databases can help researchers search for and access historical documents.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think about the long-term care and organization of original records.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What is an important role of archives in historical research?\n\nArchives preserve original records and organize them so researchers can find and examine evidence. Historians also use libraries, museums and digital collections.\n\nDigital databases can help researchers search for and access historical documents.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Digital databases can help researchers search for and access historical documents.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-new-evidence",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What should historians do when reliable new evidence challenges an accepted account?",
+    "choices": [
+      "Assume all historical research is therefore useless",
+      "Ignore the evidence because the account is older",
+      "Reassess the account in light of the new evidence",
+      "Change the past event itself"
+    ],
+    "correct": 2,
+    "explanation": "Historical explanations should be tested against the available evidence. New sources may lead historians to revise or reject an interpretation that once seemed convincing.",
+    "interestingFact": "Revising an interpretation changes our understanding of the past, not the events that actually happened.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "An explanation should remain open to stronger evidence.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What should historians do when reliable new evidence challenges an accepted account?\n\nHistorical explanations should be tested against the available evidence. New sources may lead historians to revise or reject an interpretation that once seemed convincing.\n\nRevising an interpretation changes our understanding of the past, not the events that actually happened.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Revising an interpretation changes our understanding of the past, not the events that actually happened.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-source-context",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "history",
+    "historyTopics": [],
+    "prompt": "What helps determine whether a text is a primary or secondary source?",
+    "choices": [
+      "Only how many copies were printed",
+      "The research question and how the text is being used",
+      "Only whether the text has a hard cover",
+      "Only the language in which it was written"
+    ],
+    "correct": 1,
+    "explanation": "Source status depends on the investigation. A historian’s book can be a secondary source about an earlier event and a primary source about that historian’s own thinking.",
+    "interestingFact": "A source’s usefulness depends on its relationship to the question being asked, not just its age.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "The same document can play different roles in different investigations.",
+    "difficulty": 2,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/History",
+    "lesson": "What helps determine whether a text is a primary or secondary source?\n\nSource status depends on the investigation. A historian’s book can be a secondary source about an earlier event and a primary source about that historian’s own thinking.\n\nA source’s usefulness depends on its relationship to the question being asked, not just its age.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A source’s usefulness depends on its relationship to the question being asked, not just its age.",
+        "title": "History",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-mongol-unification",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "medieval-history",
+      "kings-empires",
+      "historical-personalities"
+    ],
+    "prompt": "Who united Mongol and Turkic tribes under one banner in 1206 AD?",
+    "choices": [
+      "Babur",
+      "Ranjit Singh",
+      "Timur",
+      "Genghis Khan"
+    ],
+    "correct": 3,
+    "explanation": "Genghis Khan united these tribes in 1206 AD. The resulting Mongol Empire expanded across large parts of Asia and into Europe.",
+    "interestingFact": "The Mongol Empire became the largest contiguous land empire in history.",
+    "yearDate": "1206 AD",
+    "relatedPerson": "Genghis Khan",
+    "relatedPlace": "Mongolia",
+    "hint": "Think of the founder associated with the rise of the Mongol Empire.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Who united Mongol and Turkic tribes under one banner in 1206 AD?\n\nGenghis Khan united these tribes in 1206 AD. The resulting Mongol Empire expanded across large parts of Asia and into Europe.\n\nThe Mongol Empire became the largest contiguous land empire in history.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Mongol Empire became the largest contiguous land empire in history.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-constantinople",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "medieval-history",
+      "kings-empires",
+      "historical-places",
+      "wars-battles"
+    ],
+    "prompt": "Which empire conquered Constantinople in 1453 AD?",
+    "choices": [
+      "The Ottoman Empire",
+      "The Mughal Empire",
+      "The Maratha Empire",
+      "The Qing Empire"
+    ],
+    "correct": 0,
+    "explanation": "The Ottoman conquest of Constantinople in 1453 AD ended the Byzantine Empire. The city’s capture was an important turning point in the region’s history.",
+    "interestingFact": "Historians often discuss Constantinople’s fall when describing the transition from medieval to early modern history.",
+    "yearDate": "1453 AD",
+    "relatedPerson": null,
+    "relatedPlace": "Constantinople",
+    "hint": "Look for the empire that became a major power in the eastern Mediterranean.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Which empire conquered Constantinople in 1453 AD?\n\nThe Ottoman conquest of Constantinople in 1453 AD ended the Byzantine Empire. The city’s capture was an important turning point in the region’s history.\n\nHistorians often discuss Constantinople’s fall when describing the transition from medieval to early modern history.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Historians often discuss Constantinople’s fall when describing the transition from medieval to early modern history.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-mali-trade",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "medieval-history",
+      "kings-empires"
+    ],
+    "prompt": "Which trade network did the Mali Empire dominate?",
+    "choices": [
+      "North Atlantic trade",
+      "Trans-Saharan trade",
+      "Trans-Pacific trade",
+      "Baltic Sea trade"
+    ],
+    "correct": 1,
+    "explanation": "The Mali Empire became a dominant power in the trade that crossed the Sahara. Its influence linked West African regions with routes across the desert.",
+    "interestingFact": "Gao was conquered by Mali and later became the centre of the Songhai Empire.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": "West Africa",
+    "hint": "Think of the great desert north of West Africa.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Which trade network did the Mali Empire dominate?\n\nThe Mali Empire became a dominant power in the trade that crossed the Sahara. Its influence linked West African regions with routes across the desert.\n\nGao was conquered by Mali and later became the centre of the Songhai Empire.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Gao was conquered by Mali and later became the centre of the Songhai Empire.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-renaissance",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "art-culture"
+    ],
+    "prompt": "In which country did the Renaissance begin?",
+    "choices": [
+      "Italy",
+      "Mexico",
+      "Australia",
+      "Japan"
+    ],
+    "correct": 0,
+    "explanation": "The Renaissance began in Italy and renewed interest in classical culture. It produced influential developments in art, literature and intellectual life.",
+    "interestingFact": "Leonardo da Vinci’s paintings and sculptures are among the achievements associated with the Renaissance.",
+    "yearDate": "Fourteenth century AD",
+    "relatedPerson": "Leonardo da Vinci",
+    "relatedPlace": "Italy",
+    "hint": "Think of the country containing Florence.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "In which country did the Renaissance begin?\n\nThe Renaissance began in Italy and renewed interest in classical culture. It produced influential developments in art, literature and intellectual life.\n\nLeonardo da Vinci’s paintings and sculptures are among the achievements associated with the Renaissance.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Leonardo da Vinci’s paintings and sculptures are among the achievements associated with the Renaissance.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-scientific-revolution",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events"
+    ],
+    "prompt": "Which approach was central to the Scientific Revolution?",
+    "choices": [
+      "Using artistic taste as the only scientific test",
+      "Direct observation and experiment",
+      "Avoiding the study of the natural world",
+      "Accepting all claims without testing them"
+    ],
+    "correct": 1,
+    "explanation": "The Scientific Revolution emphasized investigating nature through observation and experiment. These methods helped researchers test explanations against evidence.",
+    "interestingFact": "The success of new scientific approaches influenced Enlightenment discussions of political and social questions.",
+    "yearDate": null,
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think about how an explanation can be tested against the natural world.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Which approach was central to the Scientific Revolution?\n\nThe Scientific Revolution emphasized investigating nature through observation and experiment. These methods helped researchers test explanations against evidence.\n\nThe success of new scientific approaches influenced Enlightenment discussions of political and social questions.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The success of new scientific approaches influenced Enlightenment discussions of political and social questions.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-mughal-founder",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "kings-empires",
+      "historical-personalities"
+    ],
+    "prompt": "Who established the Mughal Empire in 1526 AD?",
+    "choices": [
+      "Babur",
+      "Genghis Khan",
+      "Ranjit Singh",
+      "Shivaji"
+    ],
+    "correct": 0,
+    "explanation": "Babur established the Mughal Empire in 1526 AD. The dynasty became a major power in the Indian subcontinent.",
+    "interestingFact": "Shivaji later founded the Maratha Empire in 1674 AD, creating another important power in the subcontinent.",
+    "yearDate": "1526 AD",
+    "relatedPerson": "Babur",
+    "relatedPlace": "Indian subcontinent",
+    "hint": "Distinguish the Mughal founder from the later Maratha and Sikh rulers.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Who established the Mughal Empire in 1526 AD?\n\nBabur established the Mughal Empire in 1526 AD. The dynasty became a major power in the Indian subcontinent.\n\nShivaji later founded the Maratha Empire in 1674 AD, creating another important power in the subcontinent.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Shivaji later founded the Maratha Empire in 1674 AD, creating another important power in the subcontinent.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-qing-dynasty",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "kings-empires"
+    ],
+    "prompt": "Which dynasty replaced the Ming in China in 1644 AD?",
+    "choices": [
+      "Song",
+      "Han",
+      "Tang",
+      "Qing"
+    ],
+    "correct": 3,
+    "explanation": "The Manchu Qing dynasty replaced the Ming in 1644 AD. Qing rule continued until 1912 AD.",
+    "interestingFact": "The Qing were the final imperial dynasty to rule China.",
+    "yearDate": "1644 AD",
+    "relatedPerson": null,
+    "relatedPlace": "China",
+    "hint": "Look for the dynasty associated with Manchu rule.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Which dynasty replaced the Ming in China in 1644 AD?\n\nThe Manchu Qing dynasty replaced the Ming in 1644 AD. Qing rule continued until 1912 AD.\n\nThe Qing were the final imperial dynasty to rule China.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The Qing were the final imperial dynasty to rule China.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-industrial-revolution",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events"
+    ],
+    "prompt": "Where did the Industrial Revolution begin?",
+    "choices": [
+      "Mexico",
+      "Great Britain",
+      "Brazil",
+      "Japan"
+    ],
+    "correct": 1,
+    "explanation": "The Industrial Revolution began in Great Britain. Mechanization, factories and mass production changed how goods were made and reshaped working life.",
+    "interestingFact": "Railroads and steamships later helped connect world regions more closely as industrialization spread.",
+    "yearDate": "Eighteenth century AD",
+    "relatedPerson": null,
+    "relatedPlace": "Great Britain",
+    "hint": "Think of the country associated with early steam-powered industrial production.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "Where did the Industrial Revolution begin?\n\nThe Industrial Revolution began in Great Britain. Mechanization, factories and mass production changed how goods were made and reshaped working life.\n\nRailroads and steamships later helped connect world regions more closely as industrialization spread.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Railroads and steamships later helped connect world regions more closely as industrialization spread.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-american-independence",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "important-events",
+      "wars-battles"
+    ],
+    "prompt": "In which year did Britain’s Thirteen Colonies declare independence as the United States?",
+    "choices": [
+      "1783 AD",
+      "1803 AD",
+      "1776 AD",
+      "1914 AD"
+    ],
+    "correct": 2,
+    "explanation": "The Thirteen Colonies declared independence in 1776 AD. The Treaty of Paris in 1783 AD later ended the American Revolutionary War and recognized their independence.",
+    "interestingFact": "A declaration of independence and the treaty concluding a war can occur in different years.",
+    "yearDate": "1776 AD",
+    "relatedPerson": null,
+    "relatedPlace": "United States",
+    "hint": "Separate the year of the declaration from the later peace treaty.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "In which year did Britain’s Thirteen Colonies declare independence as the United States?\n\nThe Thirteen Colonies declared independence in 1776 AD. The Treaty of Paris in 1783 AD later ended the American Revolutionary War and recognized their independence.\n\nA declaration of independence and the treaty concluding a war can occur in different years.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "A declaration of independence and the treaty concluding a war can occur in different years.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-wright-flyer",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "inventions-discoveries",
+      "important-events"
+    ],
+    "prompt": "In which year did the Wright Flyer make its first flight?",
+    "choices": [
+      "1803 AD",
+      "1903 AD",
+      "1969 AD",
+      "1914 AD"
+    ],
+    "correct": 1,
+    "explanation": "The Wright Flyer flew on 17 December 1903 AD. It marked an important milestone in the development of powered aircraft.",
+    "interestingFact": "Balloon flight had already been developed before powered aircraft appeared.",
+    "yearDate": "17 December 1903 AD",
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Think of the opening years of the twentieth century.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "In which year did the Wright Flyer make its first flight?\n\nThe Wright Flyer flew on 17 December 1903 AD. It marked an important milestone in the development of powered aircraft.\n\nBalloon flight had already been developed before powered aircraft appeared.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Balloon flight had already been developed before powered aircraft appeared.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-first-world-war",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "wars-battles",
+      "important-events"
+    ],
+    "prompt": "In which year did World War I begin?",
+    "choices": [
+      "1914 AD",
+      "1939 AD",
+      "1945 AD",
+      "1918 AD"
+    ],
+    "correct": 0,
+    "explanation": "World War I began in 1914 AD and lasted until 1918 AD. Industrial technology contributed to destruction on a vast scale.",
+    "interestingFact": "The war was followed by the collapse of the Austro-Hungarian, German, Ottoman and Russian empires.",
+    "yearDate": "1914 AD",
+    "relatedPerson": null,
+    "relatedPlace": null,
+    "hint": "Distinguish the start of the First World War from its end and the dates of the Second World War.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "In which year did World War I begin?\n\nWorld War I began in 1914 AD and lasted until 1918 AD. Industrial technology contributed to destruction on a vast scale.\n\nThe war was followed by the collapse of the Austro-Hungarian, German, Ottoman and Russian empires.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The war was followed by the collapse of the Austro-Hungarian, German, Ottoman and Russian empires.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-meiji-restoration",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "human-history",
+    "historyTopics": [
+      "important-events"
+    ],
+    "prompt": "In which country did the Meiji Restoration take place?",
+    "choices": [
+      "Brazil",
+      "China",
+      "Egypt",
+      "Japan"
+    ],
+    "correct": 3,
+    "explanation": "The Meiji Restoration took place in Japan. It was associated with political change and industrialization as Japan responded to pressure from foreign powers.",
+    "interestingFact": "Japan’s modernization was accompanied by the development of a colonial empire.",
+    "yearDate": "Nineteenth century AD",
+    "relatedPerson": null,
+    "relatedPlace": "Japan",
+    "hint": "Think of the East Asian country where the Edo period preceded the Meiji era.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://en.wikipedia.org/wiki/Human_history",
+    "lesson": "In which country did the Meiji Restoration take place?\n\nThe Meiji Restoration took place in Japan. It was associated with political change and industrialization as Japan responded to pressure from foreign powers.\n\nJapan’s modernization was accompanied by the development of a colonial empire.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "Japan’s modernization was accompanied by the development of a colonial empire.",
+        "title": "Human history",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_history",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceNote": "Adapted from article text supplied by the user. Wording shortened; dates expressed in AD."
+      }
+    ]
+  },
+  {
+    "id": "reading-pompeii",
+    "category": "world-history",
+    "region": "world",
+    "calendar": "AD",
+    "readingSource": "pompeii-example",
+    "historyTopics": [
+      "ancient-history",
+      "historical-places",
+      "important-events"
+    ],
+    "prompt": "Which city was buried by Mount Vesuvius in 79 AD?",
+    "choices": [
+      "Pompeii",
+      "Rome",
+      "Sparta",
+      "Athens"
+    ],
+    "correct": 0,
+    "explanation": "Pompeii was buried under volcanic ash and pumice after Mount Vesuvius erupted in 79 AD.",
+    "interestingFact": "The eruption preserved buildings, artwork and everyday objects, giving historians a detailed view of Roman life.",
+    "yearDate": "79 AD",
+    "relatedPerson": null,
+    "relatedPlace": "Pompeii",
+    "hint": "Think of the Roman city whose excavated streets and buildings preserve evidence of everyday life.",
+    "difficulty": 1,
+    "xpReward": 10,
+    "kind": "history",
+    "source": "https://whc.unesco.org/en/list/829/",
+    "lesson": "Which city was buried by Mount Vesuvius in 79 AD?\n\nPompeii was buried under volcanic ash and pumice after Mount Vesuvius erupted in 79 AD.\n\nThe eruption preserved buildings, artwork and everyday objects, giving historians a detailed view of Roman life.",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "revealImageAfterAnswer": true,
+    "facts": [
+      {
+        "text": "The eruption preserved buildings, artwork and everyday objects, giving historians a detailed view of Roman life.",
+        "title": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/829/",
+        "attribution": "User-provided example; checked against UNESCO",
+        "sourceNote": "Original quiz wording. Source checked 25 September 2026."
+      }
+    ]
+  }
+]

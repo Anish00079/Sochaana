@@ -1,0 +1,5 @@
+# Only declare the setting this setup needs. Existing Google/email providers,
+# redirect URLs and all other remote configuration remain outside this file.
+project_id = "zenlhiukpvgvxfqcakok"
+[auth]
+enable_anonymous_sign_ins = true

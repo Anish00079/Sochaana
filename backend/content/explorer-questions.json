@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "np-explore-wild-sal",
+    "category": "explore-wild",
+    "prompt": "Which tree forms important forests in Chitwan National Park?",
+    "choices": [
+      "Sal",
+      "Cork oak",
+      "Olive",
+      "Date palm"
+    ],
+    "correct": 0,
+    "explanation": "Sal.",
+    "source": "https://whc.unesco.org/en/list/284/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Sal forests are a defining habitat in Chitwan, alongside riverside woodland and grassland.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Sal forests are a defining habitat in Chitwan, alongside riverside woodland and grassland.",
+        "title": "Chitwan National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/284/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-terai",
+    "category": "explore-wild",
+    "prompt": "Which landscape region does Chitwan National Park help protect?",
+    "choices": [
+      "Tibetan plateau",
+      "Arctic tundra",
+      "Coastal delta",
+      "Terai lowlands"
+    ],
+    "correct": 3,
+    "explanation": "Terai lowlands.",
+    "source": "https://whc.unesco.org/en/list/284/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Chitwan protects lowland ecosystems below the Himalayan foothills, a different environment from Nepal's high mountain parks.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Chitwan protects lowland ecosystems below the Himalayan foothills, a different environment from Nepal's high mountain parks.",
+        "title": "Chitwan National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/284/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-horn",
+    "category": "explore-wild",
+    "prompt": "Which rhinoceros is associated with Chitwan's floodplain habitats?",
+    "choices": [
+      "White rhinoceros",
+      "Greater one-horned rhinoceros",
+      "Sumatran rhinoceros",
+      "Black rhinoceros"
+    ],
+    "correct": 1,
+    "explanation": "Greater one-horned rhinoceros.",
+    "source": "https://whc.unesco.org/en/list/284/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Chitwan's riverine forests and floodplains provide habitat for the greater one-horned rhinoceros.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Chitwan's riverine forests and floodplains provide habitat for the greater one-horned rhinoceros.",
+        "title": "Chitwan National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/284/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-grasslands",
+    "category": "explore-wild",
+    "prompt": "Which habitat occurs beside Chitwan's rivers?",
+    "choices": [
+      "Coral reefs",
+      "Mangrove coastlines",
+      "Polar ice shelves",
+      "Grasslands"
+    ],
+    "correct": 3,
+    "explanation": "Grasslands.",
+    "source": "https://whc.unesco.org/en/list/284/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Chitwan combines grasslands and riverine forests; conserving this variety supports different kinds of wildlife.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Chitwan combines grasslands and riverine forests; conserving this variety supports different kinds of wildlife.",
+        "title": "Chitwan National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/284/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-snow-leopard",
+    "category": "explore-wild",
+    "prompt": "Which wild cat is recorded in Sagarmatha National Park?",
+    "choices": [
+      "Snow leopard",
+      "Ocelot",
+      "Jaguar",
+      "Cheetah"
+    ],
+    "correct": 0,
+    "explanation": "Snow leopard.",
+    "source": "https://whc.unesco.org/en/list/120/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Sagarmatha protects rare mountain wildlife, including snow leopards, within its high valleys and peaks.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Sagarmatha protects rare mountain wildlife, including snow leopards, within its high valleys and peaks.",
+        "title": "Sagarmatha National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/120/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-glacier",
+    "category": "explore-wild",
+    "prompt": "How do Sagarmatha's glaciers benefit people downstream?",
+    "choices": [
+      "They store and supply freshwater",
+      "They create ocean tides",
+      "They turn rivers salty",
+      "They stop all rainfall"
+    ],
+    "correct": 0,
+    "explanation": "They store and supply freshwater.",
+    "source": "https://whc.unesco.org/en/list/120/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Glaciers in Sagarmatha are freshwater stores that link high mountain landscapes with communities farther downstream.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Glaciers in Sagarmatha are freshwater stores that link high mountain landscapes with communities farther downstream.",
+        "title": "Sagarmatha National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/120/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-culture",
+    "category": "explore-wild",
+    "prompt": "Which community's culture is closely linked with Sagarmatha's conservation?",
+    "choices": [
+      "Sherpa",
+      "Maori",
+      "Inuit",
+      "Sami"
+    ],
+    "correct": 0,
+    "explanation": "Sherpa.",
+    "source": "https://whc.unesco.org/en/list/120/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "UNESCO recognizes the connection between Sherpa cultural practices and conservation in Sagarmatha National Park.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "UNESCO recognizes the connection between Sherpa cultural practices and conservation in Sagarmatha National Park.",
+        "title": "Sagarmatha National Park",
+        "publisher": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/120/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-buffalo",
+    "category": "explore-wild",
+    "prompt": "Which animal is a notable conservation focus at Koshi Tappu?",
+    "choices": [
+      "Wild water buffalo",
+      "Mountain gorilla",
+      "Giant panda",
+      "Polar bear"
+    ],
+    "correct": 0,
+    "explanation": "Wild water buffalo.",
+    "source": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Koshi Tappu shelters wild buffalo in a landscape of grassland, scrub and riverside forest.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Koshi Tappu shelters wild buffalo in a landscape of grassland, scrub and riverside forest.",
+        "title": "Koshi Tappu Wildlife Reserve",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-dolphins",
+    "category": "explore-wild",
+    "prompt": "Which river is associated with Gangetic dolphins near Koshi Tappu?",
+    "choices": [
+      "Danube",
+      "Koshi",
+      "Thames",
+      "Nile"
+    ],
+    "correct": 1,
+    "explanation": "Koshi.",
+    "source": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Nepal Tourism Board records Gangetic dolphins in the Koshi River, alongside the reserve's land wildlife.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Nepal Tourism Board records Gangetic dolphins in the Koshi River, alongside the reserve's land wildlife.",
+        "title": "Koshi Tappu Wildlife Reserve",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-wild-migration",
+    "category": "explore-wild",
+    "prompt": "Some winter birds at Koshi Tappu migrate from which region?",
+    "choices": [
+      "Antarctica",
+      "New Zealand",
+      "Patagonia",
+      "Siberia"
+    ],
+    "correct": 3,
+    "explanation": "Siberia.",
+    "source": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Seasonal visitors connect Koshi Tappu with distant places; some winter birds arrive from Siberia.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Seasonal visitors connect Koshi Tappu with distant places; some winter birds arrive from Siberia.",
+        "title": "Koshi Tappu Wildlife Reserve",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/koshi-tappu-wildlife-reserve",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-outlet",
+    "category": "explore-waters",
+    "prompt": "Which stream carries water out of Rara Lake?",
+    "choices": [
+      "Nijar Khola",
+      "Manohara",
+      "Tukucha",
+      "Bishnumati"
+    ],
+    "correct": 0,
+    "explanation": "Nijar Khola.",
+    "source": "https://ntb.gov.np/rara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Rara's water drains through Nijar Khola toward the Mugu Karnali river system in northwestern Nepal.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Rara's water drains through Nijar Khola toward the Mugu Karnali river system in northwestern Nepal.",
+        "title": "Rara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-fish",
+    "category": "explore-waters",
+    "prompt": "Which fish group is recorded in Rara Lake?",
+    "choices": [
+      "Seahorses",
+      "Bluefin tuna",
+      "Clownfish",
+      "Snow trout"
+    ],
+    "correct": 3,
+    "explanation": "Snow trout.",
+    "source": "https://ntb.gov.np/rara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Snow trout live in Rara's fresh water; the lake also supports a wider mountain ecosystem.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Snow trout live in Rara's fresh water; the lake also supports a wider mountain ecosystem.",
+        "title": "Rara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-viewpoint",
+    "category": "explore-waters",
+    "prompt": "Which hill offers a viewpoint above Rara Lake?",
+    "choices": [
+      "Chandragiri",
+      "Pulchowki",
+      "Shivapuri",
+      "Chuchemara"
+    ],
+    "correct": 3,
+    "explanation": "Chuchemara.",
+    "source": "https://ntb.gov.np/rara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Chuchemara Hill overlooks Rara, bringing the lake, forested slopes and distant snowy peaks into view.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Chuchemara Hill overlooks Rara, bringing the lake, forested slopes and distant snowy peaks into view.",
+        "title": "Rara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/rara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-trio",
+    "category": "explore-waters",
+    "prompt": "Which group contains three lakes associated with Pokhara?",
+    "choices": [
+      "Tilicho, Rupa and Rara",
+      "Phewa, Begnas and Rupa",
+      "Rara, Gokyo and Tilicho",
+      "Phoksundo, Rara and Gosaikunda"
+    ],
+    "correct": 1,
+    "explanation": "Phewa, Begnas and Rupa.",
+    "source": "https://ntb.gov.np/pokhara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Phewa, Begnas and Rupa are three prominent lakes in the Pokhara Valley's wider lake cluster.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Phewa, Begnas and Rupa are three prominent lakes in the Pokhara Valley's wider lake cluster.",
+        "title": "Pokhara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/pokhara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-reflection",
+    "category": "explore-waters",
+    "prompt": "Which mountain is famous for its fishtail profile above Pokhara?",
+    "choices": [
+      "Machhapuchhre",
+      "Makalu",
+      "Manaslu",
+      "Dhaulagiri"
+    ],
+    "correct": 0,
+    "explanation": "Machhapuchhre.",
+    "source": "https://ntb.gov.np/pokhara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Machhapuchhre's distinctive outline can appear reflected in Phewa Lake when conditions are calm and clear.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Machhapuchhre's distinctive outline can appear reflected in Phewa Lake when conditions are calm and clear.",
+        "title": "Pokhara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/pokhara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-gateway",
+    "category": "explore-waters",
+    "prompt": "Pokhara is a gateway for trekking in which mountain region?",
+    "choices": [
+      "Api-Saipal",
+      "Kanchenjunga",
+      "Makalu-Barun",
+      "Annapurna"
+    ],
+    "correct": 3,
+    "explanation": "Annapurna.",
+    "source": "https://ntb.gov.np/pokhara",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Pokhara links a lakeside landscape with access to the Annapurna region and its trekking routes.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Pokhara links a lakeside landscape with access to the Annapurna region and its trekking routes.",
+        "title": "Pokhara",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/pokhara",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-island",
+    "category": "explore-waters",
+    "prompt": "What occupies a small island in Phewa Lake?",
+    "choices": [
+      "Changu Narayan Temple",
+      "Nyatapola Temple",
+      "Taal Barahi Temple",
+      "Janaki Mandir"
+    ],
+    "correct": 2,
+    "explanation": "Taal Barahi Temple.",
+    "source": "https://ntb.gov.np/taal-barahi--kaski",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Taal Barahi stands on an island within Phewa Lake, rather than on the surrounding lakeshore.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Taal Barahi stands on an island within Phewa Lake, rather than on the surrounding lakeshore.",
+        "title": "Taal Barahi, Kaski",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/taal-barahi--kaski",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-district",
+    "category": "explore-waters",
+    "prompt": "In which district is Phoksundo Lake located?",
+    "choices": [
+      "Dolpa",
+      "Ilam",
+      "Bhaktapur",
+      "Kaski"
+    ],
+    "correct": 0,
+    "explanation": "Dolpa.",
+    "source": "https://film.gov.np/destination/52",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Phoksundo Lake lies in Dolpa, in the Lower Dolpa area of Nepal's mountain landscape.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Phoksundo Lake lies in Dolpa, in the Lower Dolpa area of Nepal's mountain landscape.",
+        "title": "Phoksundo Lake",
+        "publisher": "Film Development Board, Nepal",
+        "url": "https://film.gov.np/destination/52",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-shape",
+    "category": "explore-waters",
+    "prompt": "Which letter resembles the shape of Phoksundo Lake?",
+    "choices": [
+      "Y",
+      "O",
+      "S",
+      "Z"
+    ],
+    "correct": 0,
+    "explanation": "Y.",
+    "source": "https://film.gov.np/destination/52",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Nepal's Film Development Board describes Phoksundo as a Y-shaped lake set within a protected mountain landscape.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Nepal's Film Development Board describes Phoksundo as a Y-shaped lake set within a protected mountain landscape.",
+        "title": "Phoksundo Lake",
+        "publisher": "Film Development Board, Nepal",
+        "url": "https://film.gov.np/destination/52",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-waters-park",
+    "category": "explore-waters",
+    "prompt": "Which national park contains Phoksundo Lake?",
+    "choices": [
+      "Chitwan",
+      "Shivapuri Nagarjun",
+      "Shey Phoksundo",
+      "Banke"
+    ],
+    "correct": 2,
+    "explanation": "Shey Phoksundo.",
+    "source": "https://film.gov.np/destination/52",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Phoksundo Lake lies inside Shey Phoksundo National Park, connecting the lake with its surrounding protected terrain.",
+    "kind": "geography",
+    "facts": [
+      {
+        "text": "Phoksundo Lake lies inside Shey Phoksundo National Park, connecting the lake with its surrounding protected terrain.",
+        "title": "Phoksundo Lake",
+        "publisher": "Film Development Board, Nepal",
+        "url": "https://film.gov.np/destination/52",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-flour",
+    "category": "explore-table",
+    "prompt": "Which flour forms the outer covering of a traditional yomari?",
+    "choices": [
+      "Chickpea flour",
+      "Millet flour",
+      "Buckwheat flour",
+      "Rice flour"
+    ],
+    "correct": 3,
+    "explanation": "Rice flour.",
+    "source": "https://ntb.gov.np/yomari-punhi",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Yomari uses rice flour from the harvest, linking a festive sweet with the agricultural season.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Yomari uses rice flour from the harvest, linking a festive sweet with the agricultural season.",
+        "title": "Yomari Punhi",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/yomari-punhi",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-cooking",
+    "category": "explore-table",
+    "prompt": "How is a traditional yomari cooked?",
+    "choices": [
+      "Grilled",
+      "Sun-dried",
+      "Roasted over charcoal",
+      "Steamed"
+    ],
+    "correct": 3,
+    "explanation": "Steamed.",
+    "source": "https://ntb.gov.np/yomari-punhi",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Steaming cooks the rice-flour covering of yomari while enclosing its sweet filling inside.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Steaming cooks the rice-flour covering of yomari while enclosing its sweet filling inside.",
+        "title": "Yomari Punhi",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/yomari-punhi",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-filling",
+    "category": "explore-table",
+    "prompt": "Which sweet ingredient can fill a yomari?",
+    "choices": [
+      "Gundruk",
+      "Timur",
+      "Mustard paste",
+      "Chaku"
+    ],
+    "correct": 3,
+    "explanation": "Chaku.",
+    "source": "https://ntb.gov.np/yomari-punhi",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Chaku is a molasses filling used in yomari; khuwa is another filling described by Nepal Tourism Board.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Chaku is a molasses filling used in yomari; khuwa is another filling described by Nepal Tourism Board.",
+        "title": "Yomari Punhi",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/yomari-punhi",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-harvest",
+    "category": "explore-table",
+    "prompt": "Yomari Punhi is associated especially with the harvest of which crop?",
+    "choices": [
+      "Coffee",
+      "Tea",
+      "Rice",
+      "Cotton"
+    ],
+    "correct": 2,
+    "explanation": "Rice.",
+    "source": "https://ntb.gov.np/yomari-punhi",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Yomari Punhi brings Newar food traditions together with gratitude and prayers connected to the rice harvest.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Yomari Punhi brings Newar food traditions together with gratitude and prayers connected to the rice harvest.",
+        "title": "Yomari Punhi",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/yomari-punhi",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-sesame",
+    "category": "explore-table",
+    "prompt": "What is the main seed ingredient of til ko laddu?",
+    "choices": [
+      "Mustard",
+      "Cumin",
+      "Sesame",
+      "Coriander"
+    ],
+    "correct": 2,
+    "explanation": "Sesame.",
+    "source": "https://ntb.gov.np/en/maghe-sankranti",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Sesame sweets are among the foods shared during Maghe Sankranti, alongside chaku and seasonal roots.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Sesame sweets are among the foods shared during Maghe Sankranti, alongside chaku and seasonal roots.",
+        "title": "Maghe Sankranti",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/en/maghe-sankranti",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-month",
+    "category": "explore-table",
+    "prompt": "Maghe Sankranti falls on the first day of which Nepali month?",
+    "choices": [
+      "Shrawan",
+      "Ashwin",
+      "Baisakh",
+      "Magh"
+    ],
+    "correct": 3,
+    "explanation": "Magh.",
+    "source": "https://ntb.gov.np/en/maghe-sankranti",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Maghe Sankranti begins Magh in the Bikram Sambat calendar and is celebrated around mid-January.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Maghe Sankranti begins Magh in the Bikram Sambat calendar and is celebrated around mid-January.",
+        "title": "Maghe Sankranti",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/en/maghe-sankranti",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-tharu",
+    "category": "explore-table",
+    "prompt": "Which name is associated with this festival among Tharu communities?",
+    "choices": [
+      "Bisket Jatra",
+      "Yomari Punhi",
+      "Indra Jatra",
+      "Maghi"
+    ],
+    "correct": 3,
+    "explanation": "Maghi.",
+    "source": "https://ntb.gov.np/en/maghe-sankranti",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Tharu communities celebrate Maghi; related seasonal celebrations have different names and customs across Nepal.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Tharu communities celebrate Maghi; related seasonal celebrations have different names and customs across Nepal.",
+        "title": "Maghe Sankranti",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/en/maghe-sankranti",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-dogs",
+    "category": "explore-table",
+    "prompt": "Which animals are honoured during Kukur Tihar?",
+    "choices": [
+      "Sheep",
+      "Horses",
+      "Dogs",
+      "Ducks"
+    ],
+    "correct": 2,
+    "explanation": "Dogs.",
+    "source": "https://ntb.gov.np/tihar",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Kukur Tihar honours dogs as part of the wider Tihar cycle of household and community observances.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Kukur Tihar honours dogs as part of the wider Tihar cycle of household and community observances.",
+        "title": "Tihar",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/tihar",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-siblings",
+    "category": "explore-table",
+    "prompt": "Which Tihar observance celebrates the bond between brothers and sisters?",
+    "choices": [
+      "Janai Purnima",
+      "Ghode Jatra",
+      "Bhai Tika",
+      "Rato Machhindranath Jatra"
+    ],
+    "correct": 2,
+    "explanation": "Bhai Tika.",
+    "source": "https://ntb.gov.np/tihar",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "During Bhai Tika, sisters traditionally offer tika and blessings to brothers as part of Tihar celebrations.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "During Bhai Tika, sisters traditionally offer tika and blessings to brothers as part of Tihar celebrations.",
+        "title": "Tihar",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/tihar",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-table-lights",
+    "category": "explore-table",
+    "prompt": "Tihar is commonly described as a festival of what?",
+    "choices": [
+      "Lights",
+      "Kites alone",
+      "Boats",
+      "Snow sculptures"
+    ],
+    "correct": 0,
+    "explanation": "Lights.",
+    "source": "https://ntb.gov.np/tihar",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Lamps and colourful celebrations are characteristic of Tihar, which includes several distinct observances.",
+    "kind": "tradition",
+    "facts": [
+      {
+        "text": "Lamps and colourful celebrations are characteristic of Tihar, which includes several distinct observances.",
+        "title": "Tihar",
+        "publisher": "Nepal Tourism Board",
+        "url": "https://ntb.gov.np/tihar",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-vapour",
+    "category": "explore-science",
+    "prompt": "What is liquid water changing into water vapour called?",
+    "choices": [
+      "Deposition",
+      "Evaporation",
+      "Condensation",
+      "Freezing"
+    ],
+    "correct": 1,
+    "explanation": "Evaporation.",
+    "source": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Evaporation moves liquid water into the air as vapour, including from lakes and wet ground.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Evaporation moves liquid water into the air as vapour, including from lakes and wet ground.",
+        "title": "Evaporation and the Water Cycle",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-energy",
+    "category": "explore-science",
+    "prompt": "What supplies much of the energy driving evaporation in the water cycle?",
+    "choices": [
+      "Moonlight",
+      "Ocean salt",
+      "The Sun",
+      "Earth's magnetic field"
+    ],
+    "correct": 2,
+    "explanation": "The Sun.",
+    "source": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Solar energy helps water evaporate, connecting surface water with moisture circulating through the atmosphere.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Solar energy helps water evaporate, connecting surface water with moisture circulating through the atmosphere.",
+        "title": "Evaporation and the Water Cycle",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-droplets",
+    "category": "explore-science",
+    "prompt": "Water vapour becoming liquid droplets is called what?",
+    "choices": [
+      "Erosion",
+      "Condensation",
+      "Sublimation",
+      "Melting"
+    ],
+    "correct": 1,
+    "explanation": "Condensation.",
+    "source": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Condensation changes water from gas to liquid and helps form droplets in clouds and fog.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Condensation changes water from gas to liquid and helps form droplets in clouds and fog.",
+        "title": "Condensation and the Water Cycle",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-glass",
+    "category": "explore-science",
+    "prompt": "Why can droplets appear outside a cold drinking glass?",
+    "choices": [
+      "Water passes through the glass",
+      "The drink becomes a solid",
+      "Water vapour in air condenses",
+      "Glass produces new water"
+    ],
+    "correct": 2,
+    "explanation": "Water vapour in air condenses.",
+    "source": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Moist air touching a cool surface can form liquid droplets, an everyday example of condensation.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Moist air touching a cool surface can form liquid droplets, an everyday example of condensation.",
+        "title": "Condensation and the Water Cycle",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-tilt",
+    "category": "explore-science",
+    "prompt": "What is the main cause of Earth's seasons?",
+    "choices": [
+      "Earth changing size",
+      "A changing number of stars",
+      "Earth's tilted axis",
+      "The Moon blocking sunlight"
+    ],
+    "correct": 2,
+    "explanation": "Earth's tilted axis.",
+    "source": "https://spaceplace.nasa.gov/seasons/en/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Earth's tilted axis changes how sunlight reaches each hemisphere during the yearly journey around the Sun.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Earth's tilted axis changes how sunlight reaches each hemisphere during the yearly journey around the Sun.",
+        "title": "What Causes the Seasons?",
+        "publisher": "NASA",
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-opposite",
+    "category": "explore-science",
+    "prompt": "When the Northern Hemisphere has summer, which season does the Southern Hemisphere have?",
+    "choices": [
+      "Autumn",
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "correct": 3,
+    "explanation": "Winter.",
+    "source": "https://spaceplace.nasa.gov/seasons/en/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "The hemispheres have opposite seasons because one tilts toward the Sun while the other tilts away.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "The hemispheres have opposite seasons because one tilts toward the Sun while the other tilts away.",
+        "title": "What Causes the Seasons?",
+        "publisher": "NASA",
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-rotation",
+    "category": "explore-science",
+    "prompt": "What movement of Earth produces the regular cycle of day and night?",
+    "choices": [
+      "A yearly orbit alone",
+      "Movement of tectonic plates",
+      "Expansion of the atmosphere",
+      "Rotation on its axis"
+    ],
+    "correct": 3,
+    "explanation": "Rotation on its axis.",
+    "source": "https://spaceplace.nasa.gov/seasons/en/",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "As Earth rotates, different places turn toward sunlight and then away, producing day and night.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "As Earth rotates, different places turn toward sunlight and then away, producing day and night.",
+        "title": "What Causes the Seasons?",
+        "publisher": "NASA",
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-collision",
+    "category": "explore-science",
+    "prompt": "Which two continental plates collide in the Himalayan region?",
+    "choices": [
+      "India and Eurasia",
+      "Pacific and Nazca",
+      "Arabia and South America",
+      "Africa and Antarctica"
+    ],
+    "correct": 0,
+    "explanation": "India and Eurasia.",
+    "source": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Collision between the India and Eurasia plates is the dominant tectonic process in the Himalayan region.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Collision between the India and Eurasia plates is the dominant tectonic process in the Himalayan region.",
+        "title": "Seismicity of the Earth 1900?2010: Himalaya and vicinity",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-motion",
+    "category": "explore-science",
+    "prompt": "At the Himalayan collision zone, the India and Eurasia plates mainly do what?",
+    "choices": [
+      "Stop permanently",
+      "Converge",
+      "Separate",
+      "Melt into the atmosphere"
+    ],
+    "correct": 1,
+    "explanation": "Converge.",
+    "source": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "Convergence means moving toward one another, the broad plate motion associated with the Himalayan collision.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "Convergence means moving toward one another, the broad plate motion associated with the Himalayan collision.",
+        "title": "Seismicity of the Earth 1900?2010: Himalaya and vicinity",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  },
+  {
+    "id": "np-explore-science-earthquakes",
+    "category": "explore-science",
+    "prompt": "Himalayan earthquakes are primarily linked to which process?",
+    "choices": [
+      "The Moon changing shape",
+      "Continental plate collision",
+      "Daily tides alone",
+      "Seasonal leaf fall"
+    ],
+    "correct": 1,
+    "explanation": "Continental plate collision.",
+    "source": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+    "image": null,
+    "alt": null,
+    "credit": null,
+    "lesson": "USGS links much Himalayan seismic activity to the ongoing collision of the India and Eurasia continental plates.",
+    "kind": "science",
+    "facts": [
+      {
+        "text": "USGS links much Himalayan seismic activity to the ongoing collision of the India and Eurasia continental plates.",
+        "title": "Seismicity of the Earth 1900?2010: Himalaya and vicinity",
+        "publisher": "USGS",
+        "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2010-himalaya-and-vicinity",
+        "attribution": "SochaaNaa! editorial notes",
+        "sourceNote": "Original short learning note checked against the linked reference on 21 September 2026. Traditions vary by community."
+      }
+    ]
+  }
+]

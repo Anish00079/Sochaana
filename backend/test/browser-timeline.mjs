@@ -1,0 +1,48 @@
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {reveal} from './browser-helpers.mjs';
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];
+page.on('pageerror',e=>errors.push(e.message));
+try{
+  await page.goto('http://127.0.0.1:5173');
+  const semantics=page.locator('flt-semantics-placeholder');
+  await semantics.waitFor({state:'attached',timeout:60000});await semantics.evaluate(e=>e.click());
+  await page.getByRole('tab',{name:/Learn/}).click();
+  await reveal(page,page.getByRole('button',{name:/^From beginnings to today/}));
+  await page.getByRole('checkbox',{name:'Timeline',exact:true}).waitFor();
+  await reveal(page,page.getByText('Around 1300 BCE',{exact:true}),false);
+  await page.mouse.move(1200,500);await page.mouse.wheel(0,400);await page.waitForTimeout(400);
+  await page.screenshot({path:'dist/sochaanaa-timeline-preview.png'});
+  const first=page.getByText('Around 1300 BCE',{exact:true});
+  const before=(await first.boundingBox()).x;
+  await reveal(page,page.getByRole('button',{name:'Next dates',exact:true}));
+  await page.waitForTimeout(400);
+  assert.ok((await first.boundingBox()).x<before,'Arrow moves the dated timeline');
+  await reveal(page,page.getByRole('button',{name:'Previous dates',exact:true}));
+  await page.waitForTimeout(400);
+  await reveal(page,page.getByRole('button',{name:'Read lesson',exact:true}).first());
+  await page.getByRole('button',{name:'Save lesson',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Back',exact:true}).click();
+  await page.setViewportSize({width:320,height:740});
+  await reveal(page,page.getByRole('button',{name:'Next dates',exact:true}),false);
+  await page.screenshot({path:'tmp/screenshots/timeline-320.png'});
+  await page.getByRole('button',{name:'नेपाली',exact:true}).click();
+  assert.ok((await page.locator('flutter-view').ariaSnapshot()).includes('मितिसँगै नेपालको इतिहास'));
+  await page.screenshot({path:'tmp/screenshots/timeline-nepali-320.png'});
+  await page.getByRole('button',{name:'English',exact:true}).click();
+  await page.setViewportSize({width:1440,height:1100});
+  await reveal(page,page.getByRole('button',{name:/All periods/}));
+  const recent=JSON.parse(readFileSync('backend/content/learning-library.json','utf8')).chronicle.periods.at(-1);
+  await page.getByRole('menuitem',{name:recent.title,exact:true}).click();
+  await page.waitForTimeout(300);
+  assert.equal(await page.getByRole('button',{name:'Read lesson',exact:true}).count(),9);
+  assert.equal(await page.getByText('Around 1300 BCE',{exact:true}).count(),0);
+  assert.ok((await page.locator('flutter-view').ariaSnapshot()).includes('24 November 2026'));
+  assert.ok((await page.locator('flutter-view').ariaSnapshot()).includes('Scheduled'));
+  await page.screenshot({path:'tmp/screenshots/timeline-recent.png'});
+  assert.deepEqual(errors,[]);
+  console.log('Timeline browser passed: alternating dated milestones, horizontal arrows, lesson navigation, period filter, scheduled future label, 320px English and Nepali.');
+}catch(e){console.log(await page.locator('flutter-view').ariaSnapshot());await page.screenshot({path:'tmp/screenshots/timeline-failure.png'});throw e;}
+finally{await browser.close();}

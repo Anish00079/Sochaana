@@ -1,0 +1,315 @@
+[
+  {
+    "id": "shiva",
+    "group": "gods",
+    "name": "Shiva · Pashupatinath",
+    "subtitle": "The lord of living beings",
+    "tradition": "Hindu traditions",
+    "place": "Pashupatinath, Kathmandu",
+    "image": "/media/photos/pashupati.jpg",
+    "story": "At Pashupatinath, Shiva is worshipped as Pashupati, the lord of living beings. One local sacred account tells of Shiva taking the form of a deer in the forest beside the Bagmati. The temple and its surrounding shrines remain an important setting for worship. The deer story belongs to religious tradition; it is not an archaeological account of the temple’s construction.",
+    "connection": "Maha Shivaratri brings devotees to Pashupatinath. The photograph shows the sacred site associated with Shiva, rather than a portrait of the deity.",
+    "fact": {
+      "text": "At Pashupatinath, Shiva is worshipped as Pashupati, the lord of living beings. One local sacred account tells of Shiva taking the form of a deer in the forest beside the Bagmati. The temple and its surrounding shrines remain an important setting for worship. The deer story belongs to religious tradition; it is not an archaeological account of the temple’s construction.",
+      "title": "Shiva · Pashupatinath",
+      "url": "https://ntb.gov.np/pashupatinath",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "vishnu",
+    "group": "gods",
+    "name": "Vishnu · Budhanilkantha",
+    "subtitle": "Narayan resting on serpents",
+    "tradition": "Hindu traditions",
+    "place": "Budhanilkantha, Kathmandu",
+    "image": "/media/photos/myth-vishnu.jpg",
+    "story": "The reclining stone figure at Budhanilkantha represents Vishnu, also known as Narayan. He rests on a bed of serpents in a pool. Local folklore tells of a farmer whose plough struck the buried image and revealed it. This discovery story is a traditional explanation of the shrine, separate from the historical study of its sculpture.",
+    "connection": "The sleeping Vishnu image connects this Kathmandu shrine with the wider Hindu sacred imagination. Devotees gather for the Ekadashi observances associated with Vishnu’s rest and awakening.",
+    "fact": {
+      "text": "The reclining stone figure at Budhanilkantha represents Vishnu, also known as Narayan. He rests on a bed of serpents in a pool. Local folklore tells of a farmer whose plough struck the buried image and revealed it. This discovery story is a traditional explanation of the shrine, separate from the historical study of its sculpture.",
+      "title": "Vishnu · Budhanilkantha",
+      "url": "https://ntb.gov.np/budhanilkantha",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "ganesh",
+    "group": "gods",
+    "name": "Ganesh · Ashok Binayak",
+    "subtitle": "The elephant-headed deity",
+    "tradition": "Hindu and Newar traditions",
+    "place": "Maru, Kathmandu",
+    "image": "/media/photos/myth-ganesh.jpg",
+    "story": "Ganesh is widely recognized by his elephant head. In Nepal, the name Binayak appears in several shrines dedicated to him. Ashok Binayak stands in Kathmandu’s old city near Hanuman Dhoka. This small shrine is part of a living network of neighborhood worship, showing that sacred importance is not measured by the size of a temple.",
+    "connection": "Ashok Binayak is one of the Kathmandu Valley’s well-known Ganesh shrines. The photograph identifies this particular place of worship.",
+    "fact": {
+      "text": "Ganesh is widely recognized by his elephant head. In Nepal, the name Binayak appears in several shrines dedicated to him. Ashok Binayak stands in Kathmandu’s old city near Hanuman Dhoka. This small shrine is part of a living network of neighborhood worship, showing that sacred importance is not measured by the size of a temple.",
+      "title": "Ashok Binayak Temple",
+      "url": "https://en.wikipedia.org/wiki/Ashok_Binayak_Temple",
+      "publisher": "Wikipedia",
+      "attribution": "Adapted from Wikipedia contributors",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community.",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1367019915",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "bhairav",
+    "group": "gods",
+    "name": "Bhairav · The fierce guardian",
+    "subtitle": "A powerful form of Shiva",
+    "tradition": "Hindu and Newar traditions",
+    "place": "Kathmandu Durbar Square",
+    "image": "/media/photos/myth-bhairav.jpg",
+    "story": "Bhairav is a fierce manifestation of Shiva. The large Kaal Bhairav image in Kathmandu Durbar Square is one of the city’s striking sacred sculptures. Its fearsome appearance expresses divine power. Accounts of the shrine associate it with truth and oaths, illustrating how religious belief could be woven into public life and ideas of justice.",
+    "connection": "Kaal Bhairav, Akash Bhairav and Swet Bhairav have distinct shrines and observances. A photograph of one should not be labelled as another.",
+    "fact": {
+      "text": "Bhairav is a fierce manifestation of Shiva. The large Kaal Bhairav image in Kathmandu Durbar Square is one of the city’s striking sacred sculptures. Its fearsome appearance expresses divine power. Accounts of the shrine associate it with truth and oaths, illustrating how religious belief could be woven into public life and ideas of justice.",
+      "title": "Kaal Bhairav, Kathmandu",
+      "url": "https://en.wikipedia.org/wiki/Kaal_Bhairav,_Kathmandu",
+      "publisher": "Wikipedia",
+      "attribution": "Adapted from Wikipedia contributors",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community.",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1367098282",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "durga",
+    "group": "goddesses",
+    "name": "Durga · Strength & protection",
+    "subtitle": "The goddess at the heart of Dashain",
+    "tradition": "Hindu traditions",
+    "place": "Dashain celebrations across Nepal",
+    "image": "/media/photos/myth-durga.jpg",
+    "story": "Dashain honors Durga as a powerful mother goddess. In the sacred account, the gods contribute their energy and weapons to her. Her strength gives the festival a language of protection, courage and the overcoming of destructive forces. Families celebrate with blessings and visits, while the details of observance differ among communities.",
+    "connection": "Tika and blessings from elders are familiar parts of Dashain. Kathmandu’s Taleju temple also has a special connection with the festival.",
+    "fact": {
+      "text": "Dashain honors Durga as a powerful mother goddess. In the sacred account, the gods contribute their energy and weapons to her. Her strength gives the festival a language of protection, courage and the overcoming of destructive forces. Families celebrate with blessings and visits, while the details of observance differ among communities.",
+      "title": "Durga · Strength & protection",
+      "url": "https://ntb.gov.np/dashain",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "laxmi",
+    "group": "goddesses",
+    "name": "Laxmi · Light & prosperity",
+    "subtitle": "Welcoming the goddess during Tihar",
+    "tradition": "Hindu traditions",
+    "place": "Homes and neighborhoods across Nepal",
+    "image": "/media/photos/myth-laxmi.jpg",
+    "story": "Laxmi, also spelled Lakshmi, is honored as the goddess of wealth and prosperity. During Tihar, households welcome her with light and worship. The festival also includes observances involving animals and the bond between siblings. These connected celebrations bring sacred stories into courtyards, doorways and family life.",
+    "connection": "Laxmi Puja is one part of Tihar. Bhai Tika emphasizes the relationship between brothers and sisters; it is a distinct observance within the festival.",
+    "fact": {
+      "text": "Laxmi, also spelled Lakshmi, is honored as the goddess of wealth and prosperity. During Tihar, households welcome her with light and worship. The festival also includes observances involving animals and the bond between siblings. These connected celebrations bring sacred stories into courtyards, doorways and family life.",
+      "title": "Laxmi · Light & prosperity",
+      "url": "https://ntb.gov.np/tihar",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "kumari",
+    "group": "goddesses",
+    "name": "Kumari · The living goddess",
+    "subtitle": "A living tradition connected with Taleju",
+    "tradition": "Newar Hindu and Buddhist traditions",
+    "place": "Kathmandu Valley",
+    "image": "/media/photos/myth-kumari.jpg",
+    "story": "In the Kumari tradition, a girl is revered as a living manifestation of Taleju Bhawani. The Kathmandu Kumari is selected from the Newar Buddhist Shakya community, while her sacred role is honored across Hindu and Buddhist communities. There are Kumaris in several towns: the tradition is not limited to Kathmandu’s royal Kumari.",
+    "connection": "The Kathmandu Kumari takes part in the chariot procession during Indra Jatra. The photograph records a particular Kumari at the time it was taken; it does not identify the current officeholder.",
+    "fact": {
+      "text": "In the Kumari tradition, a girl is revered as a living manifestation of Taleju Bhawani. The Kathmandu Kumari is selected from the Newar Buddhist Shakya community, while her sacred role is honored across Hindu and Buddhist communities. There are Kumaris in several towns: the tradition is not limited to Kathmandu’s royal Kumari.",
+      "title": "Kumari · The living goddess",
+      "url": "https://ntb.gov.np/living-goddess-kumari",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "tara",
+    "group": "goddesses",
+    "name": "Tara · Buddhist compassion",
+    "subtitle": "A compassionate female Buddhist deity",
+    "tradition": "Buddhist traditions",
+    "place": "Kathmandu Valley’s sacred art",
+    "image": "/media/photos/myth-tara.jpg",
+    "story": "Tara is a revered female deity in Buddhist traditions. Nepalese artists have portrayed her in finely worked metal sculptures, often with lotus imagery. She appears in several forms, including White Tara. A Nepalese Tara sculpture in the Metropolitan Museum of Art shows how the Kathmandu Valley’s devotional traditions are also preserved through art.",
+    "connection": "A sacred sculpture is an artistic depiction. Its gestures, ornaments and accompanying symbols help viewers recognize the figure and understand its devotional setting.",
+    "fact": {
+      "text": "Tara is a revered female deity in Buddhist traditions. Nepalese artists have portrayed her in finely worked metal sculptures, often with lotus imagery. She appears in several forms, including White Tara. A Nepalese Tara sculpture in the Metropolitan Museum of Art shows how the Kathmandu Valley’s devotional traditions are also preserved through art.",
+      "title": "Tara · Buddhist compassion",
+      "url": "https://www.metmuseum.org/art/collection/search/50799",
+      "publisher": "The Met",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "manjushri",
+    "group": "stories",
+    "name": "Manjushri · Opening the valley",
+    "subtitle": "The sword and the ancient lake",
+    "tradition": "Buddhist and Newar traditions",
+    "place": "Swayambhu and Chobar, Kathmandu Valley",
+    "image": "/media/photos/swayambhu.jpg",
+    "story": "A Buddhist origin story describes the Kathmandu Valley as a lake. Manjushri opens a passage with his sword at Chobar, allowing the waters to drain and making the valley habitable. This sacred narrative gives a religious meaning to the landscape around Swayambhu. It is one tradition among several accounts of the valley’s beginnings.",
+    "connection": "The photograph shows Swayambhu, a site connected with the story. The legendary action of Manjushri is distinct from geological explanations of the valley’s ancient lake.",
+    "fact": {
+      "text": "A Buddhist origin story describes the Kathmandu Valley as a lake. Manjushri opens a passage with his sword at Chobar, allowing the waters to drain and making the valley habitable. This sacred narrative gives a religious meaning to the landscape around Swayambhu. It is one tradition among several accounts of the valley’s beginnings.",
+      "title": "Manjushri · Opening the valley",
+      "url": "https://trade.ntb.gov.np/tourist-destination/around-kathmandu/",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "sita",
+    "group": "stories",
+    "name": "Sita · Janaki of Mithila",
+    "subtitle": "Janakpur and the Ramayana tradition",
+    "tradition": "Hindu and Mithila traditions",
+    "place": "Janakpur, Madhesh",
+    "image": "/media/photos/janakpur.jpg",
+    "story": "Janakpur is closely associated with Sita, also called Janaki, in the Ramayana tradition. Devotees understand it as her birthplace and a setting of her marriage to Ram. Janaki Mandir gives this sacred connection a visible center. The story belongs to a wider Mithila cultural world that extends across today’s Nepal–India border.",
+    "connection": "Vivah Panchami commemorates the marriage of Sita and Ram. The temple photograph represents the place where the tradition is celebrated, not a surviving scene from the epic.",
+    "fact": {
+      "text": "Janakpur is closely associated with Sita, also called Janaki, in the Ramayana tradition. Devotees understand it as her birthplace and a setting of her marriage to Ram. Janaki Mandir gives this sacred connection a visible center. The story belongs to a wider Mithila cultural world that extends across today’s Nepal–India border.",
+      "title": "Sita · Janaki of Mithila",
+      "url": "https://ntb.gov.np/janakpur",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "gosaikunda",
+    "group": "stories",
+    "name": "Gosaikunda · Shiva’s sacred waters",
+    "subtitle": "A trident, poison and a Himalayan lake",
+    "tradition": "Hindu traditions",
+    "place": "Gosaikunda, Rasuwa",
+    "image": "/media/photos/myth-gosaikunda.jpg",
+    "story": "In the sacred account of the ocean’s churning, Shiva holds a dangerous poison in his throat to protect the world. Seeking relief, he strikes the mountain with his trident and brings forth cooling water. The story links Gosaikunda with Shiva’s blue throat and with the power of sacred water.",
+    "connection": "Pilgrims visit Gosaikunda during Janai Purnima. The lake is a real Himalayan landscape; its creation by Shiva is presented here as a religious tradition.",
+    "fact": {
+      "text": "In the sacred account of the ocean’s churning, Shiva holds a dangerous poison in his throat to protect the world. Seeking relief, he strikes the mountain with his trident and brings forth cooling water. The story links Gosaikunda with Shiva’s blue throat and with the power of sacred water.",
+      "title": "Gosaikunda · Shiva’s sacred waters",
+      "url": "https://ntb.gov.np/gosainkunda--rasuwa",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "nag",
+    "group": "stories",
+    "name": "Nagas · Guardians of water",
+    "subtitle": "Serpent deities and the gift of rain",
+    "tradition": "Hindu and local traditions",
+    "place": "Nagpokhari, Taudaha and Nagdaha",
+    "image": "/media/photos/myth-nag.jpg",
+    "story": "Nagas are serpent deities associated with water and rain. A story retold for Nag Panchami describes a king persuading the Nagas to release rain and then honoring their power. Families place Naga images above doorways and make offerings. Sacred ponds connect the observance with water sources and the living landscape.",
+    "connection": "Nag Panchami honors serpent deities. The tradition is about sacred relationships with water and protection, rather than a biological description of snakes.",
+    "fact": {
+      "text": "Nagas are serpent deities associated with water and rain. A story retold for Nag Panchami describes a king persuading the Nagas to release rain and then honoring their power. Families place Naga images above doorways and make offerings. Sacred ponds connect the observance with water sources and the living landscape.",
+      "title": "Nagas · Guardians of water",
+      "url": "https://ntb.gov.np/nag-panchami",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "indra",
+    "group": "living",
+    "name": "Indra Jatra · Deities & processions",
+    "subtitle": "A city in celebration",
+    "tradition": "Hindu and Newar traditions",
+    "place": "Old Kathmandu",
+    "image": "/media/photos/myth-indra.jpg",
+    "story": "Indra Jatra brings together several sacred traditions in the streets of Kathmandu. It honors Indra, while the Kumari, Ganesh and Bhairav appear in chariot processions. Sacred images and masked performances connect neighborhoods with the festival. Its Newar name, Yenya, reflects its deep connection with the city and its communities.",
+    "connection": "The festival is more than a single procession. Different neighborhoods and ritual groups sustain its ceremonies, music and performances.",
+    "fact": {
+      "text": "Indra Jatra brings together several sacred traditions in the streets of Kathmandu. It honors Indra, while the Kumari, Ganesh and Bhairav appear in chariot processions. Sacred images and masked performances connect neighborhoods with the festival. Its Newar name, Yenya, reflects its deep connection with the city and its communities.",
+      "title": "Indra Jatra · Deities & processions",
+      "url": "https://ntb.gov.np/indra-jatra",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "machhindranath",
+    "group": "living",
+    "name": "Rato Machhindranath · Rain & compassion",
+    "subtitle": "Bunga Dyah and the chariot of Patan",
+    "tradition": "Newar Buddhist and Hindu traditions",
+    "place": "Patan and Bungamati, Lalitpur",
+    "image": "/media/photos/myth-machhindranath.jpg",
+    "story": "Rato Machhindranath, also known as Bunga Dyah and Karunamaya, is honored in a major chariot festival in Lalitpur. Devotion to him is associated with rain and the well-being of crops. The festival brings Buddhist and Hindu sacred understandings into a shared civic celebration, sustained by the work of local communities.",
+    "connection": "The towering chariot is built and pulled as part of the festival. A photograph of the procession shows a living ritual setting, rather than the deity’s legendary biography.",
+    "fact": {
+      "text": "Rato Machhindranath, also known as Bunga Dyah and Karunamaya, is honored in a major chariot festival in Lalitpur. Devotion to him is associated with rain and the well-being of crops. The festival brings Buddhist and Hindu sacred understandings into a shared civic celebration, sustained by the work of local communities.",
+      "title": "Rato Machhindranath · Rain & compassion",
+      "url": "https://ntb.gov.np/en/ratharohan-of-rato-machindranath",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  },
+  {
+    "id": "lakhey",
+    "group": "living",
+    "name": "Lakhey · The masked protector",
+    "subtitle": "Fierce faces in Newar folklore",
+    "tradition": "Newar folklore and performance",
+    "place": "Kathmandu and other Newar communities",
+    "image": "/media/photos/myth-lakhey.jpg",
+    "story": "Lakhey figures in Newar folklore are recognized through fierce masks and vigorous dancing. Although described as a demonic being, a Lakhey can have a protective role in local tradition. Kathmandu’s Majipa Lakhey is especially associated with Indra Jatra. Stories and performance practices vary between communities, so one version should not stand for every Lakhey tradition.",
+    "connection": "The photograph shows a masked performance. It is a portrayal maintained by performers and their communities, not a photograph of a supernatural being.",
+    "fact": {
+      "text": "Lakhey figures in Newar folklore are recognized through fierce masks and vigorous dancing. Although described as a demonic being, a Lakhey can have a protective role in local tradition. Kathmandu’s Majipa Lakhey is especially associated with Indra Jatra. Stories and performance practices vary between communities, so one version should not stand for every Lakhey tradition.",
+      "title": "Lakhey",
+      "url": "https://en.wikipedia.org/wiki/Lakhey",
+      "publisher": "Wikipedia",
+      "attribution": "Adapted from Wikipedia contributors",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community.",
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1370826379",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "sakela",
+    "group": "living",
+    "name": "Mundhum & Sakela · Ancestral traditions",
+    "subtitle": "Oral heritage in Nepal’s eastern hills",
+    "tradition": "Kirat traditions",
+    "place": "Eastern Nepal",
+    "image": "/media/photos/myth-sakela.jpg",
+    "story": "Mundhum is an oral sacred tradition connected with Kirat communities. It carries accounts of origins, ritual knowledge and relationships with ancestors and the natural world. Sakela Ubhauli and Udhauli are among the seasonal celebrations described along the Mundhum Trail. Traditions differ between communities; they should not be reduced to a single uniform mythology.",
+    "connection": "The Sakela photograph shows a community celebration. It represents living cultural practice, rather than an image of an ancestral deity.",
+    "fact": {
+      "text": "Mundhum is an oral sacred tradition connected with Kirat communities. It carries accounts of origins, ritual knowledge and relationships with ancestors and the natural world. Sakela Ubhauli and Udhauli are among the seasonal celebrations described along the Mundhum Trail. Traditions differ between communities; they should not be reduced to a single uniform mythology.",
+      "title": "Mundhum & Sakela · Ancestral traditions",
+      "url": "https://ntb.gov.np/en/mundhum-trail-nepals-hidden-cultural-ridge-trek-in-2025",
+      "publisher": "Nepal Tourism Board",
+      "attribution": "SochaaNaa! editorial guide",
+      "sourceNote": "Written for SochaaNaa! from the linked reference. Stories are presented as traditions; versions vary by community."
+    }
+  }
+]

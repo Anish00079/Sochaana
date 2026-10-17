@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "np-trail-early-01",
+    "category": "trail-early",
+    "prompt": "A historian studying the Gopal Raj Vamshavali encounters which script?",
+    "choices": [
+      "Arabic",
+      "Devanagari only",
+      "Bhujimol",
+      "Latin"
+    ],
+    "correct": 2,
+    "explanation": "Bhujimol.",
+    "lesson": "A historian studying the Gopal Raj Vamshavali encounters which script?\n\nBhujimol.",
+    "source": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+    "kind": "history",
+    "curatedTopic": "gopala",
+    "image": "/media/photos/pashupati.jpg",
+    "alt": "Pashupatinath temple area",
+    "credit": "Bijay chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple_Area-_IMG_3360.jpg",
+    "topic": "gopala",
+    "facts": [
+      {
+        "text": "The Gopal Raj Vamshavali is a fourteenth-century chronicle, written in Classical Newar and Sanskrit using the Bhujimol script. It is an important source for Nepal’s traditional royal genealogies.",
+        "title": "Gopal Raj Vamshavali",
+        "url": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373551995",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-02",
+    "category": "trail-early",
+    "prompt": "Which language pair appears in the Gopal Raj Vamshavali?",
+    "choices": [
+      "Nepali and English",
+      "Tibetan and Persian",
+      "Maithili and French",
+      "Classical Newar and Sanskrit"
+    ],
+    "correct": 3,
+    "explanation": "Classical Newar and Sanskrit.",
+    "lesson": "Which language pair appears in the Gopal Raj Vamshavali?\n\nClassical Newar and Sanskrit.",
+    "source": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+    "kind": "history",
+    "curatedTopic": "gopala",
+    "image": "/media/photos/wiki-gopala.jpg",
+    "alt": "A folio from the Gopal Raj Vamshavali chronicle",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Folio_from_the_Gopala_Raj_Vamsavali.png",
+    "topic": "gopala",
+    "facts": [
+      {
+        "text": "The Gopal Raj Vamshavali is a fourteenth-century chronicle, written in Classical Newar and Sanskrit using the Bhujimol script. It is an important source for Nepal’s traditional royal genealogies.",
+        "title": "Gopal Raj Vamshavali",
+        "url": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373551995",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-03",
+    "category": "trail-early",
+    "prompt": "The surviving Gopal Raj Vamshavali belongs to which century?",
+    "choices": [
+      "Fourteenth",
+      "Nineteenth",
+      "Fourth",
+      "Eighth"
+    ],
+    "correct": 0,
+    "explanation": "Fourteenth.",
+    "lesson": "The surviving Gopal Raj Vamshavali belongs to which century?\n\nFourteenth.",
+    "source": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+    "kind": "history",
+    "curatedTopic": "gopala",
+    "image": "/media/photos/swayambhu.jpg",
+    "alt": "Swayambhunath, Kathmandu",
+    "credit": "Nirmal Dulal · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Swayambhunath_temple_-_an_ancient_religious_architecture_of_Nepal.jpg",
+    "topic": "gopala",
+    "facts": [
+      {
+        "text": "The Gopal Raj Vamshavali is a fourteenth-century chronicle, written in Classical Newar and Sanskrit using the Bhujimol script. It is an important source for Nepal’s traditional royal genealogies.",
+        "title": "Gopal Raj Vamshavali",
+        "url": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373551995",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-04",
+    "category": "trail-early",
+    "prompt": "What kind of record helps trace the traditional early royal lines?",
+    "choices": [
+      "A royal chronicle",
+      "An airport register",
+      "A railway timetable",
+      "A modern census"
+    ],
+    "correct": 0,
+    "explanation": "A royal chronicle.",
+    "lesson": "What kind of record helps trace the traditional early royal lines?\n\nA royal chronicle.",
+    "source": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+    "kind": "history",
+    "curatedTopic": "mahispala",
+    "image": "/media/photos/pashupati.jpg",
+    "alt": "Pashupatinath temple area",
+    "credit": "Bijay chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple_Area-_IMG_3360.jpg",
+    "topic": "mahispala",
+    "facts": [
+      {
+        "text": "Early dynastic traditions are preserved in chronicles such as the Gopal Raj Vamshavali. That manuscript combines royal genealogy with historical writing, rather than modern census-style records.",
+        "title": "Gopal Raj Vamshavali",
+        "url": "https://en.wikipedia.org/wiki/Gopal_Raj_Vamshavali",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373551995",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-05",
+    "category": "trail-early",
+    "prompt": "Which evidence can give historians a dated record from Licchavi Nepal?",
+    "choices": [
+      "Inscriptions",
+      "Radio broadcasts",
+      "Modern travel brochures",
+      "Newspaper photographs"
+    ],
+    "correct": 0,
+    "explanation": "Inscriptions.",
+    "lesson": "Which evidence can give historians a dated record from Licchavi Nepal?\n\nInscriptions.",
+    "source": "https://en.wikipedia.org/wiki/Licchavis_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "licchavi",
+    "image": "/media/photos/wiki-changu.jpg",
+    "alt": "Changu Narayan Temple",
+    "credit": "Dhilung Kirat from Santa Barbara, CA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Changu_Narayan_(3566057331).jpg",
+    "topic": "licchavi",
+    "facts": [
+      {
+        "text": "Licchavi government included a maharaja, a chief minister and other officials. Inscriptions from this period are important evidence for the history of the Kathmandu Valley.",
+        "title": "Licchavis of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Licchavis_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1365241565",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-06",
+    "category": "trail-early",
+    "prompt": "Amshuverma gained great authority during which period?",
+    "choices": [
+      "Early second century",
+      "Late twelfth century",
+      "Early seventh century",
+      "Late eighteenth century"
+    ],
+    "correct": 2,
+    "explanation": "Early seventh century.",
+    "lesson": "Amshuverma gained great authority during which period?\n\nEarly seventh century.",
+    "source": "https://en.wikipedia.org/wiki/Amshuverma",
+    "kind": "history",
+    "curatedTopic": "amshuvarma",
+    "image": "/media/photos/changu.jpg",
+    "alt": "Changu Narayan temple complex",
+    "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Changu_Narayan_(5244433170).jpg",
+    "topic": "amshuvarma",
+    "facts": [
+      {
+        "text": "Amshuverma rose from a feudatory position to hold great power in the early seventh century. Shivadeva I remained a royal figure while Amshuverma’s authority increased.",
+        "title": "Amshuverma",
+        "url": "https://en.wikipedia.org/wiki/Amshuverma",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1358478531",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-07",
+    "category": "trail-early",
+    "prompt": "Which royal figure remained important during Amshuverma’s rise?",
+    "choices": [
+      "Pratap Malla",
+      "Tribhuvan",
+      "Shivadeva I",
+      "Ram Shah"
+    ],
+    "correct": 2,
+    "explanation": "Shivadeva I.",
+    "lesson": "Which royal figure remained important during Amshuverma’s rise?\n\nShivadeva I.",
+    "source": "https://en.wikipedia.org/wiki/Amshuverma",
+    "kind": "history",
+    "curatedTopic": "amshuvarma",
+    "image": "/media/photos/wiki-amshuvarma.jpg",
+    "alt": "Statue of Amshuvarma",
+    "credit": "Proteasfanz (talk) · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Amshuverma.JPG",
+    "topic": "amshuvarma",
+    "facts": [
+      {
+        "text": "Amshuverma rose from a feudatory position to hold great power in the early seventh century. Shivadeva I remained a royal figure while Amshuverma’s authority increased.",
+        "title": "Amshuverma",
+        "url": "https://en.wikipedia.org/wiki/Amshuverma",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1358478531",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-08",
+    "category": "trail-early",
+    "prompt": "Living Kirati communities connect Nepal with which wider region?",
+    "choices": [
+      "The Mediterranean",
+      "The Arabian Peninsula",
+      "The eastern Himalayas",
+      "The Andes"
+    ],
+    "correct": 2,
+    "explanation": "The eastern Himalayas.",
+    "lesson": "Living Kirati communities connect Nepal with which wider region?\n\nThe eastern Himalayas.",
+    "source": "https://en.wikipedia.org/wiki/Kirati_peoples",
+    "kind": "history",
+    "curatedTopic": "kirat",
+    "image": "/media/photos/wiki-kirat.jpg",
+    "alt": "Historical photograph of a Kirati woman in Sikkim",
+    "credit": "Rai504089 · CC0 · https://commons.wikimedia.org/wiki/File:Kirat_women_Sikkim_19th_Century.png",
+    "topic": "kirat",
+    "facts": [
+      {
+        "text": "Kirati communities live across the eastern Himalayas, including eastern Nepal and neighbouring parts of India. Kirat heritage continues through living languages and traditions as well as stories about early rulers.",
+        "title": "Kirati peoples",
+        "url": "https://en.wikipedia.org/wiki/Kirati_peoples",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375624081",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-09",
+    "category": "trail-early",
+    "prompt": "Karnata history links Simraungadh with which cultural region?",
+    "choices": [
+      "Malabar",
+      "Kashmir",
+      "Konkan",
+      "Mithila"
+    ],
+    "correct": 3,
+    "explanation": "Mithila.",
+    "lesson": "Karnata history links Simraungadh with which cultural region?\n\nMithila.",
+    "source": "https://en.wikipedia.org/wiki/Karnats_of_Mithila",
+    "kind": "history",
+    "curatedTopic": "karnata",
+    "image": "/media/photos/simraungadh.jpg",
+    "alt": "Shiva temple at Simraungadh today",
+    "credit": "Gaurav Dhwaj Khadka · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Shiva_Temple_of_Simraungadh.jpg",
+    "topic": "karnata",
+    "facts": [
+      {
+        "text": "The Karnata rulers’ territory extended across Mithila, covering areas now in northern India and southeastern Nepal. Simraungadh was a major centre of their power.",
+        "title": "Karnats of Mithila",
+        "url": "https://en.wikipedia.org/wiki/Karnats_of_Mithila",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375641040",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-early-10",
+    "category": "trail-early",
+    "prompt": "Which western valley was a capital of the Khasa Malla kingdom?",
+    "choices": [
+      "Kathmandu",
+      "Sinja",
+      "Pokhara",
+      "Banepa"
+    ],
+    "correct": 1,
+    "explanation": "Sinja.",
+    "lesson": "Which western valley was a capital of the Khasa Malla kingdom?\n\nSinja.",
+    "source": "https://en.wikipedia.org/wiki/Khasa_Kingdom",
+    "kind": "history",
+    "curatedTopic": "khas",
+    "image": "/media/photos/sinja.jpg",
+    "alt": "Sinja Valley, Jumla",
+    "credit": "Bharat Bandhu Thapa 1 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Sinja_Valley,Jumla.jpg",
+    "topic": "khas",
+    "facts": [
+      {
+        "text": "Sinja was the capital of the Khasa Malla kingdom in the western Himalayas. These rulers shared the name Malla with the Valley dynasty but belonged to a different kingdom.",
+        "title": "Khasa Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Khasa_Kingdom",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373319953",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-01",
+    "category": "trail-kingdoms",
+    "prompt": "What is the Sanskrit meaning of the royal name Malla?",
+    "choices": [
+      "Navigator",
+      "Gardener",
+      "Astronomer",
+      "Wrestler"
+    ],
+    "correct": 3,
+    "explanation": "Wrestler.",
+    "lesson": "What is the Sanskrit meaning of the royal name Malla?\n\nWrestler.",
+    "source": "https://en.wikipedia.org/wiki/Malla_dynasty_(Nepal)",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/wiki-malla.jpg",
+    "alt": "Kathmandu Valley map by Charles Crawford, 1802–03",
+    "credit": "Zulufive · Public domain · https://commons.wikimedia.org/wiki/File:Nepaul_valley_map_1802.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Malla means “wrestler” in Sanskrit. The Valley’s Malla period lasted for centuries and supported the flourishing of Newar cities and trade between India and Tibet.",
+        "title": "Malla dynasty (Nepal)",
+        "url": "https://en.wikipedia.org/wiki/Malla_dynasty_(Nepal)",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371510921",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-02",
+    "category": "trail-kingdoms",
+    "prompt": "Newar cities prospered along trade routes linking which two neighbours?",
+    "choices": [
+      "Japan and Korea",
+      "Persia and Arabia",
+      "India and Tibet",
+      "Thailand and Vietnam"
+    ],
+    "correct": 2,
+    "explanation": "India and Tibet.",
+    "lesson": "Newar cities prospered along trade routes linking which two neighbours?\n\nIndia and Tibet.",
+    "source": "https://en.wikipedia.org/wiki/Malla_dynasty_(Nepal)",
+    "kind": "history",
+    "curatedTopic": "malla",
+    "image": "/media/photos/patan.jpg",
+    "alt": "Patan Durbar Square",
+    "credit": "Nrik kiran · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Patan_Durbar_Square.jpg",
+    "topic": "malla",
+    "facts": [
+      {
+        "text": "Malla means “wrestler” in Sanskrit. The Valley’s Malla period lasted for centuries and supported the flourishing of Newar cities and trade between India and Tibet.",
+        "title": "Malla dynasty (Nepal)",
+        "url": "https://en.wikipedia.org/wiki/Malla_dynasty_(Nepal)",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371510921",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-03",
+    "category": "trail-kingdoms",
+    "prompt": "Besides ruling Kathmandu, Pratap Malla practised which art?",
+    "choices": [
+      "Radio drama",
+      "Poetry",
+      "Cinema",
+      "Photography"
+    ],
+    "correct": 1,
+    "explanation": "Poetry.",
+    "lesson": "Besides ruling Kathmandu, Pratap Malla practised which art?\n\nPoetry.",
+    "source": "https://en.wikipedia.org/wiki/Pratap_Malla",
+    "kind": "history",
+    "curatedTopic": "pratap-malla",
+    "image": "/media/photos/wiki-pratap-malla.jpg",
+    "alt": "Historical painting of Pratap Malla at prayer",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:King_Pratap_Malla_at_prayer.png",
+    "topic": "pratap-malla",
+    "facts": [
+      {
+        "text": "Pratap Malla was a poet as well as a ruler. His reign supported Kathmandu’s architecture, and his image appears in the art around Hanuman Dhoka.",
+        "title": "Pratap Malla",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Malla",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1369978611",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-04",
+    "category": "trail-kingdoms",
+    "prompt": "Bhupatindra Malla composed plays in which language?",
+    "choices": [
+      "French",
+      "Maithili",
+      "Persian",
+      "Japanese"
+    ],
+    "correct": 1,
+    "explanation": "Maithili.",
+    "lesson": "Bhupatindra Malla composed plays in which language?\n\nMaithili.",
+    "source": "https://en.wikipedia.org/wiki/Bhupatindra_Malla",
+    "kind": "history",
+    "curatedTopic": "bhupatindra",
+    "image": "/media/photos/bhaktapur.jpg",
+    "alt": "Nyatapola Temple, Bhaktapur",
+    "credit": "Göran Höglund (Kartläsarn) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Bhaktapur_Nyatapola_temple.jpg",
+    "topic": "bhupatindra",
+    "facts": [
+      {
+        "text": "Bhupatindra Malla supported temple building and literature in Bhaktapur. Alongside his architectural legacy, he composed plays in Maithili.",
+        "title": "Bhupatindra Malla",
+        "url": "https://en.wikipedia.org/wiki/Bhupatindra_Malla",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374141773",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-05",
+    "category": "trail-kingdoms",
+    "prompt": "Ranajit Malla’s literary work included which form?",
+    "choices": [
+      "Film screenplays",
+      "Plays",
+      "Radio serials",
+      "Newspaper editorials"
+    ],
+    "correct": 1,
+    "explanation": "Plays.",
+    "lesson": "Ranajit Malla’s literary work included which form?\n\nPlays.",
+    "source": "https://en.wikipedia.org/wiki/Ranajit_Malla",
+    "kind": "history",
+    "curatedTopic": "ranjit-malla",
+    "image": "/media/photos/bhaktapur.jpg",
+    "alt": "Nyatapola Temple, Bhaktapur",
+    "credit": "Göran Höglund (Kartläsarn) · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Nepal_-_Bhaktapur_Nyatapola_temple.jpg",
+    "topic": "ranjit-malla",
+    "facts": [
+      {
+        "text": "Ranajit Malla was Bhaktapur’s last Malla king. He also contributed to Newar and Maithili literature, particularly through plays.",
+        "title": "Ranajit Malla",
+        "url": "https://en.wikipedia.org/wiki/Ranajit_Malla",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371767218",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-06",
+    "category": "trail-kingdoms",
+    "prompt": "How were the Khasa Mallas related politically to the Valley’s Malla rulers?",
+    "choices": [
+      "They shared one capital at Sinja",
+      "They jointly ruled from Patan",
+      "They were one municipal council",
+      "They ruled a separate kingdom"
+    ],
+    "correct": 3,
+    "explanation": "They ruled a separate kingdom.",
+    "lesson": "How were the Khasa Mallas related politically to the Valley’s Malla rulers?\n\nThey ruled a separate kingdom.",
+    "source": "https://en.wikipedia.org/wiki/Khasa_Kingdom",
+    "kind": "history",
+    "curatedTopic": "khas",
+    "image": "/media/photos/wiki-khas.jpg",
+    "alt": "Ripumalla depicted in a White Tara painting",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Ripu_Malla.jpg",
+    "topic": "khas",
+    "facts": [
+      {
+        "text": "Sinja was the capital of the Khasa Malla kingdom in the western Himalayas. These rulers shared the name Malla with the Valley dynasty but belonged to a different kingdom.",
+        "title": "Khasa Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Khasa_Kingdom",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373319953",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-07",
+    "category": "trail-kingdoms",
+    "prompt": "Standardising what helped Ram Shah organise commerce in Gorkha?",
+    "choices": [
+      "Weights and measures",
+      "Railway gauges",
+      "Radio frequencies",
+      "Airport codes"
+    ],
+    "correct": 0,
+    "explanation": "Weights and measures.",
+    "lesson": "Standardising what helped Ram Shah organise commerce in Gorkha?\n\nWeights and measures.",
+    "source": "https://en.wikipedia.org/wiki/Ram_Shah",
+    "kind": "history",
+    "curatedTopic": "ram-shah",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "ram-shah",
+    "facts": [
+      {
+        "text": "Ram Shah is remembered for standardising weights and measures in Gorkha. His reputation also connects his rule with justice and legal administration.",
+        "title": "Ram Shah",
+        "url": "https://en.wikipedia.org/wiki/Ram_Shah",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1366304737",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-08",
+    "category": "trail-kingdoms",
+    "prompt": "Which calendar can be studied on old Newar coins and inscriptions?",
+    "choices": [
+      "Nepal Sambat",
+      "The Maya calendar",
+      "The French Republican calendar",
+      "The Ethiopian calendar"
+    ],
+    "correct": 0,
+    "explanation": "Nepal Sambat.",
+    "lesson": "Which calendar can be studied on old Newar coins and inscriptions?\n\nNepal Sambat.",
+    "source": "https://en.wikipedia.org/wiki/Nepal_Sambat",
+    "kind": "history",
+    "curatedTopic": "calendar",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "calendar",
+    "facts": [
+      {
+        "text": "Nepal Sambat has appeared on coins, inscriptions, manuscripts and royal documents. It remains culturally important to Newar communities and their festivals.",
+        "title": "Nepal Sambat",
+        "url": "https://en.wikipedia.org/wiki/Nepal_Sambat",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371755317",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-09",
+    "category": "trail-kingdoms",
+    "prompt": "Nepal Sambat remains especially important in which community’s festivals?",
+    "choices": [
+      "Newar",
+      "Inuit",
+      "Sami",
+      "Maori"
+    ],
+    "correct": 0,
+    "explanation": "Newar.",
+    "lesson": "Nepal Sambat remains especially important in which community’s festivals?\n\nNewar.",
+    "source": "https://en.wikipedia.org/wiki/Nepal_Sambat",
+    "kind": "history",
+    "curatedTopic": "calendar",
+    "image": "/media/photos/wiki-calendar.jpg",
+    "alt": "Ajima costumes in a Nepal Sambat New Year parade",
+    "credit": "Uray1130 · CC0 · https://commons.wikimedia.org/wiki/File:Ajimas_in_new_year_parade2.jpg",
+    "topic": "calendar",
+    "facts": [
+      {
+        "text": "Nepal Sambat has appeared on coins, inscriptions, manuscripts and royal documents. It remains culturally important to Newar communities and their festivals.",
+        "title": "Nepal Sambat",
+        "url": "https://en.wikipedia.org/wiki/Nepal_Sambat",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371755317",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-kingdoms-10",
+    "category": "trail-kingdoms",
+    "prompt": "Patan’s royal square lies at the centre of which present-day city?",
+    "choices": [
+      "Biratnagar",
+      "Lalitpur",
+      "Dharan",
+      "Janakpur"
+    ],
+    "correct": 1,
+    "explanation": "Lalitpur.",
+    "lesson": "Patan’s royal square lies at the centre of which present-day city?\n\nLalitpur.",
+    "source": "https://en.wikipedia.org/wiki/Patan_Durbar_Square",
+    "kind": "history",
+    "curatedTopic": "patan",
+    "image": "/media/photos/wiki-patan.jpg",
+    "alt": "Patan Durbar Square painted by Henry Ambrose Oldfield, 1855",
+    "credit": "Zulufive · CC0 · https://commons.wikimedia.org/wiki/File:Patan_durbar_square.jpg",
+    "topic": "patan",
+    "facts": [
+      {
+        "text": "Patan Durbar Square is at the centre of Lalitpur. Its former Malla palace faces a collection of temples and statues around the brick-paved square.",
+        "title": "Patan Durbar Square",
+        "url": "https://en.wikipedia.org/wiki/Patan_Durbar_Square",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375039866",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-01",
+    "category": "trail-royal",
+    "prompt": "Before his unification campaigns, Prithvi Narayan Shah ruled which kingdom?",
+    "choices": [
+      "Palpa",
+      "Jumla",
+      "Mustang",
+      "Gorkha"
+    ],
+    "correct": 3,
+    "explanation": "Gorkha.",
+    "lesson": "Before his unification campaigns, Prithvi Narayan Shah ruled which kingdom?\n\nGorkha.",
+    "source": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+    "kind": "history",
+    "curatedTopic": "prithvi",
+    "image": "/media/photos/wiki-prithvi.jpg",
+    "alt": "Painted portrait of Prithvi Narayan Shah",
+    "credit": "the Record · Public domain · https://commons.wikimedia.org/wiki/File:King_Prithvi_Narayan_Shah.jpg",
+    "topic": "prithvi",
+    "facts": [
+      {
+        "text": "Prithvi Narayan Shah first ruled Gorkha before becoming ruler of a larger, unified kingdom. His campaigns brought the Kathmandu Valley into that kingdom and made Kathmandu the royal capital.",
+        "title": "Prithvi Narayan Shah",
+        "url": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373350222",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-02",
+    "category": "trail-royal",
+    "prompt": "Which city became the royal capital after the Valley joined Prithvi Narayan Shah’s kingdom?",
+    "choices": [
+      "Birgunj",
+      "Pokhara",
+      "Gorkha",
+      "Kathmandu"
+    ],
+    "correct": 3,
+    "explanation": "Kathmandu.",
+    "lesson": "Which city became the royal capital after the Valley joined Prithvi Narayan Shah’s kingdom?\n\nKathmandu.",
+    "source": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+    "kind": "history",
+    "curatedTopic": "prithvi",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "prithvi",
+    "facts": [
+      {
+        "text": "Prithvi Narayan Shah first ruled Gorkha before becoming ruler of a larger, unified kingdom. His campaigns brought the Kathmandu Valley into that kingdom and made Kathmandu the royal capital.",
+        "title": "Prithvi Narayan Shah",
+        "url": "https://en.wikipedia.org/wiki/Prithvi_Narayan_Shah",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373350222",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-03",
+    "category": "trail-royal",
+    "prompt": "The title Mukhtiyar is closely associated with which powerful statesman?",
+    "choices": [
+      "Bhimsen Thapa",
+      "Bhupatindra Malla",
+      "B.P. Koirala",
+      "Ram Baran Yadav"
+    ],
+    "correct": 0,
+    "explanation": "Bhimsen Thapa.",
+    "lesson": "The title Mukhtiyar is closely associated with which powerful statesman?\n\nBhimsen Thapa.",
+    "source": "https://en.wikipedia.org/wiki/Bhimsen_Thapa",
+    "kind": "history",
+    "curatedTopic": "bhimsen",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "bhimsen",
+    "facts": [
+      {
+        "text": "Bhimsen Thapa began his rise close to Rana Bahadur Shah’s court. He later held the title Mukhtiyar and exercised power for about three decades.",
+        "title": "Bhimsen Thapa",
+        "url": "https://en.wikipedia.org/wiki/Bhimsen_Thapa",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1372675422",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-04",
+    "category": "trail-royal",
+    "prompt": "Which company fought Nepal in the war of 1814–1816?",
+    "choices": [
+      "Hudson’s Bay Company",
+      "British East India Company",
+      "Dutch East India Company",
+      "French East India Company"
+    ],
+    "correct": 1,
+    "explanation": "British East India Company.",
+    "lesson": "Which company fought Nepal in the war of 1814–1816?\n\nBritish East India Company.",
+    "source": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War",
+    "kind": "history",
+    "curatedTopic": "anglo-war",
+    "image": "/media/photos/nuwakot.jpg",
+    "alt": "Nuwakot Durbar",
+    "credit": "Tsephu · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Nuwakot_Durbar_nuwakot.jpg",
+    "topic": "anglo-war",
+    "facts": [
+      {
+        "text": "The Anglo-Nepalese War pitted Nepal against the British East India Company. Fighting in difficult Himalayan terrain ended with the Treaty of Sugauli in 1816.",
+        "title": "Anglo-Nepalese War",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375811231",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-05",
+    "category": "trail-royal",
+    "prompt": "Which settlement ended the Anglo-Nepalese War?",
+    "choices": [
+      "Treaty of Sugauli",
+      "Treaty of Versailles",
+      "Treaty of Nanking",
+      "Treaty of Tordesillas"
+    ],
+    "correct": 0,
+    "explanation": "Treaty of Sugauli.",
+    "lesson": "Which settlement ended the Anglo-Nepalese War?\n\nTreaty of Sugauli.",
+    "source": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War",
+    "kind": "history",
+    "curatedTopic": "anglo-war",
+    "image": "/media/photos/gorkha.jpg",
+    "alt": "Gorkha Palace on its hilltop",
+    "credit": "Anuj Devkota · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Gorkha_Palace_durbar.jpg",
+    "topic": "anglo-war",
+    "facts": [
+      {
+        "text": "The Anglo-Nepalese War pitted Nepal against the British East India Company. Fighting in difficult Himalayan terrain ended with the Treaty of Sugauli in 1816.",
+        "title": "Anglo-Nepalese War",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375811231",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-06",
+    "category": "trail-royal",
+    "prompt": "Bir Narsingh Kunwar later became known by which name?",
+    "choices": [
+      "Amar Singh Thapa",
+      "Jung Bahadur Rana",
+      "Dev Shamsher Rana",
+      "Bhimsen Thapa"
+    ],
+    "correct": 1,
+    "explanation": "Jung Bahadur Rana.",
+    "lesson": "Bir Narsingh Kunwar later became known by which name?\n\nJung Bahadur Rana.",
+    "source": "https://en.wikipedia.org/wiki/Jung_Bahadur_Rana",
+    "kind": "history",
+    "curatedTopic": "jung",
+    "image": "/media/photos/wiki-jung.jpg",
+    "alt": "Historical portrait of Jung Bahadur Rana",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Jang_Bahadur_Ranaji.jpg",
+    "topic": "jung",
+    "facts": [
+      {
+        "text": "Jung Bahadur’s original name was Bir Narsingh Kunwar. He rose through court politics and became the first Rana ruler and Maharaja of Lamjung and Kaski.",
+        "title": "Jung Bahadur Rana",
+        "url": "https://en.wikipedia.org/wiki/Jung_Bahadur_Rana",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1372327341",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-07",
+    "category": "trail-royal",
+    "prompt": "Which Rana premier held office through both 1901 and 1929?",
+    "choices": [
+      "Chandra Shamsher",
+      "Dev Shamsher",
+      "Bir Shamsher",
+      "Padma Shamsher"
+    ],
+    "correct": 0,
+    "explanation": "Chandra Shamsher.",
+    "lesson": "Which Rana premier held office through both 1901 and 1929?\n\nChandra Shamsher.",
+    "source": "https://en.wikipedia.org/wiki/Chandra_Shumsher_Jung_Bahadur_Rana",
+    "kind": "history",
+    "curatedTopic": "chandra",
+    "image": "/media/photos/wiki-chandra.jpg",
+    "alt": "Chandra Shumsher Jung Bahadur Rana",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Maharaja_Chandra_Shamsher.jpg",
+    "topic": "chandra",
+    "facts": [
+      {
+        "text": "Chandra Shamsher remained prime minister from 1901 until 1929. His period in office included the abolition of slavery and the Nepal–Britain treaty of 1923.",
+        "title": "Chandra Shumsher Jung Bahadur Rana",
+        "url": "https://en.wikipedia.org/wiki/Chandra_Shumsher_Jung_Bahadur_Rana",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374814645",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-08",
+    "category": "trail-royal",
+    "prompt": "What distinguishes Dev Shamsher’s time as prime minister?",
+    "choices": [
+      "He was elected president",
+      "It lasted forty years",
+      "He served after 2008",
+      "It lasted only 114 days"
+    ],
+    "correct": 3,
+    "explanation": "It lasted only 114 days.",
+    "lesson": "What distinguishes Dev Shamsher’s time as prime minister?\n\nIt lasted only 114 days.",
+    "source": "https://en.wikipedia.org/wiki/Dev_Shumsher_Jung_Bahadur_Rana",
+    "kind": "history",
+    "curatedTopic": "dev",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "dev",
+    "facts": [
+      {
+        "text": "Dev Shamsher’s premiership lasted only 114 days in 1901. That short tenure makes him an unusual figure in a dynasty known for long-serving hereditary rulers.",
+        "title": "Dev Shumsher Jung Bahadur Rana",
+        "url": "https://en.wikipedia.org/wiki/Dev_Shumsher_Jung_Bahadur_Rana",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1364090806",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-09",
+    "category": "trail-royal",
+    "prompt": "Which premier faced the task of rebuilding after the 1934 earthquake?",
+    "choices": [
+      "Dev Shamsher",
+      "Juddha Shamsher",
+      "Jung Bahadur",
+      "Mohan Shamsher"
+    ],
+    "correct": 1,
+    "explanation": "Juddha Shamsher.",
+    "lesson": "Which premier faced the task of rebuilding after the 1934 earthquake?\n\nJuddha Shamsher.",
+    "source": "https://en.wikipedia.org/wiki/Juddha_Shumsher_Jung_Bahadur_Rana",
+    "kind": "history",
+    "curatedTopic": "juddha",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "juddha",
+    "facts": [
+      {
+        "text": "Juddha Shamsher governed during the devastating 1934 earthquake. His administration was involved in rebuilding damaged structures, including Dharahara.",
+        "title": "Juddha Shumsher Jung Bahadur Rana",
+        "url": "https://en.wikipedia.org/wiki/Juddha_Shumsher_Jung_Bahadur_Rana",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1355373532",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-royal-10",
+    "category": "trail-royal",
+    "prompt": "Which king’s two reigns included a brief childhood reign in 1950–1951?",
+    "choices": [
+      "Gyanendra",
+      "Prithvi Narayan Shah",
+      "Birendra",
+      "Mahendra"
+    ],
+    "correct": 0,
+    "explanation": "Gyanendra.",
+    "lesson": "Which king’s two reigns included a brief childhood reign in 1950–1951?\n\nGyanendra.",
+    "source": "https://en.wikipedia.org/wiki/Gyanendra_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "gyanendra",
+    "image": "/media/photos/wiki-gyanendra.jpg",
+    "alt": "Gyanendra of Nepal",
+    "credit": "Krish Dulal · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Gyanendra_01.jpg",
+    "topic": "gyanendra",
+    "facts": [
+      {
+        "text": "Gyanendra held the title of king twice: briefly as a child in 1950–1951 and again from 2001 to 2008. The second period ended with the declaration of the republic.",
+        "title": "Gyanendra of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Gyanendra_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1371192692",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-01",
+    "category": "trail-republic",
+    "prompt": "Saat Saalko Kranti refers to which Bikram Sambat year?",
+    "choices": [
+      "2008 BS",
+      "2009 BS",
+      "2007 BS",
+      "2010 BS"
+    ],
+    "correct": 2,
+    "explanation": "2007 BS.",
+    "lesson": "Saat Saalko Kranti refers to which Bikram Sambat year?\n\n2007 BS.",
+    "source": "https://en.wikipedia.org/wiki/1950%E2%80%931951_Nepalese_revolution",
+    "kind": "history",
+    "curatedTopic": "democracy",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "democracy",
+    "facts": [
+      {
+        "text": "The 1950–1951 revolution is also remembered as Saat Saalko Kranti, referring to the year 2007 in Bikram Sambat. It brought the long period of hereditary Rana rule to an end.",
+        "title": "1950–1951 Nepalese revolution",
+        "url": "https://en.wikipedia.org/wiki/1950%E2%80%931951_Nepalese_revolution",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373406382",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-02",
+    "category": "trail-republic",
+    "prompt": "Which groups joined forces during the 1990 democracy movement?",
+    "choices": [
+      "Only foreign armies",
+      "Only the Rana family",
+      "Only the royal household",
+      "Nepali Congress and left-wing groups"
+    ],
+    "correct": 3,
+    "explanation": "Nepali Congress and left-wing groups.",
+    "lesson": "Which groups joined forces during the 1990 democracy movement?\n\nNepali Congress and left-wing groups.",
+    "source": "https://en.wikipedia.org/wiki/1990_Nepalese_revolution",
+    "kind": "history",
+    "curatedTopic": "movement",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "movement",
+    "facts": [
+      {
+        "text": "The 1990 movement brought together Nepali Congress and left-wing groups. Its outcome changed Nepal from Panchayat rule to multiparty constitutional monarchy.",
+        "title": "1990 Nepalese revolution",
+        "url": "https://en.wikipedia.org/wiki/1990_Nepalese_revolution",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1370443441",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-03",
+    "category": "trail-republic",
+    "prompt": "Under Panchayat rule, authority was concentrated in which institution?",
+    "choices": [
+      "An elected presidency",
+      "A European parliament",
+      "A colonial governor",
+      "The monarchy"
+    ],
+    "correct": 3,
+    "explanation": "The monarchy.",
+    "lesson": "Under Panchayat rule, authority was concentrated in which institution?\n\nThe monarchy.",
+    "source": "https://en.wikipedia.org/wiki/Panchayat_(Nepal)",
+    "kind": "history",
+    "curatedTopic": "panchayat",
+    "image": "/media/photos/narayanhiti.jpg",
+    "alt": "Narayanhiti Palace Museum",
+    "credit": "Bijay Chaurasia · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Narayanhiti_Palace-070A1259.jpg",
+    "topic": "panchayat",
+    "facts": [
+      {
+        "text": "The Panchayat system restricted political parties and concentrated authority in the monarchy. Its institutions operated at several levels, from local bodies to the national assembly.",
+        "title": "Panchayat (Nepal)",
+        "url": "https://en.wikipedia.org/wiki/Panchayat_(Nepal)",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1361720596",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-04",
+    "category": "trail-republic",
+    "prompt": "Which description captures B.P. Koirala’s work beyond government?",
+    "choices": [
+      "He was an Olympic swimmer",
+      "He was a film animator",
+      "He was an astronaut",
+      "He was a novelist"
+    ],
+    "correct": 3,
+    "explanation": "He was a novelist.",
+    "lesson": "Which description captures B.P. Koirala’s work beyond government?\n\nHe was a novelist.",
+    "source": "https://en.wikipedia.org/wiki/B._P._Koirala",
+    "kind": "history",
+    "curatedTopic": "bp-koirala",
+    "image": "/media/photos/wiki-bp-koirala.jpg",
+    "alt": "B. P. Koirala",
+    "credit": "Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:BP_Koirala.jpg",
+    "topic": "bp-koirala",
+    "facts": [
+      {
+        "text": "B.P. Koirala was both a political leader and a novelist. His elected government of 1959 ended when King Mahendra carried out the 1960 royal coup.",
+        "title": "B. P. Koirala",
+        "url": "https://en.wikipedia.org/wiki/B._P._Koirala",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375562248",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-05",
+    "category": "trail-republic",
+    "prompt": "The Comprehensive Peace Accord marked which transition in 2006?",
+    "choices": [
+      "From monarchy to colonial rule",
+      "From federalism to foreign administration",
+      "From a republic to Rana rule",
+      "From armed conflict to a negotiated political process"
+    ],
+    "correct": 3,
+    "explanation": "From armed conflict to a negotiated political process.",
+    "lesson": "The Comprehensive Peace Accord marked which transition in 2006?\n\nFrom armed conflict to a negotiated political process.",
+    "source": "https://en.wikipedia.org/wiki/Nepalese_Civil_War",
+    "kind": "history",
+    "curatedTopic": "civil-war",
+    "image": "/media/photos/kathmandu.jpg",
+    "alt": "Kathmandu Durbar Square",
+    "credit": "Youbesh.dhdl · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Kathmandu_Durbar_Square_Panorama.jpg",
+    "topic": "civil-war",
+    "facts": [
+      {
+        "text": "The conflict that began in February 1996 ended through the Comprehensive Peace Accord of November 2006. The agreement marked a shift from armed conflict to a negotiated political process.",
+        "title": "Nepalese Civil War",
+        "url": "https://en.wikipedia.org/wiki/Nepalese_Civil_War",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1375736714",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-06",
+    "category": "trail-republic",
+    "prompt": "Which document did the Constitution of 2015 replace?",
+    "choices": [
+      "Government of Nepal Act of 1948",
+      "Interim Constitution of 2007",
+      "Treaty of Sugauli",
+      "Constitution of India"
+    ],
+    "correct": 1,
+    "explanation": "Interim Constitution of 2007.",
+    "lesson": "Which document did the Constitution of 2015 replace?\n\nInterim Constitution of 2007.",
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "Nepal’s 2015 Constitution replaced the Interim Constitution of 2007. It is organised into 35 parts, 308 articles and nine schedules.",
+        "title": "Constitution of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374359354",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-07",
+    "category": "trail-republic",
+    "prompt": "How many parts organise the Constitution of Nepal, 2015?",
+    "choices": [
+      "45",
+      "35",
+      "25",
+      "15"
+    ],
+    "correct": 1,
+    "explanation": "35.",
+    "lesson": "How many parts organise the Constitution of Nepal, 2015?\n\n35.",
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "Nepal’s 2015 Constitution replaced the Interim Constitution of 2007. It is organised into 35 parts, 308 articles and nine schedules.",
+        "title": "Constitution of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374359354",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-08",
+    "category": "trail-republic",
+    "prompt": "The Constitution of Nepal, 2015 contains how many articles?",
+    "choices": [
+      "508",
+      "208",
+      "408",
+      "308"
+    ],
+    "correct": 3,
+    "explanation": "308.",
+    "lesson": "The Constitution of Nepal, 2015 contains how many articles?\n\n308.",
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/wiki-constitution.jpg",
+    "alt": "The Constitution of Nepal",
+    "credit": "Devraj poudel · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Constitution_of_Nepal.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "Nepal’s 2015 Constitution replaced the Interim Constitution of 2007. It is organised into 35 parts, 308 articles and nine schedules.",
+        "title": "Constitution of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374359354",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-09",
+    "category": "trail-republic",
+    "prompt": "How many schedules accompany the Constitution of Nepal, 2015?",
+    "choices": [
+      "Eleven",
+      "Seven",
+      "Five",
+      "Nine"
+    ],
+    "correct": 3,
+    "explanation": "Nine.",
+    "lesson": "How many schedules accompany the Constitution of Nepal, 2015?\n\nNine.",
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "constitution",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "constitution",
+    "facts": [
+      {
+        "text": "Nepal’s 2015 Constitution replaced the Interim Constitution of 2007. It is organised into 35 parts, 308 articles and nine schedules.",
+        "title": "Constitution of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Constitution_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1374359354",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "np-trail-republic-10",
+    "category": "trail-republic",
+    "prompt": "Which pair forms Nepal’s federal legislature under the 2015 Constitution?",
+    "choices": [
+      "Supreme Court and High Court",
+      "Election Commission and provincial governors",
+      "Cabinet and Army Council",
+      "House of Representatives and National Assembly"
+    ],
+    "correct": 3,
+    "explanation": "House of Representatives and National Assembly.",
+    "lesson": "Which pair forms Nepal’s federal legislature under the 2015 Constitution?\n\nHouse of Representatives and National Assembly.",
+    "source": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Nepal",
+    "kind": "history",
+    "curatedTopic": "parliament",
+    "image": "/media/photos/singha.jpg",
+    "alt": "Singha Durbar in the 1950s",
+    "credit": "Unknown photographer · Public domain · https://commons.wikimedia.org/wiki/File:Singha_Durbar_in_the_1950s.jpg",
+    "topic": "parliament",
+    "facts": [
+      {
+        "text": "Nepal’s federal legislature has two houses. Under the 2015 constitutional structure, the House of Representatives has 275 seats and the National Assembly has 59.",
+        "title": "Federal Parliament of Nepal",
+        "url": "https://en.wikipedia.org/wiki/Federal_Parliament_of_Nepal",
+        "revisionUrl": "https://en.wikipedia.org/w/index.php?oldid=1373621692",
+        "attribution": "Adapted from Wikipedia contributors",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+]

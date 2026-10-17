@@ -1,0 +1,110 @@
+{
+  "lumbini": {
+    "title": "Lumbini: archaeology and pilgrimage",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/666/",
+    "checked": "2026-09-22"
+  },
+  "valley-ntb": {
+    "title": "Kathmandu Valley: cities and heritage",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://ntb.gov.np/kathmandu-valley",
+    "checked": "2026-09-22"
+  },
+  "valley": {
+    "title": "Kathmandu Valley: seven monument zones",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/121/",
+    "checked": "2026-09-22"
+  },
+  "sinja": {
+    "title": "Sinja Valley: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5263/",
+    "checked": "2026-09-22"
+  },
+  "bhurti": {
+    "title": "Bhurti temples: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5264/",
+    "checked": "2026-09-22"
+  },
+  "lo": {
+    "title": "Lo Manthang: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5256/",
+    "checked": "2026-09-22"
+  },
+  "tansen": {
+    "title": "Tansen: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5262/",
+    "checked": "2026-09-22"
+  },
+  "panauti": {
+    "title": "Panauti: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/839/",
+    "checked": "2026-09-22"
+  },
+  "khokana": {
+    "title": "Khokana: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/844/",
+    "checked": "2026-09-22"
+  },
+  "gorkha": {
+    "title": "Gorkha palace: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/842/",
+    "checked": "2026-09-22"
+  },
+  "nuwakot": {
+    "title": "Nuwakot palace: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5260/",
+    "checked": "2026-09-22"
+  },
+  "kirtipur": {
+    "title": "Kirtipur: tentative-list submission",
+    "publisher": "Department of Archaeology, Nepal / UNESCO",
+    "url": "https://whc.unesco.org/en/tentativelists/5258/",
+    "checked": "2026-09-22"
+  },
+  "uk": {
+    "title": "Nepal–United Kingdom relations",
+    "publisher": "Ministry of Foreign Affairs, Nepal",
+    "url": "https://mofa.gov.np/content/1011/nepal-united-kingdom-relations/",
+    "checked": "2026-09-22"
+  },
+  "us": {
+    "title": "Nepal–US relations",
+    "publisher": "Ministry of Foreign Affairs, Nepal",
+    "url": "https://mofa.gov.np/content/772/nepal-us-relations/",
+    "checked": "2026-09-22"
+  },
+  "ntb": {
+    "title": "History of Nepal",
+    "publisher": "Nepal Tourism Board",
+    "url": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "checked": "2026-09-22"
+  },
+  "peace": {
+    "title": "Statement on Nepal, 22 November 2006",
+    "publisher": "United Nations Secretary-General",
+    "url": "https://www.un.org/sg/en/content/former-secretary-general/statement/2006-11-22/statement-attributable-the-spokesman-for-the-secretary-general-nepal",
+    "checked": "2026-09-22"
+  },
+  "assembly": {
+    "title": "Nepal at the General Assembly, 26 September 2008",
+    "publisher": "United Nations",
+    "url": "https://www.un.org/en/ga/63/generaldebate/nepal.shtml",
+    "checked": "2026-09-22"
+  },
+  "heritage": {
+    "title": "Nepal: World Heritage properties and tentative list",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/statesparties/np/",
+    "checked": "2026-09-22"
+  }
+}

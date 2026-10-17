@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Himalayan mountain illustration</title>
+  <desc id="desc">Stylized snowy mountains. This is a symbolic illustration, not a depiction of a particular peak.</desc>
+  <rect width="960" height="540" fill="#deeff5"/>
+  <circle cx="770" cy="105" r="48" fill="#f6cb76"/>
+  <path d="M0 465 225 160 400 370 570 70 960 465V540H0Z" fill="#456781"/>
+  <path d="m225 160-77 104 65-22 45 27 34-20Zm345-90-114 199 79-37 54 41 67-62Z" fill="#fffaf1"/>
+  <path d="M0 440 215 355 340 450 495 350 710 460 960 375V540H0Z" fill="#286653"/>
+</svg>
